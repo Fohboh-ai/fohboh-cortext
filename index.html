@@ -1965,76 +1965,6 @@ const _origDismissLogin = window.dismissLoginOverlay;
   </div>
 </div>
 
-<!-- ══ DAVE ONBOARDING NOTE ══ -->
-<div class="modal-overlay" id="dave-modal" style="display:flex;z-index:99999999">
-  <div class="modal" style="max-width:580px;background:#FFFFFF!important;color:#1C1208!important">
-    <div class="modal-top">
-      <div>
-        <div class="modal-title" style="font-size:16px;display:flex;align-items:center;gap:8px;color:#1C1208!important">
-          <span style="font-size:22px">👋</span> Hey Dave — from Michael
-        </div>
-        <div class="modal-sub" style="color:#666!important">FohBoh | Cortex v9.1 STABLE — Developer Handoff</div>
-      </div>
-      <button class="modal-close" onclick="closeDaveModal()">✕</button>
-    </div>
-
-    <div style="font-size:13px;color:#333!important;line-height:1.75;display:flex;flex-direction:column;gap:14px">
-
-      <p>This is the current working prototype of <strong style="color:#C8820A">FohBoh | Cortex</strong> — our AI intelligence layer. Everything in this file represents the product direction, the knowledge architecture, and the UX we've been building toward. It's a single self-contained HTML file — no framework, no build step.</p>
-
-      <div style="background:rgba(200,130,10,.07);border:1px solid rgba(200,130,10,.25);border-radius:12px;padding:14px 16px">
-        <div style="font-size:10.5px;font-weight:700;color:#9A6008;letter-spacing:.06em;margin-bottom:10px">WHAT'S INSIDE</div>
-        <div style="display:flex;flex-direction:column;gap:6px;font-size:12px;color:#4A4A4A">
-          <div>⚡ <strong style="color:#1C1208">Category Grid UI</strong> — 8 categories × 20 prompts (160 total), mobile nav, sidebar, chat view, light theme</div>
-          <div>🧠 <strong style="color:#1C1208">10 Knowledge Blocks</strong> — FAIS dual-loop, DCLS 198 rules, MQ6, KPI Vault, Pizza ontology (40 KPIs), full FohBoh glossary</div>
-          <div>📊 <strong style="color:#1C1208">Demo Data</strong> — Bella Vista Trattoria (Dallas Uptown) hardcoded with certified sales, menu, labor, delivery, and MFR data (TS 91)</div>
-          <div>📁 <strong style="color:#1C1208">CSV Upload</strong> — 12 file types with drag-and-drop, vendor schema detection, live Trust Score, feeds into Cortex context</div>
-          <div>🍕 <strong style="color:#1C1208">Pizza Category</strong> — 20 segment-specific prompts, pizza ERD ontology, in-store + above-store KPIs all wired in</div>
-          <div>🤖 <strong style="color:#1C1208">Anthropic API</strong> — claude-sonnet-4-20250514, 1500 token responses, full knowledge context injected per call</div>
-        </div>
-      </div>
-
-      <div style="background:rgba(26,107,53,.06);border:1px solid rgba(26,107,53,.2);border-radius:12px;padding:14px 16px">
-        <div style="font-size:10.5px;font-weight:700;color:#1A6B35;letter-spacing:.06em;margin-bottom:10px">HOW TO RUN IT</div>
-        <div style="display:flex;flex-direction:column;gap:8px;font-size:12px;color:#4A4A4A">
-          <div><strong style="color:#1C1208">Option A — Quickest:</strong> Open this file in Chrome or Safari. On first load you'll be prompted for an Anthropic API key. Get one at <span style="color:#C8820A;font-weight:600">console.anthropic.com</span> (takes 2 min). Paste it in and you're live.</div>
-          <div><strong style="color:#1C1208">Option B — Production-safe (recommended):</strong> Run the Node proxy so the API key never touches the browser.
-            <div style="background:#F0ECE4;border-radius:8px;padding:10px 12px;margin-top:6px;font-family:monospace;font-size:11px;color:#1A3F7A;line-height:1.8">
-              mkdir cortex-server && cd cortex-server<br>
-              npm init -y && npm install express node-fetch<br>
-              <span style="color:#999999"># create server.js — see comment block at bottom of HTML</span><br>
-              ANTHROPIC_KEY=sk-ant-... node server.js<br>
-              <span style="color:#999999"># then open http://localhost:3000</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.09);border-radius:12px;padding:14px 16px">
-        <div style="font-size:10.5px;font-weight:700;color:rgba(0,0,0,.4);letter-spacing:.06em;margin-bottom:10px">WHAT NEEDS YOUR ATTENTION</div>
-        <div style="display:flex;flex-direction:column;gap:6px;font-size:12px;color:#4A4A4A">
-          <div>🔑 <strong style="color:#1C1208">API key</strong> — client-side only in this build. Move to server-side before any customer demo.</div>
-          <div>📦 <strong style="color:#1C1208">Knowledge blocks</strong> — 10 blocks injected into every API call (~18k tokens). RAG via pgvector replaces this — top priority in the build.</div>
-          <div>💾 <strong style="color:#1C1208">CSV upload</strong> — parses client-side with PapaParse. No persistence between sessions yet. Supabase backend fixes this on Day 1.</div>
-          <div>🏗️ <strong style="color:#1C1208">Production path</strong> — single-file prototype, React-ready. Every section maps cleanly to a Next.js component. See Engineering Package + Scope & Spec.</div>
-          <div>🔐 <strong style="color:#1C1208">Multi-tenant</strong> — location switcher is the seed. Each restaurant needs its own certified KPI Vault in Supabase.</div>
-        </div>
-      </div>
-
-      <p style="font-size:12px;color:#888888">
-        Everything in this build was designed and built in collaboration with Claude — the UI, the knowledge architecture, the data model, the response system. The full build log is available. Let's connect and walk through it before you start.
-        <br><br>
-        <span style="color:#C8820A;font-weight:700">— Michael</span>
-      </p>
-    </div>
-
-    <div style="margin-top:20px;display:flex;gap:10px">
-      <button class="modal-submit" onclick="closeDaveModal()" style="flex:1">
-        Got it — open Cortex →
-      </button>
-    </div>
-  </div>
-</div>
 
 <div class="root">
 
@@ -4280,8 +4210,7 @@ function attemptLogin(){
 })();
 
 function closeDaveModal(){
-  document.getElementById('dave-modal').style.display='none';
-  // Step 2: API key (internal setup)
+  // Dave modal removed — proceed directly to API key check
   setTimeout(checkKey, 300);
 }
 
@@ -6689,7 +6618,8 @@ function updateDataPill(){
 buildCatGrid();
 renderHistory();
 applyTheme('obsidian'); // updateDataPill() called after script 4 loads // Default theme — Enterprise Light also available via picker bottom-right
-// Launch sequence: Dave modal (already display:flex) → checkKey → showLogin → Cortex
+// Launch sequence: checkKey → showLogin → Cortex (Dave modal removed)
+closeDaveModal();
 
 // ── RICH TOOLTIP ENGINE ───────────────────────────────────────
 (function(){
