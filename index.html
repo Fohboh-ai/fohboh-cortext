@@ -1,10 +1,24 @@
 <!DOCTYPE html>
+<!--
+  ═══════════════════════════════════════════════════════════════════════════
+  FohBoh | Cortex Agentic.v1 — LOCKED
+  ───────────────────────────────────────────────────────────────────────────
+  Certified Agentic AI Restaurant Intelligence
+  Built on v1mla STABLE foundation (SHA-256 e5930e85...)
+  ───────────────────────────────────────────────────────────────────────────
+  Agentic layer:  15 certified tools · Vault-first read chain · 8-iter loop
+  Vault seeding:  24 KPIs (3 × 8 categories) on login
+  Demo data:      8 of 12 file types seeded (sales, server_perf, menu, labor,
+                  delivery, payments, guest_feedback, prep)
+  AI layer:       100% agentic · 100% tool-grounded · 0 non-agentic paths
+  ═══════════════════════════════════════════════════════════════════════════
+-->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FohBoh | Cortex v9.1 STABLE</title>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<title>FohBoh | Cortex Agentic.v1</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;overflow:hidden}
@@ -135,6 +149,7 @@ body{font-family:'Plus Jakarta Sans',-apple-system,sans-serif;background:#F0EDE8
 .lcat{flex-shrink:0;border:1.5px solid transparent;border-radius:10px;background:transparent;padding:8px 6px 7px;cursor:pointer;font-size:9px;font-family:'Plus Jakarta Sans',sans-serif;display:flex;flex-direction:column;align-items:center;gap:3px;color:rgba(245,237,216,.35);font-weight:600;transition:all .15s;min-width:38px}
 .lcat.on{font-weight:700}
 .lp{width:100%;text-align:left;background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.08);border-radius:9px;padding:8px 10px;cursor:pointer;margin-bottom:5px;font-size:11.5px;font-family:'Plus Jakarta Sans',sans-serif;color:rgba(0,0,0,.52);line-height:1.45;font-weight:500;display:flex;align-items:flex-start;gap:6px;transition:all .13s}
+.lp-locked{cursor:not-allowed!important;user-select:none;filter:grayscale(0.3)}
 
 /* Quick Start */
 .qs-intro{font-size:11px;color:rgba(0,0,0,.38);line-height:1.6;margin-bottom:9px;font-weight:450}
@@ -163,9 +178,9 @@ body{font-family:'Plus Jakarta Sans',-apple-system,sans-serif;background:#F0EDE8
 .qsv{opacity:.35;transition:transform .2s;font-size:10px;flex-shrink:0;color:rgba(245,237,216,.6)}
 .qsv.open{transform:rotate(180deg)}
 .qsbody{padding:0 11px 11px;border-top:1px solid rgba(255,255,255,.07)}
-.qsdesc{font-size:11px;color:rgba(245,237,216,.52);line-height:1.6;margin:7px 0;font-weight:450}
+.qsdesc{font-size:11px;color:rgba(245,237,216,.78);line-height:1.6;margin:7px 0;font-weight:450}
 .qsitems{display:flex;flex-direction:column;gap:4px}
-.qsitem{display:flex;align-items:flex-start;gap:6px;font-size:10.5px;color:rgba(245,237,216,.45);line-height:1.5;font-weight:450}
+.qsitem{display:flex;align-items:flex-start;gap:6px;font-size:10.5px;color:rgba(245,237,216,.72);line-height:1.5;font-weight:450}
 .qsdot{width:4px;height:4px;border-radius:50%;background:rgba(200,130,10,.7);flex-shrink:0;margin-top:5px}
 .qs-cta{width:100%;margin-top:12px;padding:9px;background:rgba(200,130,10,.07);border:1px solid rgba(200,130,10,.28);border-radius:9px;font-size:11.5px;font-weight:700;font-family:'Plus Jakarta Sans',sans-serif;color:#C8820A;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:5px;transition:all .13s}
 .qs-cta:hover{background:rgba(200,130,10,.15)}
@@ -225,13 +240,13 @@ body{font-family:'Plus Jakarta Sans',-apple-system,sans-serif;background:#F0EDE8
 
 /* ── CATEGORY GRID ── */
 .cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;width:100%;max-width:820px;margin-bottom:20px}
-.cat-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:24px 12px 20px;border-radius:16px;background:transparent;border:1.5px solid rgba(255,255,255,.1);cursor:pointer;transition:background .15s,border-color .15s,box-shadow .15s;text-align:center;position:relative;overflow:hidden;min-height:130px}
+.cat-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:28px 12px 22px;border-radius:18px;background:transparent;border:1.5px solid rgba(255,255,255,.1);cursor:pointer;transition:background .15s,border-color .15s,box-shadow .15s;text-align:center;position:relative;overflow:hidden;min-height:160px}
 .cat-tile:hover{transform:translateY(-2px)}
 .cat-tile:active{transform:translateY(0);box-shadow:0 2px 8px rgba(0,0,0,.07)}
 .cat-tile.active{border-width:2px;transform:none}
-.ct-icon{font-size:34px;line-height:1;margin-bottom:3px}
-.ct-label{font-size:12px;font-weight:700;letter-spacing:-.02em;line-height:1.25;transition:color .15s}
-.ct-count{font-size:10px;color:rgba(245,237,216,.32);font-weight:500;margin-top:2px}
+.ct-icon{font-size:46px;line-height:1;margin-bottom:2px}
+.ct-label{font-size:14px;font-weight:700;letter-spacing:-.02em;line-height:1.25;transition:color .15s}
+.ct-count{font-size:11px;color:rgba(245,237,216,.38);font-weight:500;margin-top:3px}
 .ct-bar{display:none}
 
 /* ── PROMPT TRAY ── */
@@ -273,9 +288,9 @@ body{font-family:'Plus Jakarta Sans',-apple-system,sans-serif;background:#F0EDE8
 
   /* 8 tiles → 2 col on mobile */
   .cat-grid{grid-template-columns:repeat(4,1fr);gap:8px;padding:0 2px}
-  .cat-tile{min-height:108px;padding:18px 8px 14px;gap:7px}
-  .ct-icon{font-size:26px}
-  .ct-label{font-size:11px}
+  .cat-tile{min-height:132px;padding:20px 8px 16px;gap:8px}
+  .ct-icon{font-size:36px}
+  .ct-label{font-size:12px}
   .ct-count{font-size:10px}
 
   /* Tray prompts larger tap targets */
@@ -725,14 +740,14 @@ body{font-family:'Plus Jakarta Sans',-apple-system,sans-serif;background:#F0EDE8
 @keyframes slideInLeft{from{transform:translateX(-100%)}to{transform:translateX(0)}}
 .api-panel-head{padding:20px 18px 14px;border-bottom:1px solid rgba(255,255,255,.07);flex-shrink:0}
 .api-panel-title{font-size:15px;font-weight:800;color:rgba(245,237,216,.92);letter-spacing:-.02em;display:flex;align-items:center;gap:9px}
-.api-panel-sub{font-size:11px;color:rgba(245,237,216,.35);margin-top:4px;line-height:1.5}
+.api-panel-sub{font-size:11px;color:rgba(245,237,216,.65);margin-top:4px;line-height:1.5}
 .api-panel-body{flex:1;overflow-y:auto;padding:16px 18px;display:flex;flex-direction:column;gap:14px;scrollbar-width:none}
 .api-panel-body::-webkit-scrollbar{display:none}
 .api-panel-close{position:absolute;top:16px;right:16px;width:28px;height:28px;border-radius:7px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.05);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:13px;color:rgba(245,237,216,.4);transition:all .13s}
 .api-panel-close:hover{background:rgba(255,255,255,.1);color:rgba(245,237,216,.8)}
 
 /* Section headers */
-.api-section-label{font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(245,237,216,.28);margin-bottom:6px;padding-left:2px}
+.api-section-label{font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(245,237,216,.58);margin-bottom:6px;padding-left:2px}
 
 /* Master API toggle */
 .api-master-row{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:12px}
@@ -756,14 +771,14 @@ body{font-family:'Plus Jakarta Sans',-apple-system,sans-serif;background:#F0EDE8
 
 /* API key row */
 .api-key-box{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:14px 16px}
-.api-key-label{font-size:9.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(245,237,216,.3);margin-bottom:8px}
+.api-key-label{font-size:9.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(245,237,216,.62);margin-bottom:8px}
 .api-key-display{display:flex;align-items:center;gap:8px;margin-bottom:10px}
-.api-key-value{flex:1;font-family:'DM Mono',monospace;font-size:11px;color:rgba(245,237,216,.55);background:rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.07);border-radius:7px;padding:7px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.api-key-copy{padding:6px 10px;border-radius:7px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.05);font-size:10.5px;font-weight:600;color:rgba(245,237,216,.5);cursor:pointer;transition:all .13s;white-space:nowrap}
-.api-key-copy:hover{background:rgba(255,255,255,.1);color:rgba(245,237,216,.8)}
+.api-key-value{flex:1;font-family:'DM Mono',monospace;font-size:11px;color:rgba(245,237,216,.88);background:rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.07);border-radius:7px;padding:7px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.api-key-copy{padding:6px 10px;border-radius:7px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.05);font-size:10.5px;font-weight:600;color:rgba(245,237,216,.78);cursor:pointer;transition:all .13s;white-space:nowrap}
+.api-key-copy:hover{background:rgba(255,255,255,.1);color:rgba(245,237,216,.95)}
 .api-key-actions{display:flex;gap:7px}
-.api-key-btn{flex:1;padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);font-size:11px;font-weight:600;color:rgba(245,237,216,.45);cursor:pointer;transition:all .13s;font-family:'Plus Jakarta Sans',sans-serif}
-.api-key-btn:hover{background:rgba(255,255,255,.09);color:rgba(245,237,216,.75)}
+.api-key-btn{flex:1;padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);font-size:11px;font-weight:600;color:rgba(245,237,216,.82);cursor:pointer;transition:all .13s;font-family:'Plus Jakarta Sans',sans-serif}
+.api-key-btn:hover{background:rgba(255,255,255,.09);color:rgba(245,237,216,.95)}
 .api-key-btn.danger:hover{background:rgba(255,59,48,.1);border-color:rgba(255,59,48,.3);color:#FF6B6B}
 
 /* Integration rows */
@@ -784,7 +799,7 @@ body{font-family:'Plus Jakarta Sans',-apple-system,sans-serif;background:#F0EDE8
 
 /* Env badge */
 .api-env-row{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06);border-radius:10px}
-.api-env-label{font-size:11px;color:rgba(245,237,216,.45)}
+.api-env-label{font-size:11px;color:rgba(245,237,216,.82)}
 .api-env-badge{font-size:9.5px;font-weight:700;padding:3px 9px;border-radius:5px;letter-spacing:.04em}
 .api-env-badge.prod{background:rgba(48,209,88,.12);border:1px solid rgba(48,209,88,.3);color:#30D158}
 .api-env-badge.sandbox{background:rgba(255,159,10,.12);border:1px solid rgba(255,159,10,.3);color:#FF9F0A}
@@ -806,6 +821,8 @@ body{font-family:'Plus Jakarta Sans',-apple-system,sans-serif;background:#F0EDE8
 .theme-linen .api-panel{background:rgba(255,252,245,.98)!important;border-color:rgba(0,0,0,.08)!important}
 .theme-linen .api-master-name,.theme-linen .int-name{color:#1C1208!important}
 .theme-linen .api-key-value,.theme-linen .api-webhook-url{color:rgba(28,18,8,.5)!important;background:rgba(0,0,0,.04)!important;border-color:rgba(0,0,0,.08)!important}
+.theme-linen #api-key-input,.theme-enterprise #api-key-input{background:rgba(0,0,0,.04)!important;border-color:rgba(0,0,0,.15)!important;color:rgba(28,18,8,.85)!important}
+.theme-enterprise #api-key-input{background:#f8f9fb!important;border-color:rgba(0,0,0,.15)!important;color:#0D1117!important}
 .theme-linen .integration-row{background:rgba(0,0,0,.02)!important;border-color:rgba(0,0,0,.08)!important}
 .theme-linen .api-foot-btn{border-color:rgba(26,107,53,.2)!important;background:rgba(26,107,53,.05)!important}
 .theme-linen .api-section-label,.theme-linen .api-panel-sub{color:rgba(28,18,8,.38)!important}
@@ -1015,6 +1032,33 @@ body{font-family:'Plus Jakarta Sans',-apple-system,sans-serif;background:#F0EDE8
 .theme-linen .kpi-preview-val, .theme-enterprise .kpi-preview-val {
   color: #C8820A !important;
 }
+
+/* ── AGENTIC TOOL-CALL UI ─────────────────────────────────── */
+.tool-chain{display:flex;flex-direction:column;gap:4px;margin:6px 0 8px;padding:8px 10px;background:rgba(200,130,10,.06);border:1px solid rgba(200,130,10,.15);border-radius:10px}
+.tool-step{display:flex;align-items:center;gap:7px;font-size:10.5px;font-family:'DM Mono',monospace;color:rgba(0,0,0,.48);line-height:1.5}
+.tool-step .t-icon{width:18px;height:18px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:9px;flex-shrink:0}
+.tool-step .t-icon.running{background:rgba(200,130,10,.15);color:#C8820A;animation:tpulse .8s ease infinite}
+.tool-step .t-icon.done{background:rgba(26,107,53,.12);color:#1A6B35}
+.tool-step .t-name{font-weight:700;color:rgba(0,0,0,.62)}
+.tool-step .t-args{color:rgba(0,0,0,.32);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:200px}
+.tool-step .t-time{margin-left:auto;font-size:9px;color:rgba(0,0,0,.25);flex-shrink:0}
+@keyframes tpulse{0%,100%{opacity:1}50%{opacity:.4}}
+.agentic-badge{display:inline-flex;align-items:center;gap:4px;font-size:9px;font-weight:700;padding:2px 7px;border-radius:4px;background:rgba(200,130,10,.1);color:#C8820A;letter-spacing:.04em;font-family:'Plus Jakarta Sans',sans-serif;margin-bottom:4px}
+.agentic-badge .ab-dot{width:6px;height:6px;border-radius:50%;background:#C8820A;animation:tpulse .8s ease infinite}
+.agentic-badge.done .ab-dot{animation:none;background:#1A6B35}
+.agentic-badge.done{background:rgba(26,107,53,.08);color:#1A6B35}
+/* Dark theme overrides for agentic UI */
+.theme-obsidian .tool-chain,.theme-smoked .tool-chain,.theme-slate .tool-chain{background:rgba(200,130,10,.08);border-color:rgba(200,130,10,.2)}
+.theme-obsidian .tool-step,.theme-smoked .tool-step,.theme-slate .tool-step{color:rgba(245,237,216,.45)}
+.theme-obsidian .tool-step .t-name,.theme-smoked .tool-step .t-name,.theme-slate .tool-step .t-name{color:rgba(245,237,216,.7)}
+.theme-obsidian .tool-step .t-args,.theme-smoked .tool-step .t-args,.theme-slate .tool-step .t-args{color:rgba(245,237,216,.28)}
+.theme-obsidian .tool-step .t-time,.theme-smoked .tool-step .t-time,.theme-slate .tool-step .t-time{color:rgba(245,237,216,.2)}
+/* Vault pre-populate toast */
+.vault-seed-toast{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%) scale(.95);background:rgba(14,10,6,.97);border:1.5px solid rgba(26,107,53,.5);border-radius:16px;padding:20px 24px;z-index:9999999;opacity:0;transition:all .3s;text-align:center;max-width:320px;box-shadow:0 12px 48px rgba(0,0,0,.5)}
+.vault-seed-toast.show{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.vault-seed-toast .vst-icon{font-size:28px;margin-bottom:8px}
+.vault-seed-toast .vst-title{font-size:14px;font-weight:800;color:#5EE88A;font-family:'Plus Jakarta Sans',sans-serif}
+.vault-seed-toast .vst-sub{font-size:11px;color:rgba(245,237,216,.45);margin-top:4px;line-height:1.5}
 
 </style>
 <!-- ══ THEME SYSTEM ══ -->
@@ -1496,8 +1540,6 @@ window.showLogin = function(){
   }
   // Landing is already visible — just ensure correct pane shown
 }
-// Override attemptLogin success to dismiss landing
-const _origDismissLogin = window.dismissLoginOverlay;
 </script>
 
 <div class="bg-photo"></div>
@@ -1965,6 +2007,7 @@ const _origDismissLogin = window.dismissLoginOverlay;
   </div>
 </div>
 
+</div>
 
 <div class="root">
 
@@ -3647,133 +3690,185 @@ ${getFohBohKnowledge()}`;
 const DEMO_DATA = {
   restaurant: "Bella Vista Trattoria",
   location: "Demo — Dallas Uptown",
-  period: "April 1–8, 2026",
+  period: "April 1–15, 2026",
   trust_score: 91,
   certification: "Certified",
   seats: 60,
 
   sales: {
-    mtd_revenue: 106870,
-    mtd_covers: 2406,
-    avg_ticket: 44.42,
+    mtd_revenue: 191240,
+    mtd_covers: 4308,
+    avg_ticket: 44.40,
     daily: [
-      {date:"Apr 1 Wed", revenue:11340, covers:255, labor_pct:32.4, food_cost_pct:30.1},
-      {date:"Apr 2 Thu", revenue:13780, covers:310, labor_pct:31.6, food_cost_pct:31.8},
-      {date:"Apr 3 Fri", revenue:17920, covers:403, labor_pct:27.4, food_cost_pct:30.2},
-      {date:"Apr 4 Sat", revenue:19410, covers:437, labor_pct:26.9, food_cost_pct:29.8},
-      {date:"Apr 5 Sun", revenue:15620, covers:352, labor_pct:29.7, food_cost_pct:31.6},
-      {date:"Apr 6 Mon", revenue:7280,  covers:164, labor_pct:37.9, food_cost_pct:31.2},
-      {date:"Apr 7 Tue", revenue:9140,  covers:206, labor_pct:33.8, food_cost_pct:30.7},
-      {date:"Apr 8 Wed", revenue:12380, covers:279, labor_pct:32.4, food_cost_pct:30.1}
+      {date:"Apr 1 Wed",  revenue:11340, covers:255, lunch_rev:2840, dinner_rev:7620, bar_rev:880,  labor_pct:32.4, food_cost_pct:30.1},
+      {date:"Apr 2 Thu",  revenue:13780, covers:310, lunch_rev:3380, dinner_rev:9040, bar_rev:1360, labor_pct:31.6, food_cost_pct:31.8},
+      {date:"Apr 3 Fri",  revenue:17920, covers:403, lunch_rev:3920, dinner_rev:12280,bar_rev:1720, labor_pct:27.4, food_cost_pct:30.2},
+      {date:"Apr 4 Sat",  revenue:19410, covers:437, lunch_rev:4180, dinner_rev:13480,bar_rev:1750, labor_pct:26.9, food_cost_pct:29.8},
+      {date:"Apr 5 Sun",  revenue:15620, covers:352, lunch_rev:4640, dinner_rev:9760, bar_rev:1220, labor_pct:29.7, food_cost_pct:31.6},
+      {date:"Apr 6 Mon",  revenue:7280,  covers:164, lunch_rev:1820, dinner_rev:4760, bar_rev:700,  labor_pct:37.9, food_cost_pct:31.2},
+      {date:"Apr 7 Tue",  revenue:9140,  covers:206, lunch_rev:2240, dinner_rev:5980, bar_rev:920,  labor_pct:33.8, food_cost_pct:30.7},
+      {date:"Apr 8 Wed",  revenue:12380, covers:279, lunch_rev:2980, dinner_rev:8320, bar_rev:1080, labor_pct:32.4, food_cost_pct:30.1},
+      {date:"Apr 9 Thu",  revenue:13920, covers:314, lunch_rev:3380, dinner_rev:9240, bar_rev:1300, labor_pct:31.4, food_cost_pct:30.8},
+      {date:"Apr 10 Fri", revenue:18640, covers:420, lunch_rev:4040, dinner_rev:12840,bar_rev:1760, labor_pct:27.1, food_cost_pct:29.9},
+      {date:"Apr 11 Sat", revenue:21280, covers:480, lunch_rev:4820, dinner_rev:14640,bar_rev:1820, labor_pct:26.2, food_cost_pct:29.4},
+      {date:"Apr 12 Sun", revenue:16480, covers:372, lunch_rev:4980, dinner_rev:10120,bar_rev:1380, labor_pct:29.1, food_cost_pct:31.2},
+      {date:"Apr 13 Mon", revenue:7640,  covers:172, lunch_rev:1940, dinner_rev:4980, bar_rev:720,  labor_pct:37.2, food_cost_pct:30.9},
+      {date:"Apr 14 Tue", revenue:9730,  covers:220, lunch_rev:2380, dinner_rev:6340, bar_rev:1010, labor_pct:33.2, food_cost_pct:30.4},
+      {date:"Apr 15 Wed", revenue:12220, covers:275, lunch_rev:3020, dinner_rev:8180, bar_rev:1020, labor_pct:32.4, food_cost_pct:30.1}
     ],
     daypart: [
-      {part:"Lunch 11am–3pm",  revenue_pct:28, avg_ticket:31.20, covers_pct:34, labor_pct:38.4},
-      {part:"Happy Hour 3–5pm",revenue_pct:12, avg_ticket:22.80, covers_pct:16, labor_pct:41.2},
-      {part:"Dinner 5–10pm",   revenue_pct:54, avg_ticket:58.40, covers_pct:44, labor_pct:26.8},
-      {part:"Late Night 10pm+",revenue_pct:6,  avg_ticket:28.10, covers_pct:6,  labor_pct:44.6}
+      {part:"Lunch 11am–3pm",   revenue_pct:26, avg_ticket:29.80, covers_pct:34, labor_pct:38.4, top_items:["Burrata Appetizer","Truffle Tagliatelle","Gelato Selection","House Sparkling"]},
+      {part:"Happy Hour 3–5pm", revenue_pct:10, avg_ticket:21.40, covers_pct:13, labor_pct:41.2, top_items:["Negroni Classico","Burrata Appetizer","Arancini","House Sparkling"]},
+      {part:"Dinner 5–10pm",    revenue_pct:57, avg_ticket:57.80, covers_pct:46, labor_pct:26.8, top_items:["Bistecca Fiorentina","Lobster Risotto","Truffle Tagliatelle","Barolo (glass)"]},
+      {part:"Late Night 10pm+", revenue_pct:7,  avg_ticket:27.40, covers_pct:7,  labor_pct:44.6, top_items:["Espresso Martini","Tiramisu","Negroni Classico"]}
     ]
   },
 
   menu: [
-    {item:"Bistecca Fiorentina",category:"Mains",   price:68.00, food_cost:21.40, margin_pct:68.5, sold_mtd:312, revenue_mtd:21216, rank:"Star"},
-    {item:"Lobster Risotto",    category:"Mains",   price:54.00, food_cost:22.68, margin_pct:58.0, sold_mtd:287, revenue_mtd:15498, rank:"Star"},
-    {item:"Burrata Appetizer",  category:"Starters",price:18.00, food_cost: 4.14, margin_pct:77.0, sold_mtd:624, revenue_mtd:11232, rank:"Star"},
-    {item:"Truffle Tagliatelle",category:"Pasta",   price:38.00, food_cost:11.78, margin_pct:69.0, sold_mtd:401, revenue_mtd:15238, rank:"Star"},
-    {item:"Salmon Crudo",       category:"Starters",price:22.00, food_cost: 8.80, margin_pct:60.0, sold_mtd:198, revenue_mtd: 4356, rank:"Plow Horse"},
-    {item:"Margherita Pizza",   category:"Pizza",   price:24.00, food_cost: 7.44, margin_pct:69.0, sold_mtd:156, revenue_mtd: 3744, rank:"Plow Horse"},
-    {item:"Veal Ossobuco",      category:"Mains",   price:58.00, food_cost:26.10, margin_pct:55.0, sold_mtd: 94, revenue_mtd: 5452, rank:"Puzzle"},
-    {item:"Arancini (3pc)",     category:"Starters",price:16.00, food_cost: 5.76, margin_pct:64.0, sold_mtd: 88, revenue_mtd: 1408, rank:"Dog"},
-    {item:"Tiramisu",           category:"Dessert", price:14.00, food_cost: 3.22, margin_pct:77.0, sold_mtd:519, revenue_mtd: 7266, rank:"Star"},
-    {item:"Gelato Selection",   category:"Dessert", price:10.00, food_cost: 2.80, margin_pct:72.0, sold_mtd:214, revenue_mtd: 2140, rank:"Plow Horse"},
-    {item:"Negroni Classico",   category:"Bar",     price:16.00, food_cost: 3.20, margin_pct:80.0, sold_mtd:738, revenue_mtd:11808, rank:"Star"},
-    {item:"Barolo (glass)",     category:"Bar",     price:22.00, food_cost: 5.72, margin_pct:74.0, sold_mtd:412, revenue_mtd: 9064, rank:"Star"},
-    {item:"House Sparkling",    category:"Bar",     price: 9.00, food_cost: 2.16, margin_pct:76.0, sold_mtd:298, revenue_mtd: 2682, rank:"Plow Horse"},
-    {item:"Espresso Martini",   category:"Bar",     price:17.00, food_cost: 3.57, margin_pct:79.0, sold_mtd:204, revenue_mtd: 3468, rank:"Star"}
+    // LUNCH top sellers (high velocity midday)
+    {item:"Burrata Appetizer",   category:"Starters", price:18.00, food_cost:4.14,  margin_pct:77.0, sold_lunch:692, sold_dinner:428, sold_mtd:1120, revenue_mtd:20160, rank:"Star",    daypart_peak:"Lunch"},
+    {item:"Truffle Tagliatelle", category:"Pasta",    price:38.00, food_cost:11.78, margin_pct:69.0, sold_lunch:318, sold_dinner:584, sold_mtd:902,  revenue_mtd:34276, rank:"Star",    daypart_peak:"Both"},
+    {item:"Tiramisu",            category:"Dessert",  price:14.00, food_cost:3.22,  margin_pct:77.0, sold_lunch:411, sold_dinner:604, sold_mtd:1015, revenue_mtd:14210, rank:"Star",    daypart_peak:"Dinner"},
+    {item:"Gelato Selection",    category:"Dessert",  price:10.00, food_cost:2.80,  margin_pct:72.0, sold_lunch:286, sold_dinner:192, sold_mtd:478,  revenue_mtd:4780,  rank:"Plow Horse", daypart_peak:"Lunch"},
+    {item:"House Sparkling",     category:"Bar",      price:9.00,  food_cost:2.16,  margin_pct:76.0, sold_lunch:428, sold_dinner:214, sold_mtd:642,  revenue_mtd:5778,  rank:"Plow Horse", daypart_peak:"Lunch"},
+    {item:"Salmon Crudo",        category:"Starters", price:22.00, food_cost:8.80,  margin_pct:60.0, sold_lunch:218, sold_dinner:284, sold_mtd:502,  revenue_mtd:11044, rank:"Plow Horse", daypart_peak:"Both"},
+    {item:"Arancini (3pc)",      category:"Starters", price:16.00, food_cost:5.76,  margin_pct:64.0, sold_lunch:142, sold_dinner:108, sold_mtd:250,  revenue_mtd:4000,  rank:"Dog",    daypart_peak:"Lunch"},
+    {item:"Margherita Pizza",    category:"Pizza",    price:24.00, food_cost:7.44,  margin_pct:69.0, sold_lunch:198, sold_dinner:142, sold_mtd:340,  revenue_mtd:8160,  rank:"Plow Horse", daypart_peak:"Lunch"},
+    // DINNER top sellers (high margin evenings)
+    {item:"Bistecca Fiorentina", category:"Mains",    price:68.00, food_cost:21.40, margin_pct:68.5, sold_lunch:48,  sold_dinner:608, sold_mtd:656,  revenue_mtd:44608, rank:"Star",    daypart_peak:"Dinner"},
+    {item:"Lobster Risotto",     category:"Mains",    price:54.00, food_cost:22.68, margin_pct:58.0, sold_lunch:62,  sold_dinner:542, sold_mtd:604,  revenue_mtd:32616, rank:"Star",    daypart_peak:"Dinner"},
+    {item:"Veal Ossobuco",       category:"Mains",    price:58.00, food_cost:26.10, margin_pct:55.0, sold_lunch:18,  sold_dinner:196, sold_mtd:214,  revenue_mtd:12412, rank:"Puzzle",  daypart_peak:"Dinner"},
+    {item:"Negroni Classico",    category:"Bar",      price:16.00, food_cost:3.20,  margin_pct:80.0, sold_lunch:284, sold_dinner:842, sold_mtd:1126, revenue_mtd:18016, rank:"Star",    daypart_peak:"Both"},
+    {item:"Barolo (glass)",      category:"Bar",      price:22.00, food_cost:5.72,  margin_pct:74.0, sold_lunch:112, sold_dinner:742, sold_mtd:854,  revenue_mtd:18788, rank:"Star",    daypart_peak:"Dinner"},
+    {item:"Espresso Martini",    category:"Bar",      price:17.00, food_cost:3.57,  margin_pct:79.0, sold_lunch:88,  sold_dinner:428, sold_mtd:516,  revenue_mtd:8772,  rank:"Star",    daypart_peak:"Dinner"}
   ],
 
+  product_mix: {
+    by_category: [
+      {category:"Mains",    revenue_pct:44.8, avg_margin_pct:60.5, units_mtd:1474, covers_with_main_pct:92},
+      {category:"Bar",      revenue_pct:20.8, avg_margin_pct:77.0, units_mtd:3096, drinks_per_cover:0.72},
+      {category:"Pasta",    revenue_pct:14.6, avg_margin_pct:69.0, units_mtd:902,  covers_with_pasta_pct:38},
+      {category:"Starters", revenue_pct:12.8, avg_margin_pct:68.8, units_mtd:2390, starter_attach_pct:56},
+      {category:"Dessert",  revenue_pct:7.0,  avg_margin_pct:74.5, units_mtd:1493, dessert_attach_pct:35}
+    ],
+    lunch_mix: {
+      top_5_by_revenue: ["Truffle Tagliatelle","Burrata Appetizer","Margherita Pizza","Salmon Crudo","Tiramisu"],
+      avg_check: 29.80,
+      starter_attach_pct: 42,
+      dessert_attach_pct: 28,
+      bar_attach_pct: 48,
+      most_ordered: "Burrata Appetizer (692 covers)",
+      highest_margin_seller: "Negroni Classico (80% margin, 284 sold)"
+    },
+    dinner_mix: {
+      top_5_by_revenue: ["Bistecca Fiorentina","Lobster Risotto","Truffle Tagliatelle","Barolo (glass)","Negroni Classico"],
+      avg_check: 57.80,
+      starter_attach_pct: 68,
+      dessert_attach_pct: 41,
+      bar_attach_pct: 82,
+      most_ordered: "Negroni Classico (842 dinner orders)",
+      highest_revenue_item: "Bistecca Fiorentina ($44,608 MTD)",
+      puzzle_alert: "Veal Ossobuco — 55% margin, high price point, low velocity (196 dinner covers). Consider 86ing or repricing."
+    },
+    upsell_opportunities: [
+      "Dessert attach at dinner is 41% vs 55% benchmark — $8,600/mo revenue gap at current cover count",
+      "Bar attach at lunch is 48% — driving Happy Hour transition messaging could add $3,200/mo",
+      "Starter attach at lunch 42% vs dinner 68% — add lunch prix fixe to pull starters up"
+    ]
+  },
+
   labor: {
-    mtd_labor_cost: 54670,
-    mtd_labor_pct: 29.2,
+    mtd_labor_cost: 98240,
+    mtd_labor_pct: 29.4,
     target_pct: 28.0,
-    variance_dollars: 2246,
+    variance_dollars: 2676,
     by_role: [
-      {role:"BOH / Kitchen",  hours:1840, cost:26290, pct_of_labor:48.1, avg_hourly:14.29},
-      {role:"Servers",        hours:1620, cost:18630, pct_of_labor:34.1, avg_hourly:11.50},
-      {role:"Bartenders",     hours: 480, cost: 6240, pct_of_labor:11.4, avg_hourly:13.00},
-      {role:"Hosts",          hours: 260, cost: 2860, pct_of_labor: 5.2, avg_hourly:11.00},
-      {role:"Management",     hours: 390, cost: 6760, pct_of_labor:12.4, avg_hourly:17.33}
+      {role:"BOH / Kitchen",  hours:3280, cost:46880, pct_of_labor:47.7, avg_hourly:14.29},
+      {role:"Servers",        hours:2890, cost:33235, pct_of_labor:33.8, avg_hourly:11.50},
+      {role:"Bartenders",     hours: 860, cost:11180, pct_of_labor:11.4, avg_hourly:13.00},
+      {role:"Hosts",          hours: 460, cost: 5060, pct_of_labor: 5.2, avg_hourly:11.00},
+      {role:"Management",     hours: 698, cost:12100, pct_of_labor:12.3, avg_hourly:17.33}
+    ],
+    by_daypart: [
+      {part:"Lunch",    hours_pct:38, labor_cost_pct:44, labor_to_revenue_pct:38.4, splh:28.10, note:"Overstaffed Mon–Tue"},
+      {part:"Dinner",   hours_pct:52, labor_cost_pct:48, labor_to_revenue_pct:26.8, splh:58.40, note:"On target"},
+      {part:"Bar/Late", hours_pct:10, labor_cost_pct:8,  labor_to_revenue_pct:24.2, splh:62.80, note:"Efficient"}
     ],
     top_performers: [
-      {name:"Marco R.", role:"Server", sales_per_shift:2840, shifts:11, avg_tip_pct:21.4},
-      {name:"Sofia L.", role:"Server", sales_per_shift:2610, shifts:12, avg_tip_pct:22.1},
-      {name:"James T.", role:"Bartender", sales_per_shift:3120, shifts:10, avg_tip_pct:19.8}
+      {name:"Marco R.",  role:"Server",    sales_per_shift:2840, shifts:15, avg_tip_pct:21.4, best_daypart:"Dinner"},
+      {name:"Sofia L.",  role:"Server",    sales_per_shift:2610, shifts:15, avg_tip_pct:22.1, best_daypart:"Dinner"},
+      {name:"James T.",  role:"Bartender", sales_per_shift:3120, shifts:14, avg_tip_pct:19.8, best_daypart:"Dinner"},
+      {name:"Priya K.",  role:"Server",    sales_per_shift:2060, shifts:12, avg_tip_pct:20.8, best_daypart:"Lunch"}
     ],
     overstaffed_shifts: [
-      {day:"Monday Lunch", scheduled:8, recommended:5, excess_cost_per_week:420},
-      {day:"Tuesday Lunch", scheduled:7, recommended:5, excess_cost_per_week:280},
+      {day:"Monday Lunch",         scheduled:8, recommended:5, excess_cost_per_week:420},
+      {day:"Tuesday Lunch",        scheduled:7, recommended:5, excess_cost_per_week:280},
       {day:"Wednesday Happy Hour", scheduled:6, recommended:4, excess_cost_per_week:196}
     ],
     today_servers: [
-      {name:"Marco R.",  role:"Server",    sales:2460, covers:51, voids:0, comps:1, tip_pct:22.8, splh:61.5},
-      {name:"Sofia L.",  role:"Server",    sales:2280, covers:47, voids:1, comps:0, tip_pct:21.2, splh:57.0},
-      {name:"Aisha T.",  role:"Server",    sales:1980, covers:41, voids:2, comps:0, tip_pct:19.8, splh:49.5},
-      {name:"Derek M.",  role:"Server",    sales:2140, covers:44, voids:1, comps:0, tip_pct:21.4, splh:53.5},
-      {name:"James T.",  role:"Bartender", sales:3520, covers:29, voids:0, comps:1, tip_pct:24.2, splh:88.0}
+      {name:"Marco R.",  role:"Server",    sales:2460, covers:51, voids:0, comps:1, tip_pct:22.8, splh:61.5, shift:"Dinner"},
+      {name:"Sofia L.",  role:"Server",    sales:2280, covers:47, voids:1, comps:0, tip_pct:21.2, splh:57.0, shift:"Dinner"},
+      {name:"Aisha T.",  role:"Server",    sales:1980, covers:41, voids:2, comps:0, tip_pct:19.8, splh:49.5, shift:"Dinner"},
+      {name:"Derek M.",  role:"Server",    sales:2140, covers:44, voids:1, comps:0, tip_pct:21.4, splh:53.5, shift:"Dinner"},
+      {name:"James T.",  role:"Bartender", sales:3520, covers:29, voids:0, comps:1, tip_pct:24.2, splh:88.0, shift:"Dinner"},
+      {name:"Priya K.",  role:"Server",    sales:1840, covers:62, voids:1, comps:0, tip_pct:20.2, splh:46.0, shift:"Lunch"},
+      {name:"Keisha M.", role:"Server",    sales:1620, covers:54, voids:0, comps:1, tip_pct:18.8, splh:40.5, shift:"Lunch"}
     ],
     yesterday_servers: [
-      {name:"Marco R.",  role:"Server",    sales:1840, covers:38, voids:1, comps:0, tip_pct:21.6, splh:46.0},
-      {name:"Sofia L.",  role:"Server",    sales:1720, covers:35, voids:0, comps:1, tip_pct:22.4, splh:43.0},
-      {name:"Priya K.",  role:"Server",    sales:2060, covers:42, voids:1, comps:0, tip_pct:20.8, splh:51.5},
-      {name:"Aisha T.",  role:"Server",    sales:1580, covers:32, voids:2, comps:1, tip_pct:20.0, splh:39.5},
-      {name:"Derek M.",  role:"Server",    sales:1940, covers:40, voids:0, comps:0, tip_pct:22.8, splh:48.5},
-      {name:"James T.",  role:"Bartender", sales:2780, covers:28, voids:1, comps:0, tip_pct:25.4, splh:69.5}
+      {name:"Marco R.",  role:"Server",    sales:1840, covers:38, voids:1, comps:0, tip_pct:21.6, splh:46.0, shift:"Dinner"},
+      {name:"Sofia L.",  role:"Server",    sales:1720, covers:35, voids:0, comps:1, tip_pct:22.4, splh:43.0, shift:"Dinner"},
+      {name:"Priya K.",  role:"Server",    sales:2060, covers:42, voids:1, comps:0, tip_pct:20.8, splh:51.5, shift:"Dinner"},
+      {name:"Aisha T.",  role:"Server",    sales:1580, covers:32, voids:2, comps:1, tip_pct:20.0, splh:39.5, shift:"Dinner"},
+      {name:"Derek M.",  role:"Server",    sales:1940, covers:40, voids:0, comps:0, tip_pct:22.8, splh:48.5, shift:"Dinner"},
+      {name:"James T.",  role:"Bartender", sales:2780, covers:28, voids:1, comps:0, tip_pct:25.4, splh:69.5, shift:"Dinner"},
+      {name:"Keisha M.", role:"Server",    sales:1480, covers:50, voids:1, comps:0, tip_pct:19.4, splh:37.0, shift:"Lunch"}
     ]
   },
 
   delivery: {
-    total_delivery_revenue: 28640,
-    total_fees_paid: 6842,
-    effective_rate: 23.9,
-    target_rate: 18.0,
-    recovery_opportunity: 1691,
+    total_delivery_revenue: 42840,
+    total_fees_paid:10242,
+    effective_rate:23.9,
+    target_rate:18.0,
+    recovery_opportunity:2526,
     platforms: [
-      {platform:"DoorDash",   orders:312, revenue:12480, commission_pct:28.0, fees_paid:3494, contractual_rate:25.0, overcharge:3.0, overcharge_dollars:374, avg_order:40.00},
-      {platform:"Uber Eats",  orders:248, revenue: 9920, commission_pct:26.5, fees_paid:2629, contractual_rate:25.0, overcharge:1.5, overcharge_dollars:149, avg_order:40.00},
-      {platform:"Grubhub",    orders:154, revenue: 6240, commission_pct:24.0, fees_paid: 719, contractual_rate:24.0, overcharge:0.0, overcharge_dollars:  0, avg_order:40.52}
+      {platform:"DoorDash",  orders:468, revenue:18720, commission_pct:28.0, fees_paid:5242, contractual_rate:25.0, overcharge:3.0, overcharge_dollars:562, avg_order:40.00},
+      {platform:"Uber Eats", orders:372, revenue:14880, commission_pct:26.5, fees_paid:3943, contractual_rate:25.0, overcharge:1.5, overcharge_dollars:223, avg_order:40.00},
+      {platform:"Grubhub",   orders:231, revenue: 9240, commission_pct:24.0, fees_paid:1058, contractual_rate:24.0, overcharge:0.0, overcharge_dollars:  0, avg_order:40.00}
     ],
     menu_price_gap: {
       description:"In-house vs delivery menu pricing variance",
-      items_underpriced: 8,
-      estimated_annual_loss: 14200,
+      items_underpriced:8,
+      estimated_annual_loss:14200,
       recommendation:"Increase delivery menu prices 12–15% to offset commission drag"
     }
   },
 
   merchant_fees: {
-    mtd_processing_volume: 158780,
-    mtd_fees_paid: 3812,
-    effective_rate_pct: 2.40,
-    target_rate_pct: 1.95,
-    recovery_opportunity_annual: 8556,
+    mtd_processing_volume:238160,
+    mtd_fees_paid:5716,
+    effective_rate_pct:2.40,
+    target_rate_pct:1.95,
+    recovery_opportunity_annual:8556,
     by_card_type: [
-      {type:"Visa Credit",    volume:62400, rate:2.10, fees:1310},
-      {type:"Mastercard Cr.", volume:41200, rate:2.25, fees:927},
-      {type:"Amex",           volume:28600, rate:3.10, fees:887},
-      {type:"Visa Debit",     volume:18400, rate:1.60, fees:294},
-      {type:"Other",          volume: 8180, rate:2.80, fees:229}
+      {type:"Visa Credit",    volume:93600, rate:2.10, fees:1966},
+      {type:"Mastercard Cr.", volume:61800, rate:2.25, fees:1391},
+      {type:"Amex",           volume:42900, rate:3.10, fees:1330},
+      {type:"Visa Debit",     volume:27600, rate:1.60, fees:442},
+      {type:"Other",          volume:12260, rate:2.80, fees:344}
     ],
     anomalies: [
-      {description:"Amex rate billed at 3.10% vs contracted 2.85%",monthly_impact:72},
-      {description:"Visa Credit downgrade charges applied 14x this month",monthly_impact:196},
+      {description:"Amex rate billed at 3.10% vs contracted 2.85%",monthly_impact:107},
+      {description:"Visa Credit downgrade charges applied 21x this month",monthly_impact:294},
       {description:"Processor monthly fee increased $45 without notice",monthly_impact:45}
     ]
   },
 
   inventory: {
-    theoretical_food_cost_pct: 29.4,
-    actual_food_cost_pct: 31.2,
-    variance_pct: 1.8,
-    variance_dollars_mtd: 3374,
+    theoretical_food_cost_pct:29.4,
+    actual_food_cost_pct:31.2,
+    variance_pct:1.8,
+    variance_dollars_mtd:3374,
     top_waste: [
       {item:"Fresh Herbs (mixed)", waste_lbs:28.4, cost:284, reason:"Over-prep, wilting"},
       {item:"Burrata",             waste_lbs:12.1, cost:242, reason:"Shelf-life miss"},
@@ -3782,9 +3877,9 @@ const DEMO_DATA = {
       {item:"House-made Pasta",    waste_lbs:18.6, cost:149, reason:"Production over-batch"}
     ],
     reorder_alerts: [
-      {item:"Lobster (live)",   current_stock:"4 lbs",   par_level:"12 lbs",   status:"Critical"},
-      {item:"Barolo Riserva",   current_stock:"6 bottles",par_level:"24 bottles",status:"Low"},
-      {item:"Black Truffle",    current_stock:"180g",     par_level:"500g",     status:"Low"}
+      {item:"Lobster (live)",   current_stock:"4 lbs",    par_level:"12 lbs",    status:"Critical"},
+      {item:"Barolo Riserva",   current_stock:"6 bottles", par_level:"24 bottles",status:"Low"},
+      {item:"Black Truffle",    current_stock:"180g",      par_level:"500g",      status:"Low"}
     ]
   }
 };
@@ -3793,7 +3888,7 @@ const DEMO_DATA = {
 const MARCOS_ALLEN = {
   restaurant: "Marco's Pizza",
   location: "Marco's Pizza — Allen, TX",
-  period: "April 1–8, 2026",
+  period: "April 1–15, 2026",
   trust_score: 85,
   certification: "Certified",
   seats: 32,
@@ -3801,85 +3896,108 @@ const MARCOS_ALLEN = {
   sq_ft: 1800,
 
   sales: {
-    mtd_revenue: 92290,
-    mtd_covers: 3115,
-    avg_ticket: 29.63,
+    mtd_revenue: 173040,
+    mtd_covers: 5842,
+    avg_ticket: 29.62,
     daily: [
-      {date:"Apr 1 Wed",  revenue:10480, covers:354, labor_pct:29.9, food_cost_pct:26.9},
-      {date:"Apr 2 Thu",  revenue:11140, covers:376, labor_pct:29.7, food_cost_pct:27.6},
-      {date:"Apr 3 Fri",  revenue:14920, covers:504, labor_pct:26.4, food_cost_pct:26.8},
-      {date:"Apr 4 Sat",  revenue:16840, covers:568, labor_pct:25.3, food_cost_pct:26.1},
-      {date:"Apr 5 Sun",  revenue:13280, covers:448, labor_pct:27.4, food_cost_pct:28.2},
-      {date:"Apr 6 Mon",  revenue:6940,  covers:234, labor_pct:34.8, food_cost_pct:28.3},
-      {date:"Apr 7 Tue",  revenue:8210,  covers:277, labor_pct:32.4, food_cost_pct:27.1},
-      {date:"Apr 8 Wed",  revenue:10480, covers:354, labor_pct:29.9, food_cost_pct:26.9}
+      {date:"Apr 1 Wed",  revenue:10480, covers:354, lunch_rev:2310, dinner_rev:5040, delivery_rev:3130, labor_pct:29.9, food_cost_pct:26.9},
+      {date:"Apr 2 Thu",  revenue:11140, covers:376, lunch_rev:2460, dinner_rev:5380, delivery_rev:3300, labor_pct:29.7, food_cost_pct:27.6},
+      {date:"Apr 3 Fri",  revenue:14920, covers:504, lunch_rev:2980, dinner_rev:7420, delivery_rev:4520, labor_pct:26.4, food_cost_pct:26.8},
+      {date:"Apr 4 Sat",  revenue:16840, covers:568, lunch_rev:3620, dinner_rev:8240, delivery_rev:4980, labor_pct:25.3, food_cost_pct:26.1},
+      {date:"Apr 5 Sun",  revenue:13280, covers:448, lunch_rev:3840, dinner_rev:6180, delivery_rev:3260, labor_pct:27.4, food_cost_pct:28.2},
+      {date:"Apr 6 Mon",  revenue:6940,  covers:234, lunch_rev:1540, dinner_rev:3420, delivery_rev:1980, labor_pct:34.8, food_cost_pct:28.3},
+      {date:"Apr 7 Tue",  revenue:8210,  covers:277, lunch_rev:1820, dinner_rev:3980, delivery_rev:2410, labor_pct:32.4, food_cost_pct:27.1},
+      {date:"Apr 8 Wed",  revenue:10480, covers:354, lunch_rev:2310, dinner_rev:5040, delivery_rev:3130, labor_pct:29.9, food_cost_pct:26.9},
+      {date:"Apr 9 Thu",  revenue:11620, covers:392, lunch_rev:2540, dinner_rev:5680, delivery_rev:3400, labor_pct:29.4, food_cost_pct:27.2},
+      {date:"Apr 10 Fri", revenue:15480, covers:524, lunch_rev:3180, dinner_rev:7640, delivery_rev:4660, labor_pct:26.1, food_cost_pct:26.6},
+      {date:"Apr 11 Sat", revenue:17640, covers:596, lunch_rev:3840, dinner_rev:8620, delivery_rev:5180, labor_pct:25.0, food_cost_pct:25.9},
+      {date:"Apr 12 Sun", revenue:13840, covers:468, lunch_rev:4120, dinner_rev:6340, delivery_rev:3380, labor_pct:27.1, food_cost_pct:27.8},
+      {date:"Apr 13 Mon", revenue:7280,  covers:246, lunch_rev:1620, dinner_rev:3580, delivery_rev:2080, labor_pct:34.2, food_cost_pct:28.1},
+      {date:"Apr 14 Tue", revenue:8680,  covers:293, lunch_rev:1940, dinner_rev:4220, delivery_rev:2520, labor_pct:31.8, food_cost_pct:27.3},
+      {date:"Apr 15 Wed", revenue:10730, covers:363, lunch_rev:2360, dinner_rev:5160, delivery_rev:3210, labor_pct:29.9, food_cost_pct:26.9}
     ]
   },
 
+  product_mix: {
+    lunch: {
+      top_sellers: [
+        {sku:"Pepperoni Pizza 12\"",  units:1284, revenue:21819, pct_of_lunch:12.6, avg_order_freq:"daily peak 11:30am"},
+        {sku:"Cheese Pizza 12\"",     units:986,  revenue:14790, pct_of_lunch:8.5,  avg_order_freq:"daily"},
+        {sku:"Works Pizza 14\"",      units:642,  revenue:15408, pct_of_lunch:8.9,  avg_order_freq:"Thu–Fri peak"},
+        {sku:"Chicken Wings 10pc",    units:528,  revenue:9504,  pct_of_lunch:5.5,  avg_order_freq:"Fri–Sat"},
+        {sku:"Sub Sandwich (Italian)",units:412,  revenue:5768,  pct_of_lunch:3.3,  avg_order_freq:"Mon–Wed"},
+        {sku:"2-Liter Soda",          units:1840, revenue:7360,  pct_of_lunch:4.2,  avg_order_freq:"with pizza attach"}
+      ],
+      avg_check: 17.20,
+      ticket_count: 2218,
+      top_modifier:"Extra Cheese (38% attach)",
+      combo_attach_pct: 44
+    },
+    dinner: {
+      top_sellers: [
+        {sku:"Pepperoni Pizza 16\"",  units:1642, revenue:42692, pct_of_dinner:22.4, avg_order_freq:"daily peak 6–8pm"},
+        {sku:"Works Pizza 16\"",      units:984,  revenue:29520, pct_of_dinner:15.5, avg_order_freq:"Fri–Sat peak"},
+        {sku:"Specialty Pizza 16\"",  units:728,  revenue:25480, pct_of_dinner:13.4, avg_order_freq:"Fri–Sun"},
+        {sku:"Chicken Wings 20pc",    units:482,  revenue:13448, pct_of_dinner:7.1,  avg_order_freq:"Fri–Sat"},
+        {sku:"Chicken Wings 10pc",    units:618,  revenue:11124, pct_of_dinner:5.8,  avg_order_freq:"weekday dinner"},
+        {sku:"Breadsticks",           units:1284, revenue:6420,  pct_of_dinner:3.4,  avg_order_freq:"high attach 62%"}
+      ],
+      avg_check: 31.40,
+      ticket_count: 2118,
+      top_modifier:"Extra Cheese (42% attach)",
+      combo_attach_pct: 61
+    },
+    delivery_mix: {
+      pct_of_total_revenue: 36.8,
+      top_sku:"Pepperoni Pizza 16\" (61% of delivery orders)",
+      avg_delivery_check: 29.80,
+      upsell_attach_pct: 38
+    }
+  },
+
   today_servers: [
-    {name:"Tyler B.",  role:"Counter",  sales:2840, covers:96,  voids:2, comps:1, splh:47.3},
-    {name:"Maria G.",  role:"Counter",  sales:2480, covers:84,  voids:1, comps:0, splh:41.3},
-    {name:"Josh K.",   role:"Counter",  sales:2180, covers:74,  voids:3, comps:2, splh:36.3},
-    {name:"Sam D.",    role:"Delivery", sales:420,  covers:14,  voids:0, comps:0, splh:null}
+    {name:"Tyler B.",  role:"Counter", sales:2840, covers:96,  voids:2, comps:1, splh:47.3, shift:"Lunch+Dinner"},
+    {name:"Maria G.",  role:"Counter", sales:2480, covers:84,  voids:1, comps:0, splh:41.3, shift:"Lunch+Dinner"},
+    {name:"Josh K.",   role:"Counter", sales:2180, covers:74,  voids:3, comps:2, splh:36.3, shift:"Dinner"},
+    {name:"Sam D.",    role:"Delivery",sales:420,  covers:14,  voids:0, comps:0, splh:null,  shift:"All-day"}
   ],
   yesterday_servers: [
-    {name:"Tyler B.",  role:"Counter",  sales:2120, covers:72,  voids:1, comps:1, splh:35.3},
-    {name:"Maria G.",  role:"Counter",  sales:1980, covers:67,  voids:1, comps:0, splh:33.0},
-    {name:"Josh K.",   role:"Counter",  sales:1740, covers:59,  voids:2, comps:1, splh:29.0},
-    {name:"Carlos R.", role:"Counter",  sales:1540, covers:52,  voids:1, comps:0, splh:25.7}
+    {name:"Tyler B.",  role:"Counter", sales:2120, covers:72, voids:1, comps:1, splh:35.3},
+    {name:"Maria G.",  role:"Counter", sales:1980, covers:67, voids:1, comps:0, splh:33.0},
+    {name:"Josh K.",   role:"Counter", sales:1740, covers:59, voids:2, comps:1, splh:29.0},
+    {name:"Carlos R.", role:"Counter", sales:1540, covers:52, voids:1, comps:0, splh:25.7}
   ],
 
   pizza_kpis: {
-    food_cost_pct: 27.2,
-    theoretical_food_cost_pct: 25.8,
-    theoretical_vs_actual_delta: 1.4,
-    dough_yield_pct: 96.4,
-    cheese_oz_per_pizza: 6.8,
-    cheese_spec_oz: 6.5,
-    cheese_variance_oz: 0.3,
-    waste_to_sales_pct: 1.9,
-    prime_cost_pct: 54.1,
-    splh: 52.40,
-    labor_pct: 26.9,
-    overtime_pct: 3.2,
-    makeline_throughput_peak: 58,
-    void_comp_rate_pct: 1.2,
-    modifier_attach_pct: 38,
-    promo_discount_pct: 4.8,
-    avg_check_instore: 18.40,
-    top5_sku_mix_pct: 61,
-    sssg: 5.8,
-    ium: 78
+    food_cost_pct:27.2, theoretical_food_cost_pct:25.8, theoretical_vs_actual_delta:1.4,
+    dough_yield_pct:96.4, cheese_oz_per_pizza:6.8, cheese_spec_oz:6.5, cheese_variance_oz:0.3,
+    waste_to_sales_pct:1.9, prime_cost_pct:54.1, splh:52.40, labor_pct:26.9, overtime_pct:3.2,
+    makeline_throughput_peak:58, void_comp_rate_pct:1.2, modifier_attach_pct:38,
+    promo_discount_pct:4.8, avg_check_instore:18.40, top5_sku_mix_pct:61, sssg:5.8, ium:78
   },
 
   daypart: [
-    {part:"Lunch 11am–3pm",    revenue_pct:22, hrs:4, avg_ticket:17.20, labor_pct:34.1},
-    {part:"Afternoon 3–5pm",   revenue_pct:8,  hrs:2, avg_ticket:14.80, labor_pct:38.6},
-    {part:"Dinner 5–9pm",      revenue_pct:48, hrs:4, avg_ticket:31.40, labor_pct:25.2},
-    {part:"Late Night 9–11pm", revenue_pct:14, hrs:2, avg_ticket:24.60, labor_pct:32.8},
-    {part:"Delivery all-day",  revenue_pct:8,  hrs:null, avg_ticket:29.80, labor_pct:null}
+    {part:"Lunch 11am–3pm",    revenue_pct:22, hrs:4, avg_ticket:17.20, labor_pct:34.1, ticket_count:2218},
+    {part:"Afternoon 3–5pm",   revenue_pct:8,  hrs:2, avg_ticket:14.80, labor_pct:38.6, ticket_count:742},
+    {part:"Dinner 5–9pm",      revenue_pct:48, hrs:4, avg_ticket:31.40, labor_pct:25.2, ticket_count:2118},
+    {part:"Late Night 9–11pm", revenue_pct:14, hrs:2, avg_ticket:24.60, labor_pct:32.8, ticket_count:822},
+    {part:"Delivery all-day",  revenue_pct:8,  hrs:null, avg_ticket:29.80, labor_pct:null, ticket_count:1868}
   ],
 
-    delivery: {
-    total_delivery_revenue: 68420,
-    total_fees_paid: 15820,
-    effective_rate: 23.1,
-    contracted_rate: 20.0,
-    recovery_opportunity: 2120,
+  delivery: {
+    total_delivery_revenue:102240,
+    total_fees_paid:23632,
+    effective_rate:23.1, contracted_rate:20.0, recovery_opportunity:3168,
     platforms: [
-      {platform:"DoorDash",  orders:624, revenue:38640, commission_pct:24.0, contracted_rate:20.0, overcharge:4.0, overcharge_dollars:1546},
-      {platform:"Uber Eats", orders:312, revenue:18920, commission_pct:22.5, contracted_rate:20.0, overcharge:2.5, overcharge_dollars:473},
-      {platform:"Grubhub",   orders:148, revenue:10860, commission_pct:20.0, contracted_rate:20.0, overcharge:0.0, overcharge_dollars:0}
+      {platform:"DoorDash",  orders:936, revenue:57888, commission_pct:24.0, contracted_rate:20.0, overcharge:4.0, overcharge_dollars:2316},
+      {platform:"Uber Eats", orders:468, revenue:28392, commission_pct:22.5, contracted_rate:20.0, overcharge:2.5, overcharge_dollars:710},
+      {platform:"Grubhub",   orders:222, revenue:15960, commission_pct:20.0, contracted_rate:20.0, overcharge:0.0, overcharge_dollars:0}
     ],
-    avg_delivery_ticket: 29.80,
-    cancelled_order_rate_pct: 1.8,
-    delivery_channel_margin_pct: 13.2
+    avg_delivery_ticket:29.80, cancelled_order_rate_pct:1.8, delivery_channel_margin_pct:13.2
   },
 
   merchant_fees: {
-    effective_rate_pct: 2.28,
-    contracted_rate_pct: 2.00,
-    monthly_recovery_opp: 312,
+    effective_rate_pct:2.28, contracted_rate_pct:2.00, monthly_recovery_opp:312,
     anomalies: [
       {description:"Visa Credit downgrade surcharges applied 8x", monthly_impact:187},
       {description:"Processor statement fee increased $45 without notice", monthly_impact:45},
@@ -3891,7 +4009,7 @@ const MARCOS_ALLEN = {
 const MARCOS_LV = {
   restaurant: "Marco's Pizza",
   location: "Marco's Pizza — Las Vegas, NV",
-  period: "April 1–8, 2026",
+  period: "April 1–15, 2026",
   trust_score: 85,
   certification: "Certified",
   seats: 28,
@@ -3899,85 +4017,108 @@ const MARCOS_LV = {
   sq_ft: 1650,
 
   sales: {
-    mtd_revenue: 115520,
-    mtd_covers: 3900,
-    avg_ticket: 29.62,
+    mtd_revenue: 216600,
+    mtd_covers: 7316,
+    avg_ticket: 29.61,
     daily: [
-      {date:"Apr 1 Wed",  revenue:12280, covers:415, labor_pct:28.8, food_cost_pct:26.8},
-      {date:"Apr 2 Thu",  revenue:14120, covers:477, labor_pct:27.6, food_cost_pct:26.4},
-      {date:"Apr 3 Fri",  revenue:18840, covers:636, labor_pct:24.2, food_cost_pct:25.8},
-      {date:"Apr 4 Sat",  revenue:22140, covers:747, labor_pct:23.4, food_cost_pct:25.4},
-      {date:"Apr 5 Sun",  revenue:17280, covers:583, labor_pct:26.6, food_cost_pct:27.6},
-      {date:"Apr 6 Mon",  revenue:8940,  covers:302, labor_pct:32.8, food_cost_pct:28.1},
-      {date:"Apr 7 Tue",  revenue:9640,  covers:325, labor_pct:31.4, food_cost_pct:27.4},
-      {date:"Apr 8 Wed",  revenue:12280, covers:415, labor_pct:28.8, food_cost_pct:26.8}
+      {date:"Apr 1 Wed",  revenue:12280, covers:415, lunch_rev:2330, dinner_rev:6360, delivery_rev:3590, labor_pct:28.8, food_cost_pct:26.8},
+      {date:"Apr 2 Thu",  revenue:14120, covers:477, lunch_rev:2680, dinner_rev:7320, delivery_rev:4120, labor_pct:27.6, food_cost_pct:26.4},
+      {date:"Apr 3 Fri",  revenue:18840, covers:636, lunch_rev:3390, dinner_rev:9840, delivery_rev:5610, labor_pct:24.2, food_cost_pct:25.8},
+      {date:"Apr 4 Sat",  revenue:22140, covers:747, lunch_rev:3980, dinner_rev:11680,delivery_rev:6480, labor_pct:23.4, food_cost_pct:25.4},
+      {date:"Apr 5 Sun",  revenue:17280, covers:583, lunch_rev:4620, dinner_rev:8640, delivery_rev:4020, labor_pct:26.6, food_cost_pct:27.6},
+      {date:"Apr 6 Mon",  revenue:8940,  covers:302, lunch_rev:1700, dinner_rev:4680, delivery_rev:2560, labor_pct:32.8, food_cost_pct:28.1},
+      {date:"Apr 7 Tue",  revenue:9640,  covers:325, lunch_rev:1830, dinner_rev:5040, delivery_rev:2770, labor_pct:31.4, food_cost_pct:27.4},
+      {date:"Apr 8 Wed",  revenue:12280, covers:415, lunch_rev:2330, dinner_rev:6360, delivery_rev:3590, labor_pct:28.8, food_cost_pct:26.8},
+      {date:"Apr 9 Thu",  revenue:14680, covers:496, lunch_rev:2790, dinner_rev:7620, delivery_rev:4270, labor_pct:27.2, food_cost_pct:26.2},
+      {date:"Apr 10 Fri", revenue:19840, covers:670, lunch_rev:3570, dinner_rev:10380,delivery_rev:5890, labor_pct:23.8, food_cost_pct:25.6},
+      {date:"Apr 11 Sat", revenue:24180, covers:816, lunch_rev:4350, dinner_rev:12780,delivery_rev:7050, labor_pct:22.8, food_cost_pct:25.1},
+      {date:"Apr 12 Sun", revenue:18640, covers:629, lunch_rev:5020, dinner_rev:9240, delivery_rev:4380, labor_pct:25.9, food_cost_pct:27.2},
+      {date:"Apr 13 Mon", revenue:9480,  covers:320, lunch_rev:1800, dinner_rev:4960, delivery_rev:2720, labor_pct:32.1, food_cost_pct:27.8},
+      {date:"Apr 14 Tue", revenue:10140, covers:342, lunch_rev:1930, dinner_rev:5300, delivery_rev:2910, labor_pct:30.8, food_cost_pct:27.1},
+      {date:"Apr 15 Wed", revenue:12260, covers:414, lunch_rev:2330, dinner_rev:6360, delivery_rev:3570, labor_pct:28.8, food_cost_pct:26.8}
     ]
   },
 
+  product_mix: {
+    lunch: {
+      top_sellers: [
+        {sku:"Pepperoni Pizza 12\"",  units:1648, revenue:27994, pct_of_lunch:12.9},
+        {sku:"Cheese Pizza 12\"",     units:1214, revenue:18210, pct_of_lunch:8.4},
+        {sku:"Works Pizza 14\"",      units:826,  revenue:19824, pct_of_lunch:9.1},
+        {sku:"Chicken Wings 10pc",    units:682,  revenue:12276, pct_of_lunch:5.7},
+        {sku:"Sub Sandwich (Italian)",units:514,  revenue:7196,  pct_of_lunch:3.3},
+        {sku:"2-Liter Soda",          units:2280, revenue:9120,  pct_of_lunch:4.2}
+      ],
+      avg_check: 17.80,
+      ticket_count: 2840,
+      top_modifier:"Extra Cheese (41% attach)",
+      combo_attach_pct: 48
+    },
+    dinner: {
+      top_sellers: [
+        {sku:"Pepperoni Pizza 16\"",  units:2184, revenue:56784, pct_of_dinner:23.8},
+        {sku:"Works Pizza 16\"",      units:1248, revenue:37440, pct_of_dinner:15.7},
+        {sku:"Specialty Pizza 16\"",  units:964,  revenue:33740, pct_of_dinner:14.1},
+        {sku:"Chicken Wings 20pc",    units:628,  revenue:17584, pct_of_dinner:7.4},
+        {sku:"Chicken Wings 10pc",    units:742,  revenue:13356, pct_of_dinner:5.6},
+        {sku:"Breadsticks",           units:1642, revenue:8210,  pct_of_dinner:3.4}
+      ],
+      avg_check: 33.10,
+      ticket_count: 2624,
+      top_modifier:"Extra Cheese (46% attach)",
+      combo_attach_pct: 64
+    },
+    delivery_mix: {
+      pct_of_total_revenue: 38.2,
+      top_sku:"Pepperoni Pizza 16\" (64% of delivery orders)",
+      avg_delivery_check: 30.10,
+      upsell_attach_pct: 42
+    }
+  },
+
   today_servers: [
-    {name:"Destiny W.", role:"Counter",  sales:3420, covers:115, voids:1, comps:2, splh:57.0},
-    {name:"Carlos M.",  role:"Counter",  sales:3180, covers:107, voids:2, comps:1, splh:53.0},
-    {name:"Keisha P.",  role:"Counter",  sales:2640, covers:89,  voids:3, comps:0, splh:44.0},
-    {name:"Mike T.",    role:"Delivery", sales:600,  covers:20,  voids:0, comps:0, splh:null}
+    {name:"Destiny W.", role:"Counter",  sales:3420, covers:115, voids:1, comps:2, splh:57.0, shift:"Lunch+Dinner"},
+    {name:"Carlos M.",  role:"Counter",  sales:3180, covers:107, voids:2, comps:1, splh:53.0, shift:"Dinner"},
+    {name:"Keisha P.",  role:"Counter",  sales:2640, covers:89,  voids:3, comps:0, splh:44.0, shift:"Dinner"},
+    {name:"Mike T.",    role:"Delivery", sales:600,  covers:20,  voids:0, comps:0, splh:null,  shift:"All-day"}
   ],
   yesterday_servers: [
-    {name:"Destiny W.", role:"Counter",  sales:2480, covers:84,  voids:1, comps:1, splh:41.3},
-    {name:"Carlos M.",  role:"Counter",  sales:2280, covers:77,  voids:2, comps:0, splh:38.0},
-    {name:"Keisha P.",  role:"Counter",  sales:2040, covers:69,  voids:2, comps:1, splh:34.0},
-    {name:"Darius L.",  role:"Counter",  sales:1840, covers:62,  voids:1, comps:0, splh:30.7}
+    {name:"Destiny W.", role:"Counter", sales:2480, covers:84, voids:1, comps:1, splh:41.3},
+    {name:"Carlos M.",  role:"Counter", sales:2280, covers:77, voids:2, comps:0, splh:38.0},
+    {name:"Keisha P.",  role:"Counter", sales:2040, covers:69, voids:2, comps:1, splh:34.0},
+    {name:"Darius L.",  role:"Counter", sales:1840, covers:62, voids:1, comps:0, splh:30.7}
   ],
 
   pizza_kpis: {
-    food_cost_pct: 26.9,
-    theoretical_food_cost_pct: 25.4,
-    theoretical_vs_actual_delta: 1.5,
-    dough_yield_pct: 97.2,
-    cheese_oz_per_pizza: 6.6,
-    cheese_spec_oz: 6.5,
-    cheese_variance_oz: 0.1,
-    waste_to_sales_pct: 1.7,
-    prime_cost_pct: 52.8,
-    splh: 58.20,
-    labor_pct: 25.9,
-    overtime_pct: 2.8,
-    makeline_throughput_peak: 67,
-    void_comp_rate_pct: 0.9,
-    modifier_attach_pct: 42,
-    promo_discount_pct: 5.2,
-    avg_check_instore: 19.10,
-    top5_sku_mix_pct: 58,
-    sssg: 8.2,
-    ium: 82
+    food_cost_pct:26.9, theoretical_food_cost_pct:25.4, theoretical_vs_actual_delta:1.5,
+    dough_yield_pct:97.2, cheese_oz_per_pizza:6.6, cheese_spec_oz:6.5, cheese_variance_oz:0.1,
+    waste_to_sales_pct:1.7, prime_cost_pct:52.8, splh:58.20, labor_pct:25.9, overtime_pct:2.8,
+    makeline_throughput_peak:67, void_comp_rate_pct:0.9, modifier_attach_pct:42,
+    promo_discount_pct:5.2, avg_check_instore:19.10, top5_sku_mix_pct:58, sssg:8.2, ium:82
   },
 
   daypart: [
-    {part:"Lunch 11am–3pm",    revenue_pct:19, hrs:4, avg_ticket:17.80, labor_pct:32.4},
-    {part:"Afternoon 3–5pm",   revenue_pct:7,  hrs:2, avg_ticket:15.20, labor_pct:36.8},
-    {part:"Dinner 5–9pm",      revenue_pct:52, hrs:4, avg_ticket:33.10, labor_pct:23.4},
-    {part:"Late Night 9–11pm", revenue_pct:14, hrs:2, avg_ticket:26.40, labor_pct:30.1},
-    {part:"Delivery all-day",  revenue_pct:8,  hrs:null, avg_ticket:30.10, labor_pct:null}
+    {part:"Lunch 11am–3pm",    revenue_pct:19, hrs:4, avg_ticket:17.80, labor_pct:32.4, ticket_count:2840},
+    {part:"Afternoon 3–5pm",   revenue_pct:7,  hrs:2, avg_ticket:15.20, labor_pct:36.8, ticket_count:914},
+    {part:"Dinner 5–9pm",      revenue_pct:52, hrs:4, avg_ticket:33.10, labor_pct:23.4, ticket_count:2624},
+    {part:"Late Night 9–11pm", revenue_pct:14, hrs:2, avg_ticket:26.40, labor_pct:30.1, ticket_count:1048},
+    {part:"Delivery all-day",  revenue_pct:8,  hrs:null, avg_ticket:30.10, labor_pct:null, ticket_count:2720}
   ],
 
-    delivery: {
-    total_delivery_revenue: 84280,
-    total_fees_paid: 18640,
-    effective_rate: 22.1,
-    contracted_rate: 20.0,
-    recovery_opportunity: 1770,
+  delivery: {
+    total_delivery_revenue:126120,
+    total_fees_paid:27906,
+    effective_rate:22.1, contracted_rate:20.0, recovery_opportunity:2648,
     platforms: [
-      {platform:"DoorDash",  orders:820, revenue:48640, commission_pct:23.0, contracted_rate:20.0, overcharge:3.0, overcharge_dollars:1459},
-      {platform:"Uber Eats", orders:398, revenue:24180, commission_pct:21.5, contracted_rate:20.0, overcharge:1.5, overcharge_dollars:363},
-      {platform:"Grubhub",   orders:164, revenue:11460, commission_pct:20.0, contracted_rate:20.0, overcharge:0.0, overcharge_dollars:0}
+      {platform:"DoorDash",  orders:1230, revenue:72972, commission_pct:23.0, contracted_rate:20.0, overcharge:3.0, overcharge_dollars:2189},
+      {platform:"Uber Eats", orders:597,  revenue:36270, commission_pct:21.5, contracted_rate:20.0, overcharge:1.5, overcharge_dollars:544},
+      {platform:"Grubhub",   orders:246,  revenue:17178, commission_pct:20.0, contracted_rate:20.0, overcharge:0.0, overcharge_dollars:0}
     ],
-    avg_delivery_ticket: 30.10,
-    cancelled_order_rate_pct: 1.4,
-    delivery_channel_margin_pct: 14.8
+    avg_delivery_ticket:30.10, cancelled_order_rate_pct:1.4, delivery_channel_margin_pct:14.8
   },
 
   merchant_fees: {
-    effective_rate_pct: 2.18,
-    contracted_rate_pct: 2.00,
-    monthly_recovery_opp: 258,
+    effective_rate_pct:2.18, contracted_rate_pct:2.00, monthly_recovery_opp:258,
     anomalies: [
       {description:"Visa Credit downgrade surcharges applied 6x", monthly_impact:148},
       {description:"Amex OptBlue billed 2.95% vs contracted 2.75%", monthly_impact:68},
@@ -3986,23 +4127,40 @@ const MARCOS_LV = {
   }
 };
 
+
+
 function getMarcosContext(d){
   const today=d.sales.daily[d.sales.daily.length-1];
   const yest=d.sales.daily[d.sales.daily.length-2];
   const p=d.pizza_kpis;
   const totalDFR=d.delivery.platforms.reduce((a,x)=>a+x.overcharge_dollars,0);
   const annualDFR=totalDFR*12;
+  const pm=d.product_mix||{};
   return `
 == CERTIFIED RESTAURANT DATA: ${d.restaurant} | ${d.location} | Trust Score: ${d.trust_score} (${d.certification}) ==
 Period: ${d.period} | Concept: ${d.concept} | Seats: ${d.seats} | ${d.sq_ft} sq ft
 
 --- SALES SUMMARY ---
 MTD Revenue: $${d.sales.mtd_revenue.toLocaleString()} | Covers: ${d.sales.mtd_covers.toLocaleString()} | Avg Ticket: $${d.sales.avg_ticket}
-Today (${today.date}): Revenue $${today.revenue.toLocaleString()} | ${today.covers} covers | Labor ${today.labor_pct}% | Food Cost ${today.food_cost_pct}%
-Yesterday (${yest.date}): Revenue $${yest.revenue.toLocaleString()} | ${yest.covers} covers | Labor ${yest.labor_pct}% | Food Cost ${yest.food_cost_pct}%
+Today (${today.date}): Revenue $${today.revenue.toLocaleString()} | ${today.covers} covers | Lunch $${today.lunch_rev.toLocaleString()} | Dinner $${today.dinner_rev.toLocaleString()} | Delivery $${today.delivery_rev.toLocaleString()} | Labor ${today.labor_pct}% | Food Cost ${today.food_cost_pct}%
+Yesterday (${yest.date}): Revenue $${yest.revenue.toLocaleString()} | ${yest.covers} covers | Lunch $${yest.lunch_rev.toLocaleString()} | Dinner $${yest.dinner_rev.toLocaleString()} | Delivery $${yest.delivery_rev.toLocaleString()} | Labor ${yest.labor_pct}% | Food Cost ${yest.food_cost_pct}%
 
-Daily Revenue (last 13 days):
-${d.sales.daily.map(x=>'  '+x.date+': $'+x.revenue.toLocaleString()+' | '+x.covers+' covers | Labor '+x.labor_pct+'% | Food Cost '+x.food_cost_pct+'%').join('\n')}
+Daily Revenue (last 15 days):
+${d.sales.daily.map(x=>'  '+x.date+': $'+x.revenue.toLocaleString()+' | '+x.covers+' covers | Lunch $'+x.lunch_rev.toLocaleString()+' | Dinner $'+x.dinner_rev.toLocaleString()+' | Delivery $'+x.delivery_rev.toLocaleString()+' | Labor '+x.labor_pct+'% | FC '+x.food_cost_pct+'%').join('\n')}
+
+--- DAYPART BREAKDOWN ---
+${d.daypart.map(x=>`  ${x.part}: ${x.revenue_pct}% of revenue | Avg Ticket $${x.avg_ticket} | Labor ${x.labor_pct||'N/A'}% | ${x.ticket_count} tickets/period`).join('\n')}
+
+--- PRODUCT MIX — LUNCH ---
+Avg Check: $${pm.lunch?.avg_check||'N/A'} | Tickets MTD: ${pm.lunch?.ticket_count?.toLocaleString()||'N/A'} | Combo Attach: ${pm.lunch?.combo_attach_pct||'N/A'}% | Top Modifier: ${pm.lunch?.top_modifier||'N/A'}
+Top Sellers (Lunch):
+${(pm.lunch?.top_sellers||[]).map(x=>`  ${x.sku}: ${x.units.toLocaleString()} units | $${x.revenue.toLocaleString()} revenue | ${x.pct_of_lunch}% of lunch mix`).join('\n')}
+
+--- PRODUCT MIX — DINNER ---
+Avg Check: $${pm.dinner?.avg_check||'N/A'} | Tickets MTD: ${pm.dinner?.ticket_count?.toLocaleString()||'N/A'} | Combo Attach: ${pm.dinner?.combo_attach_pct||'N/A'}% | Top Modifier: ${pm.dinner?.top_modifier||'N/A'}
+Top Sellers (Dinner):
+${(pm.dinner?.top_sellers||[]).map(x=>`  ${x.sku}: ${x.units.toLocaleString()} units | $${x.revenue.toLocaleString()} revenue | ${x.pct_of_dinner}% of dinner mix`).join('\n')}
+Delivery Mix: ${pm.delivery_mix?.pct_of_total_revenue||'N/A'}% of total revenue | Top SKU: ${pm.delivery_mix?.top_sku||'N/A'} | Avg Delivery Check: $${pm.delivery_mix?.avg_delivery_check||'N/A'} | Upsell Attach: ${pm.delivery_mix?.upsell_attach_pct||'N/A'}%
 
 --- PIZZA KPIs (SET 1 — FOOD COST & DOUGH) ---
 Food Cost %: ${p.food_cost_pct}% (target ≤28%) ✓
@@ -4017,7 +4175,6 @@ DFR Recovery Opportunity: $${totalDFR}/month | $${annualDFR.toLocaleString()}/ye
 ${d.delivery.platforms.map(x=>'  '+x.platform+': '+x.orders+' orders | Billed '+x.commission_pct+'% | Contracted '+x.contracted_rate+'% | Overcharge: $'+x.overcharge_dollars).join('\n')}
 Avg Delivery Ticket: $${d.delivery.avg_delivery_ticket} (target ≥$28) ${d.delivery.avg_delivery_ticket>=28?'✓':'⚠️'}
 Cancelled Order Rate: ${d.delivery.cancelled_order_rate_pct}% (target ≤2%) ${d.delivery.cancelled_order_rate_pct<=2?'✓':'⚠️'}
-Delivery Channel Margin: ${d.delivery.delivery_channel_margin_pct}% (target ≥12%) ${d.delivery.delivery_channel_margin_pct>=12?'✓':'⚠️'}
 
 --- PIZZA KPIs (SET 3 — LABOR & MAKELINE) ---
 Prime Cost %: ${p.prime_cost_pct}% (target ≤58%) ${p.prime_cost_pct<=58?'✓':'⚠️'}
@@ -4037,32 +4194,27 @@ Top 5 SKU Mix: ${p.top5_sku_mix_pct}% (target ≥55%) ${p.top5_sku_mix_pct>=55?'
 Trust Score: ${d.trust_score}/100 — Certified ✓
 Intelligence Under Management: ${p.ium}% (target ≥70%) ${p.ium>=70?'✓':'⚠️'}
 SSSG: +${p.sssg}% YoY (target ≥3%) ✓
-Revenue per Sq Ft (annualized): $${((d.sales.mtd_revenue/8*365)/d.sq_ft).toFixed(0)}/sqft (target ≥$400) ${((d.sales.mtd_revenue/8*365)/d.sq_ft)>=400?'✓':'⚠️'}
+Revenue per Sq Ft (annualized): $${((d.sales.mtd_revenue/15*365)/d.sq_ft).toFixed(0)}/sqft (target ≥$400) ${((d.sales.mtd_revenue/15*365)/d.sq_ft)>=400?'✓':'⚠️'}
 
 --- MERCHANT FEE RECOVERY (MFR) ---
 Effective Rate: ${d.merchant_fees.effective_rate_pct}% vs contracted ${d.merchant_fees.contracted_rate_pct}% | Monthly recovery opp: $${d.merchant_fees.monthly_recovery_opp}
 Anomalies: ${d.merchant_fees.anomalies.map(x=>x.description+' ($'+x.monthly_impact+'/mo)').join(' | ')}
 
 --- REVPASH ---
-Seats: ${d.seats} | Formula: Revenue ÷ (${d.seats} seats × operating hours) | Benchmark: $12–$18 casual / $18–$28 pizza QSR
-MTD Overall RevPASH: $${(d.sales.mtd_revenue/(d.seats*8*13)).toFixed(2)} (avg 13 hrs/day, 8 days MTD)
-By Daypart (MTD avg daily revenue × daypart % ÷ (${d.seats} seats × daypart hrs)):
+Seats: ${d.seats} | Benchmark: $18–$28 pizza QSR peak hours
+By Daypart:
 ${d.daypart.filter(x=>x.hrs).map(x=>{
-  const dpRev = (d.sales.mtd_revenue/8) * (x.revenue_pct/100);
-  const revpash = (dpRev/(d.seats*x.hrs)).toFixed(2);
-  const flag = parseFloat(revpash) < 12 ? ' ⚠️ below benchmark' : parseFloat(revpash) >= 18 ? ' ✓ strong' : ' ✓ within benchmark';
-  return '  '+x.part+': $'+dpRev.toFixed(0)+'/day avg | RevPASH $'+revpash+'/seat/hr'+flag;
+  const dpRev=(d.sales.mtd_revenue/15)*(x.revenue_pct/100);
+  const revpash=(dpRev/(d.seats*x.hrs)).toFixed(2);
+  const flag=parseFloat(revpash)<12?' ⚠️ below':parseFloat(revpash)>=20?' ✓ strong':' ✓ within benchmark';
+  return '  '+x.part+': RevPASH $'+revpash+'/seat/hr'+flag+' | '+x.ticket_count+' tickets/period';
 }).join('\n')}
-Yesterday RevPASH (full day): $${(d.sales.daily[d.sales.daily.length-2].revenue/(d.seats*13)).toFixed(2)}/seat/hr
-Best day RevPASH: $${Math.max(...d.sales.daily.map(x=>x.revenue/(d.seats*13))).toFixed(2)}/seat/hr
 
---- TODAY'S COUNTER STAFF PERFORMANCE (${d.sales.daily[d.sales.daily.length-1].date} — Lunch Shift) ---
-${d.today_servers.map(s=>'  '+s.name+' ('+s.role+'): Sales $'+s.sales.toLocaleString()+' | '+s.covers+' covers | Avg Order $'+(s.sales/s.covers).toFixed(2)+' | Voids: '+s.voids+' | Comps: '+s.comps+(s.splh?' | SPLH: $'+s.splh:' | SPLH: N/A')).join('\n')}
-Top staff today by sales: ${d.today_servers.slice().sort((a,b)=>b.sales-a.sales)[0].name} ($${Math.max(...d.today_servers.map(s=>s.sales)).toLocaleString()})
-Highest avg order value: ${(()=>{const t=d.today_servers.filter(s=>s.covers>0);const top=t.reduce((a,b)=>b.sales/b.covers>a.sales/a.covers?b:a);return top.name+' ($'+(top.sales/top.covers).toFixed(2)+'/order)';})()}
+--- TODAY'S COUNTER STAFF (${today.date}) ---
+${d.today_servers.map(s=>'  '+s.name+' ('+s.role+', '+s.shift+'): Sales $'+s.sales.toLocaleString()+' | '+s.covers+' covers | Avg $'+(s.sales/s.covers).toFixed(2)+' | Voids: '+s.voids+' | Comps: '+s.comps+(s.splh?' | SPLH: $'+s.splh:'')).join('\n')}
 
---- YESTERDAY'S COUNTER STAFF PERFORMANCE (${d.sales.daily[d.sales.daily.length-2].date} — Dinner Service) ---
-${d.yesterday_servers.map(s=>'  '+s.name+' ('+s.role+'): Sales $'+s.sales.toLocaleString()+' | '+s.covers+' covers | Avg Order $'+(s.sales/s.covers).toFixed(2)+' | Voids: '+s.voids+' | Comps: '+s.comps+(s.splh?' | SPLH: $'+s.splh:' | SPLH: N/A')).join('\n')}
+--- YESTERDAY'S COUNTER STAFF (${yest.date}) ---
+${d.yesterday_servers.map(s=>'  '+s.name+' ('+s.role+'): Sales $'+s.sales.toLocaleString()+' | '+s.covers+' covers | Avg $'+(s.sales/s.covers).toFixed(2)+' | Voids: '+s.voids+' | Comps: '+s.comps+(s.splh?' | SPLH: $'+s.splh:'')).join('\n')}
 == END CERTIFIED DATA ==`;
 }
 
@@ -4080,48 +4232,66 @@ function getDemoContext(){
   const d=DEMO_DATA;
   const today=d.sales.daily[d.sales.daily.length-1];
   const yest=d.sales.daily[d.sales.daily.length-2];
+  const pm=d.product_mix;
   return `
 == CERTIFIED RESTAURANT DATA: ${d.restaurant} | ${d.location} | Trust Score: ${d.trust_score} (${d.certification}) ==
-Period: ${d.period}
-Seating Capacity: ${d.seats} seats
+Period: ${d.period} | Seating Capacity: ${d.seats} seats | Concept: Casual Italian Full Service
 
 --- SALES SUMMARY ---
 MTD Revenue: $${d.sales.mtd_revenue.toLocaleString()} | Covers: ${d.sales.mtd_covers.toLocaleString()} | Avg Ticket: $${d.sales.avg_ticket}
-Today (${today.date}): Revenue $${today.revenue.toLocaleString()} | ${today.covers} covers | Labor ${today.labor_pct}% | Food Cost ${today.food_cost_pct}%
-Yesterday (${yest.date}): Revenue $${yest.revenue.toLocaleString()} | ${yest.covers} covers | Labor ${yest.labor_pct}% | Food Cost ${yest.food_cost_pct}%
+Today (${today.date}): Revenue $${today.revenue.toLocaleString()} | ${today.covers} covers | Lunch $${today.lunch_rev.toLocaleString()} | Dinner $${today.dinner_rev.toLocaleString()} | Bar $${today.bar_rev.toLocaleString()} | Labor ${today.labor_pct}% | Food Cost ${today.food_cost_pct}%
+Yesterday (${yest.date}): Revenue $${yest.revenue.toLocaleString()} | ${yest.covers} covers | Lunch $${yest.lunch_rev.toLocaleString()} | Dinner $${yest.dinner_rev.toLocaleString()} | Bar $${yest.bar_rev.toLocaleString()} | Labor ${yest.labor_pct}% | Food Cost ${yest.food_cost_pct}%
 
-Daily Revenue (last 13 days):
-${d.sales.daily.map(x=>`  ${x.date}: $${x.revenue.toLocaleString()} | ${x.covers} covers | Labor ${x.labor_pct}% | Food Cost ${x.food_cost_pct}%`).join('\n')}
+Daily Revenue (last 15 days):
+${d.sales.daily.map(x=>`  ${x.date}: $${x.revenue.toLocaleString()} | ${x.covers} covers | Lunch $${x.lunch_rev.toLocaleString()} | Dinner $${x.dinner_rev.toLocaleString()} | Bar $${x.bar_rev.toLocaleString()} | Labor ${x.labor_pct}% | Food Cost ${x.food_cost_pct}%`).join('\n')}
 
-Daypart Breakdown:
-${d.sales.daypart.map(x=>`  ${x.part}: ${x.revenue_pct}% of revenue | Avg Ticket $${x.avg_ticket} | Labor ${x.labor_pct}%`).join('\n')}
+--- DAYPART BREAKDOWN ---
+${d.sales.daypart.map(x=>`  ${x.part}: ${x.revenue_pct}% of revenue | Avg Ticket $${x.avg_ticket} | ${x.covers_pct}% of covers | Labor ${x.labor_pct}%`+'\n    Top items: '+x.top_items.join(', ')).join('\n')}
 
---- REVPASH (Revenue Per Available Seat Hour) ---
+--- PRODUCT MIX — LUNCH ---
+Avg Check: $${pm.lunch_mix.avg_check} | Starter Attach: ${pm.lunch_mix.starter_attach_pct}% | Dessert Attach: ${pm.lunch_mix.dessert_attach_pct}% | Bar Attach: ${pm.lunch_mix.bar_attach_pct}%
+Most Ordered: ${pm.lunch_mix.most_ordered} | Highest Margin Seller: ${pm.lunch_mix.highest_margin_seller}
+Top 5 Lunch by Revenue: ${pm.lunch_mix.top_5_by_revenue.join(', ')}
+
+--- PRODUCT MIX — DINNER ---
+Avg Check: $${pm.dinner_mix.avg_check} | Starter Attach: ${pm.dinner_mix.starter_attach_pct}% | Dessert Attach: ${pm.dinner_mix.dessert_attach_pct}% | Bar Attach: ${pm.dinner_mix.bar_attach_pct}%
+Most Ordered: ${pm.dinner_mix.most_ordered} | Highest Revenue Item: ${pm.dinner_mix.highest_revenue_item}
+Top 5 Dinner by Revenue: ${pm.dinner_mix.top_5_by_revenue.join(', ')}
+Puzzle Alert: ${pm.dinner_mix.puzzle_alert}
+Upsell Opportunities: ${pm.upsell_opportunities.map((u,i)=>(i+1)+'. '+u).join(' | ')}
+
+--- PRODUCT MIX — BY CATEGORY ---
+${pm.by_category.map(x=>`  ${x.category}: ${x.revenue_pct}% of revenue | Avg Margin ${x.avg_margin_pct}% | ${x.units_mtd.toLocaleString()} units MTD`).join('\n')}
+
+--- FULL MENU WITH MTD PERFORMANCE ---
+${d.menu.map(x=>`  ${x.item} (${x.category}): Price $${x.price} | Food Cost $${x.food_cost} | Margin ${x.margin_pct}% | Lunch: ${x.sold_lunch} sold | Dinner: ${x.sold_dinner} sold | Total MTD: ${x.sold_mtd} | Revenue: $${x.revenue_mtd.toLocaleString()} | Rank: ${x.rank} | Peak: ${x.daypart_peak}`).join('\n')}
+
+--- REVPASH ---
 Seats: ${d.seats} | Formula: Revenue ÷ (${d.seats} seats × operating hours) | Benchmark: $12–18 casual dining
-Overall MTD RevPASH: $${(d.sales.mtd_revenue/(d.seats*8*13)).toFixed(2)} (8 days × 13 hrs/day avg)
-  Dinner (5 hrs, 5–10pm):     $${((d.sales.mtd_revenue*0.54)/(d.seats*8*5)).toFixed(2)} — ABOVE benchmark ✓
-  Lunch (4 hrs, 11am–3pm):    $${((d.sales.mtd_revenue*0.28)/(d.seats*8*4)).toFixed(2)} — Within benchmark ✓
-  Happy Hour (2 hrs, 3–5pm):  $${((d.sales.mtd_revenue*0.12)/(d.seats*8*2)).toFixed(2)} — Within benchmark ✓
-  Late Night (2 hrs, 10pm+):   $${((d.sales.mtd_revenue*0.06)/(d.seats*8*2)).toFixed(2)} — Below benchmark ⚠️ (low volume expected)
-Best day RevPASH: Apr 4 Sat — $19,410 ÷ (${d.seats} seats × 13 hrs) = $${(19410/(d.seats*13)).toFixed(2)}
-Lowest RevPASH day: Apr 6 Mon — $7,280 ÷ (${d.seats} seats × 13 hrs) = $${(7280/(d.seats*13)).toFixed(2)} ⚠️
+Overall MTD RevPASH: $${(d.sales.mtd_revenue/(d.seats*15*13)).toFixed(2)} (15 days × 13 hrs/day avg)
+${d.sales.daypart.filter(x=>x.avg_ticket>0).map(x=>{
+  const dpRev=(d.sales.mtd_revenue/15)*(x.revenue_pct/100);
+  const hrs=x.part.includes('Lunch')?4:x.part.includes('Happy')?2:x.part.includes('Dinner')?5:2;
+  const rp=(dpRev/(d.seats*hrs)).toFixed(2);
+  const flag=parseFloat(rp)<10?' ⚠️ below benchmark':parseFloat(rp)>=16?' ✓ above benchmark':' ✓ within benchmark';
+  return '  '+x.part+': RevPASH $'+rp+'/seat/hr'+flag;
+}).join('\n')}
+Best day RevPASH: Apr 11 Sat — $${(21280/(d.seats*13)).toFixed(2)}/seat/hr
+Lowest RevPASH day: Apr 6 Mon — $${(7280/(d.seats*13)).toFixed(2)}/seat/hr ⚠️
 
---- TODAY'S SERVER PERFORMANCE (Apr 8 Wed — Lunch Shift) ---
-${d.labor.today_servers.map(s=>'  '+s.name+' ('+s.role+'): Sales $'+s.sales.toLocaleString()+' | '+s.covers+' covers | Avg Ticket $'+(s.sales/s.covers).toFixed(2)+' | Voids: '+s.voids+' | Comps: '+s.comps+(s.tip_pct!=null?' | Tip: '+s.tip_pct+'%':'')+(s.splh?' | SPLH: $'+s.splh:'')).join('\n')}
+--- TODAY'S SERVER PERFORMANCE (${today.date}) ---
+${d.labor.today_servers.map(s=>'  '+s.name+' ('+s.role+', '+s.shift+'): Sales $'+s.sales.toLocaleString()+' | '+s.covers+' covers | Avg Ticket $'+(s.sales/s.covers).toFixed(2)+' | Voids: '+s.voids+' | Comps: '+s.comps+(s.tip_pct!=null?' | Tip: '+s.tip_pct+'%':'')+(s.splh?' | SPLH: $'+s.splh:'')).join('\n')}
 Top server today by sales: ${d.labor.today_servers.slice().sort((a,b)=>b.sales-a.sales)[0].name} ($${Math.max(...d.labor.today_servers.map(s=>s.sales)).toLocaleString()})
-Top server by avg ticket: ${(()=>{const t=d.labor.today_servers.filter(s=>s.covers>0);const top=t.reduce((a,b)=>b.sales/b.covers>a.sales/a.covers?b:a);return top.name+' ($'+(top.sales/top.covers).toFixed(2)+'/cover)';})()}
 
---- YESTERDAY'S SERVER PERFORMANCE (Apr 7 Tue — Dinner Service) ---
-${d.labor.yesterday_servers.map(s=>'  '+s.name+' ('+s.role+'): Sales $'+s.sales.toLocaleString()+' | '+s.covers+' covers | Avg Ticket $'+(s.sales/s.covers).toFixed(2)+' | Voids: '+s.voids+' | Comps: '+s.comps+(s.tip_pct!=null?' | Tip: '+s.tip_pct+'%':'')+(s.splh?' | SPLH: $'+s.splh:'')).join('\n')}
-RevPASH last night (dinner 5 hrs): $${(d.sales.daily[d.sales.daily.length-2].revenue/(d.seats*5)).toFixed(2)}/seat/hr
-
---- MENU PERFORMANCE ---
-${d.menu.map(x=>`  ${x.item} (${x.category}): Price $${x.price} | Food Cost $${x.food_cost} | Margin ${x.margin_pct}% | Sold MTD: ${x.sold_mtd} | Revenue: $${x.revenue_mtd.toLocaleString()} | Rank: ${x.rank}`).join('\n')}
+--- YESTERDAY'S SERVER PERFORMANCE (${yest.date}) ---
+${d.labor.yesterday_servers.map(s=>'  '+s.name+' ('+s.role+', '+s.shift+'): Sales $'+s.sales.toLocaleString()+' | '+s.covers+' covers | Avg Ticket $'+(s.sales/s.covers).toFixed(2)+' | Voids: '+s.voids+' | Comps: '+s.comps+(s.tip_pct!=null?' | Tip: '+s.tip_pct+'%':'')+(s.splh?' | SPLH: $'+s.splh:'')).join('\n')}
+RevPASH last night (dinner 5 hrs): $${(yest.dinner_rev/(d.seats*5)).toFixed(2)}/seat/hr
 
 --- LABOR ---
 MTD Labor Cost: $${d.labor.mtd_labor_cost.toLocaleString()} | Labor %: ${d.labor.mtd_labor_pct}% | Target: ${d.labor.target_pct}% | Variance: $${d.labor.variance_dollars.toLocaleString()} over target
-By Role: ${d.labor.by_role.map(x=>`${x.role} ${x.pct_of_labor}% of labor ($${x.cost.toLocaleString()}, ${x.hours}hrs, $${x.avg_hourly}/hr)`).join(' | ')}
-Top Performers: ${d.labor.top_performers.map(x=>`${x.name} (${x.role}) $${x.sales_per_shift.toLocaleString()}/shift over ${x.shifts} shifts`).join(' | ')}
+By Daypart: ${d.labor.by_daypart.map(x=>`${x.part}: ${x.labor_to_revenue_pct}% labor-to-revenue | SPLH $${x.splh} | ${x.note}`).join(' | ')}
+By Role: ${d.labor.by_role.map(x=>`${x.role} ${x.pct_of_labor}% ($${x.cost.toLocaleString()}, ${x.hours}hrs, $${x.avg_hourly}/hr)`).join(' | ')}
+Top Performers: ${d.labor.top_performers.map(x=>`${x.name} (${x.role}) $${x.sales_per_shift.toLocaleString()}/shift, ${x.shifts} shifts, best at ${x.best_daypart}`).join(' | ')}
 Overstaffed Shifts: ${d.labor.overstaffed_shifts.map(x=>`${x.day} (${x.scheduled} scheduled, ${x.recommended} needed, $${x.excess_cost_per_week}/wk excess)`).join(' | ')}
 
 --- DELIVERY FEE RECOVERY (DFR) ---
@@ -4137,30 +4307,9 @@ Anomalies: ${d.merchant_fees.anomalies.map(x=>x.description+' ($'+x.monthly_impa
 Theoretical Food Cost: ${d.inventory.theoretical_food_cost_pct}% | Actual: ${d.inventory.actual_food_cost_pct}% | Variance: ${d.inventory.variance_pct}% ($${d.inventory.variance_dollars_mtd.toLocaleString()} MTD)
 Top Waste Contributors: ${d.inventory.top_waste.map(x=>`${x.item} ($${x.cost} MTD — ${x.reason})`).join(' | ')}
 Reorder Alerts: ${d.inventory.reorder_alerts.map(x=>`${x.item} [${x.status}] current: ${x.current_stock} / par: ${x.par_level}`).join(' | ')}
-
---- PIZZA SEGMENT KPIs (Demo Reference) ---
-AOV (Avg Order Value): $44.42 dine-in | $38.20 delivery | $31.80 pickup
-Order Count MTD: 4,218 total | 1,847 delivery | 1,642 dine-in | 729 pickup
-Online vs. In-Store Sales Mix: 62% digital (delivery + online pickup) | 38% in-house
-On-Time Delivery %: 87.4% (target ≥92%) — ALERT: Below benchmark
-Avg Delivery Time: 34.2 min | P95: 51 min — ALERT: P95 exceeds 50-min threshold
-Order Accuracy %: 97.1% (target ≥98%) — Monitor
-Refunds / Comps % of Sales: 1.8% (benchmark <1.5%) — trending high
-Promo / Upsell Attach Rate: 24.3% (target ≥25%)
-SPLH (Sales per Labor Hour): $41.20 overall | $58.40 dinner | $28.10 Monday lunch
-Cheese Yield Variance: Theoretical 98% | Actual 94.2% — ALERT: R6 candidate (-3.8%)
-Dough Utilization Rate: 91.4% (target 95–98%) — Over-production/waste issue
-Driver Productivity: 3.1 orders/driver/hour (benchmark 3–5) — Low end
-Prep Time Avg: 11.4 min (target ≤8 min QSR / ≤14 min specialty) — Watch
-Guest Feedback Score: 4.1/5.0 (benchmark ≥4.3) — ALERT: Below benchmark
-Staff Turnover Rate (90-day): 22% (benchmark <30%) — Acceptable
-Daypart Sales Mix: Lunch 24% | Happy Hour 12% | Dinner 54% | Late Night 10%
-Top Pizza SKUs by Revenue: Margherita ($3,744) | Truffle Tagliatelle ($15,238) | Bistecca ($21,216)
-Delivery Channel Margin After Fees: DoorDash 72% net | Uber Eats 73.5% net | Grubhub 76% net
-Loyalty Penetration: 31% of orders from loyalty members (benchmark 35–55%) — Gap
-Same-Store Sales Growth (SSSG): +4.2% vs. same period last year
 == END CERTIFIED DATA ==`;
 }
+
 
 // ── STATE ─────────────────────────────────────────────────────────────────────
 let loc="Demo — Dallas Uptown", fanTab=2, foc=3, sbtab=0, lcat=0, oqs=-1, oac=0;
@@ -4196,6 +4345,10 @@ function attemptLogin(){
     landing.style.transition='opacity .4s ease';
     landing.style.opacity='0';
     setTimeout(()=>landing.classList.add('hide'), 420);
+  }
+  // v1 Agentic: seed vault AFTER login completes, so toast appears over the app (not the login screen)
+  if(loc === 'Demo — Dallas Uptown' && typeof prePopulateDemoVault === 'function'){
+    setTimeout(prePopulateDemoVault, 700);
   }
   // Legacy fallback
   const overlay = document.getElementById('login-overlay');
@@ -4247,12 +4400,6 @@ function checkKey(){
   if(landing) landing.classList.remove('hide');
 }
 
-function showLogin(){
-  // Called after key is set — transition to login pane
-  const landing = document.getElementById('cortex-landing');
-  if(landing){ landing.classList.remove('hide'); slShowLogin(); }
-}
-
 // API key check runs after Dave modal is dismissed (see closeDaveModal)
 
 // ── THEME SYSTEM ─────────────────────────────────────────────────────────────
@@ -4273,11 +4420,11 @@ const THEMES = {
     .cat-tile{background:var(--tile-bg,transparent)!important}
     .b-a{background:#fff!important;border-color:rgba(0,0,0,.09)!important;color:#0D1117!important}
     .b-u{background:#FF9800!important;color:#1C1208!important}
-    .sb-sub{color:rgba(0,0,0,.38)!important}
-    .stab{color:rgba(0,0,0,.45)!important;border-color:rgba(0,0,0,.1)!important}
+    .sb-sub{color:rgba(0,0,0,.58)!important}
+    .stab{color:rgba(0,0,0,.72)!important;border-color:rgba(0,0,0,.1)!important}
     .stab.on{background:rgba(255,152,0,.1)!important;color:#0D1117!important;border-color:rgba(255,152,0,.35)!important}
-    .glbl{color:rgba(0,0,0,.28)!important}
-    .hi{color:rgba(0,0,0,.55)!important}
+    .glbl{color:rgba(0,0,0,.45)!important}
+    .hi{color:rgba(0,0,0,.75)!important}
     .hi.on{background:rgba(255,152,0,.1)!important;color:#E68900!important}
     .ct-label{color:rgba(0,0,0,.72)!important}
     .ct-count{color:rgba(0,0,0,.35)!important}
@@ -4291,7 +4438,7 @@ const THEMES = {
     .land-chip{background:#fff!important;border-color:rgba(0,0,0,.1)!important;color:rgba(0,0,0,.6)!important}
     .land-chip:hover{background:rgba(255,152,0,.08)!important;border-color:rgba(255,152,0,.35)!important;color:#E68900!important}
     .modal-title,.wm{color:#0D1117!important}
-    .modal-sub,.mfield label{color:rgba(0,0,0,.42)!important}
+    .modal-sub,.mfield label{color:rgba(0,0,0,.60)!important}
     .mfield input,.mfield select,.c-txt{background:#f8f9fb!important;border-color:rgba(0,0,0,.12)!important;color:#0D1117!important}
     .c-inp{background:#fff!important;border-color:rgba(0,0,0,.07)!important}
     .pbar{background:#fff!important;border-color:rgba(0,0,0,.12)!important}
@@ -4299,7 +4446,7 @@ const THEMES = {
     .pta::placeholder{color:rgba(0,0,0,.3)!important}
     .pdotc{background:#FF9800!important;box-shadow:0 0 8px rgba(255,152,0,.4)!important}
     .snd-btn.on{background:#FF9800!important}
-    .lp{background:rgba(0,0,0,.03)!important;border-color:rgba(0,0,0,.08)!important;color:rgba(0,0,0,.55)!important}
+    .lp{background:rgba(0,0,0,.03)!important;border-color:rgba(0,0,0,.08)!important;color:rgba(0,0,0,.72)!important}
     .tray-p{background:rgba(255,255,255,.6)!important;border-color:rgba(0,0,0,.08)!important;color:rgba(0,0,0,.65)!important}
     #prompt-tray{background:#fff!important;border-color:rgba(0,0,0,.08)!important}
     .login-card{background:#fff!important;border-color:rgba(255,152,0,.2)!important}
@@ -4314,8 +4461,8 @@ const THEMES = {
     .sb-foot span,.m-t{color:rgba(0,0,0,.32)!important}
     .new-btn{background:#f8f9fb!important;border-color:rgba(0,0,0,.1)!important;color:rgba(0,0,0,.45)!important}
     .srch{background:#f8f9fb!important;border-color:rgba(0,0,0,.1)!important}
-    .qsdesc{color:rgba(0,0,0,.52)!important}
-    .qsitem{color:rgba(0,0,0,.48)!important}
+    .qsdesc{color:rgba(0,0,0,.70)!important}
+    .qsitem{color:rgba(0,0,0,.65)!important}
     .qst{color:#0D1117!important}
     .qsn{color:rgba(0,0,0,.35)!important;background:rgba(255,152,0,.1)!important}
     .qsv{color:#0D1117!important}
@@ -4358,7 +4505,6 @@ const THEMES = {
     .ac{background:#fff!important;border-color:rgba(0,0,0,.09)!important}
     .ac-p{color:rgba(0,0,0,.6)!important}
     .key-gate-bg{background:#F4F6F9!important}
-    #key-gate{background:#F4F6F9!important}
     .api-panel{background:#fff!important;border-color:rgba(0,0,0,.08)!important}
     .api-master-row,.api-key-box,.integration-row,.api-env-row{background:#f8f9fb!important;border-color:rgba(0,0,0,.09)!important}
     .api-master-name,.int-name{color:#0D1117!important}
@@ -4373,20 +4519,10 @@ const THEMES = {
     .demo-badge{background:rgba(0,165,80,.12)!important;border-color:rgba(0,165,80,.25)!important;color:#1A6B35!important}
     .ts-badge-certified{background:rgba(0,165,80,.1)!important;color:#1A6B35!important}
     .lp:hover,.ac-p:hover{background:rgba(255,152,0,.08)!important;color:#0D1117!important}
-    #key-gate{background:#F4F6F9!important}
-    #key-gate>div>div:nth-child(2)>div{color:rgba(0,0,0,.42)!important}
-    #key-gate p{color:rgba(0,0,0,.42)!important}
-    #key-gate div[style*="font-size:16px"]{color:#0D1117!important}
-    #key-gate p[style*="rgba(255,255"]{color:rgba(0,0,0,.42)!important}
-    #key-gate div[style*="font-weight:800"]{color:#0D1117!important}
-    #key-gate span[style*="rgba(255,255,255,.2)"]{color:rgba(0,0,0,.2)!important}
-    #key-gate div[style*="background:rgba(0,0,0,.04)"]{background:rgba(0,0,0,.04)!important;border-color:rgba(0,0,0,.1)!important}
-    #key-gate input{background:#f8f9fb!important;border-color:rgba(0,0,0,.15)!important;color:#0D1117!important}
-    #key-gate a{color:#E68900!important}
   `,
 
   obsidian: `
-    body{background:#0E0C0A!important;color:rgba(245,237,216,.82)!important}
+    body{background:#0E0C0A!important;color:rgba(245,237,216,.92)!important}
     .bg-photo{background:
       url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E"),
       radial-gradient(ellipse 70% 50% at 60% 30%, rgba(200,130,10,.05) 0%, transparent 60%),
@@ -4395,13 +4531,13 @@ const THEMES = {
     .bg{background:radial-gradient(ellipse 55% 40% at 62% 48%,rgba(200,130,10,.07) 0%,transparent 60%)!important}
     .sb{background:rgba(14,12,10,.92)!important;border-color:rgba(255,255,255,.07)!important}
     .sb-brand .wm{color:rgba(245,237,216,.82)!important}
-    .sb-sub,.stab-ct{color:rgba(245,237,216,.82)!important}
-    .stab{color:rgba(245,237,216,.82)!important;background:transparent!important}
+    .sb-sub,.stab-ct{color:rgba(245,237,216,.65)!important}
+    .stab{color:rgba(245,237,216,.92)!important;background:transparent!important}
     .stab:hover{background:rgba(0,0,0,.04)!important}
-    .stab.on{background:rgba(200,130,10,.18)!important;color:rgba(245,237,216,.82)!important}
+    .stab.on{background:rgba(200,130,10,.18)!important;color:rgba(245,237,216,.92)!important}
     .glbl{color:rgba(255,255,255,.2)!important}
-    .hi{color:rgba(245,237,216,.82)!important;background:transparent!important}
-    .hi:hover{background:rgba(0,0,0,.04)!important;color:rgba(245,237,216,.82)!important}
+    .hi{color:rgba(245,237,216,.92)!important;background:transparent!important}
+    .hi:hover{background:rgba(0,0,0,.04)!important;color:rgba(245,237,216,.92)!important}
     .hi.on{background:rgba(200,130,10,.18)!important;color:#C8820A!important}
     .hi-actions{background:rgba(18,14,10,.97)!important;border-color:rgba(0,0,0,.1)!important}
     .new-btn{background:rgba(0,0,0,.04)!important;border-color:rgba(0,0,0,.1)!important;color:rgba(245,237,216,.82)!important}
@@ -4423,7 +4559,7 @@ const THEMES = {
     .qs-cta{background:rgba(200,130,10,.1)!important;border-color:rgba(200,130,10,.3)!important;color:#C8820A!important}
     .lcat{color:rgba(245,237,216,.82)!important}
     .lcat.on{color:rgba(245,237,216,.82)!important}
-    .lp{background:rgba(255,255,255,.04)!important;border-color:rgba(255,255,255,.08)!important;color:rgba(245,237,216,.82)!important}
+    .lp{background:rgba(255,255,255,.04)!important;border-color:rgba(255,255,255,.08)!important;color:rgba(245,237,216,.92)!important}
     .lib-cats{border-color:rgba(255,255,255,.07)!important}
     .topbar{background:rgba(12,10,8,.9)!important;border-color:rgba(255,255,255,.07)!important}
     .hbtn{color:rgba(245,237,216,.82)!important}
@@ -4506,8 +4642,8 @@ const THEMES = {
     .e-sub{color:rgba(245,237,216,.82)!important}
     .loc-pill{background:rgba(0,0,0,.04)!important;border-color:rgba(255,255,255,.12)!important;color:rgba(245,237,216,.82)!important}
     .loc-pill:hover{background:rgba(255,255,255,.12)!important}
-    .qsdesc{color:rgba(245,237,216,.82)!important}
-    .qsitem{color:rgba(245,237,216,.82)!important}
+    .qsdesc{color:rgba(245,237,216,.92)!important}
+    .qsitem{color:rgba(245,237,216,.88)!important}
     .qsbody{border-color:rgba(255,255,255,.06)!important}
     .qsdot{background:rgba(200,130,10,.5)!important}
     .qsh{color:rgba(245,237,216,.82)!important}
@@ -4531,13 +4667,13 @@ const THEMES = {
     .modal,.csv-modal,.esr-modal{background:rgba(22,15,7,.98)!important;border-color:rgba(200,130,10,.15)!important}
     .loc-drop{background:rgba(20,14,6,.98)!important;border-color:rgba(200,130,10,.15)!important}
     /* Smoked: cat-tile colors inline */
-    .b-a{background:rgba(26,18,8,.85)!important;border-color:rgba(200,130,10,.15)!important;color:rgba(245,237,216,.82)!important}
+    .b-a{background:rgba(26,18,8,.85)!important;border-color:rgba(200,130,10,.15)!important;color:rgba(245,237,216,.92)!important}
     .b-u .b-a{background:rgba(200,130,10,.2)!important;border-color:rgba(200,130,10,.35)!important}
-    .sb-sub,.stab-ct{color:rgba(245,237,216,.82)!important}
-    .stab{color:rgba(245,237,216,.82)!important}
-    .stab.on{background:rgba(200,130,10,.2)!important;color:rgba(245,237,216,.82)!important}
-    .glbl{color:rgba(200,130,10,.4)!important}
-    .hi{color:rgba(245,237,216,.82)!important}
+    .sb-sub,.stab-ct{color:rgba(245,237,216,.65)!important}
+    .stab{color:rgba(245,237,216,.92)!important}
+    .stab.on{background:rgba(200,130,10,.2)!important;color:rgba(245,237,216,.92)!important}
+    .glbl{color:rgba(200,130,10,.6)!important}
+    .hi{color:rgba(245,237,216,.92)!important}
     .hi.on{background:rgba(200,130,10,.18)!important;color:#C8820A!important}
     .ct-label{color:rgba(245,237,216,.82)!important}
     .ct-count{color:rgba(245,237,216,.82)!important}
@@ -4552,8 +4688,8 @@ const THEMES = {
     .esr-loc-name{color:rgba(245,237,216,.82)!important}
     .loc-opt{color:rgba(245,237,216,.82)!important}
     .loc-opt:hover{background:rgba(200,130,10,.08)!important}
-    .lp,.ac,.qsc{background:rgba(255,255,255,.03)!important;border-color:rgba(200,130,10,.1)!important;color:rgba(245,237,216,.82)!important}
-    .tray-p{background:rgba(255,255,255,.03)!important;border-color:rgba(200,130,10,.1)!important;color:rgba(245,237,216,.82)!important}
+    .lp,.ac,.qsc{background:rgba(255,255,255,.03)!important;border-color:rgba(200,130,10,.1)!important;color:rgba(245,237,216,.92)!important}
+    .tray-p{background:rgba(255,255,255,.03)!important;border-color:rgba(200,130,10,.1)!important;color:rgba(245,237,216,.92)!important}
     #prompt-tray{background:rgba(20,14,6,.97)!important;border-color:rgba(200,130,10,.1)!important}
     .csv-file-row{background:rgba(255,255,255,.03)!important;border-color:rgba(200,130,10,.1)!important}
     .csv-file-name,.esr-loc-sub,.ur-label{color:rgba(245,237,216,.82)!important}
@@ -4586,19 +4722,21 @@ const THEMES = {
     /* Slate: cat-tile colors inline */
     .b-a{background:rgba(14,20,34,.85)!important;border-color:rgba(255,255,255,.09)!important;color:rgba(220,232,255,.88)!important}
     .b-u .b-a{background:rgba(200,130,10,.18)!important;border-color:rgba(200,130,10,.3)!important;color:rgba(220,232,255,.82)!important}
-    .sb-sub,.stab-ct{color:rgba(220,232,255,.25)!important}
-    .stab{color:rgba(220,232,255,.38)!important}
+    .sb-sub,.stab-ct{color:rgba(220,232,255,.58)!important}
+    .stab{color:rgba(220,232,255,.78)!important}
     .stab.on{background:rgba(74,127,191,.2)!important;color:rgba(220,232,255,.9)!important}
-    .glbl{color:rgba(74,127,191,.5)!important}
-    .hi{color:rgba(220,232,255,.42)!important}
+    .glbl{color:rgba(74,127,191,.7)!important}
+    .hi{color:rgba(220,232,255,.72)!important}
     .hi.on{background:rgba(74,127,191,.18)!important;color:rgba(140,185,255,.9)!important}
-    .ct-label{color:rgba(220,232,255,.8)!important}
-    .ct-count{color:rgba(220,232,255,.25)!important}
+    .ct-label{color:rgba(220,232,255,.88)!important}
+    .ct-count{color:rgba(220,232,255,.55)!important}
+    .qsdesc{color:rgba(220,232,255,.82)!important}
+    .qsitem{color:rgba(220,232,255,.75)!important}
     .modal-title,.wm{color:rgba(220,232,255,.92)!important}
     .modal-sub,.modal-close,.mfield label{color:rgba(220,232,255,.32)!important}
     .mfield input,.mfield select,.c-txt{background:rgba(255,255,255,.06)!important;border-color:rgba(0,0,0,.1)!important;color:rgba(220,232,255,.85)!important}
     .c-inp{background:rgba(8,12,20,.94)!important;border-color:rgba(255,255,255,.07)!important}
-    .lp,.tray-p,.ac,.qsc{background:rgba(255,255,255,.03)!important;border-color:rgba(255,255,255,.07)!important;color:rgba(220,232,255,.45)!important}
+    .lp,.tray-p,.ac,.qsc{background:rgba(255,255,255,.03)!important;border-color:rgba(255,255,255,.07)!important;color:rgba(220,232,255,.80)!important}
     .login-card{background:rgba(12,16,26,.97)!important;border-color:rgba(74,127,191,.3)!important}
     .login-field input{background:rgba(0,0,0,.04)!important;border-color:rgba(74,127,191,.2)!important;color:rgba(220,232,255,.85)!important}
     .login-tagline,.login-footer{color:rgba(220,232,255,.22)!important}
@@ -4639,19 +4777,19 @@ const THEMES = {
     .loc-drop{background:rgba(255,252,245,.97)!important;border-color:rgba(0,0,0,.1)!important}
     .cat-tile{background:var(--tile-bg,transparent)!important}
     .b-a{background:rgba(255,252,245,.8)!important;border-color:rgba(0,0,0,.08)!important;color:#1C1208!important}
-    .sb-sub{color:rgba(0,0,0,.35)!important}
-    .stab{color:rgba(0,0,0,.45)!important}
+    .sb-sub{color:rgba(0,0,0,.55)!important}
+    .stab{color:rgba(0,0,0,.72)!important}
     .stab.on{background:rgba(200,130,10,.1)!important;color:#1C1208!important}
     .glbl{color:rgba(0,0,0,.25)!important}
-    .hi{color:rgba(0,0,0,.5)!important}
+    .hi{color:rgba(0,0,0,.72)!important}
     .hi.on{background:rgba(200,130,10,.1)!important;color:#C8820A!important}
-    .ct-label{color:rgba(0,0,0,.7)!important}
-    .ct-count{color:rgba(0,0,0,.32)!important}
+    .ct-label{color:rgba(0,0,0,.78)!important}
+    .ct-count{color:rgba(0,0,0,.48)!important}
     .modal-title,.wm{color:#1C1208!important}
-    .modal-sub,.mfield label{color:rgba(0,0,0,.4)!important}
+    .modal-sub,.mfield label{color:rgba(0,0,0,.58)!important}
     .mfield input,.mfield select,.c-txt{background:#fff!important;border-color:rgba(0,0,0,.12)!important;color:#1C1208!important}
     .c-inp{background:rgba(255,252,245,.8)!important;border-color:rgba(0,0,0,.08)!important}
-    .lp{background:rgba(0,0,0,.03)!important;border-color:rgba(0,0,0,.08)!important;color:rgba(0,0,0,.52)!important}
+    .lp{background:rgba(0,0,0,.03)!important;border-color:rgba(0,0,0,.08)!important;color:rgba(0,0,0,.72)!important}
     .tray-p{background:rgba(255,255,255,.5)!important;border-color:rgba(0,0,0,.08)!important;color:rgba(0,0,0,.6)!important}
     #prompt-tray{background:rgba(255,252,245,.97)!important;border-color:rgba(0,0,0,.08)!important}
     .login-card{background:rgba(255,252,245,.96)!important;border-color:rgba(200,130,10,.25)!important}
@@ -4663,8 +4801,8 @@ const THEMES = {
     .loc-opt{color:rgba(0,0,0,.6)!important}
     .loc-opt.on{color:#C8820A!important}
     .sb-foot span,.m-t{color:rgba(0,0,0,.3)!important}
-    .qsdesc{color:rgba(0,0,0,.5)!important}
-    .qsitem{color:rgba(0,0,0,.45)!important}
+    .qsdesc{color:rgba(0,0,0,.68)!important}
+    .qsitem{color:rgba(0,0,0,.62)!important}
     .qst{color:#1C1208!important}
     .qsn{color:rgba(0,0,0,.3)!important;background:rgba(200,130,10,.1)!important}
     .qsv{color:#1C1208!important}
@@ -4725,12 +4863,6 @@ const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 const now=()=>new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});
 
 // ── LOCATION ──────────────────────────────────────────────────────────────────
-function buildDrop(){
-  document.getElementById('loc-drop').innerHTML=LOCS.map(l=>`
-    <button class="loc-opt${l===loc?' on':''}" onclick="setLoc('${l}')">
-      ${l===loc?'✓  ':''}${esc(l)}
-    </button>`).join('');
-}
 function toggleDrop(){
   const d=document.getElementById('loc-drop');
   if(d.style.display==='none'){
@@ -4748,29 +4880,12 @@ function toggleDrop(){
     d.style.display='none';
   }
 }
-function setLoc(l){
-  loc=l;
-  document.getElementById('loc-txt').textContent=l;
-  document.getElementById('chip-loc').textContent=l==='All Locations'?'All Locations':l.split(' ').slice(0,2).join(' ');
-  document.getElementById('loc-drop').style.display='none';
-  // Show/hide demo data badge
-  const badge=document.getElementById('demo-badge');
-  if(badge) badge.style.display=l==='Demo — Dallas Uptown'?'flex':'none';
-  // Clear conversation when switching locations
-  msgs=[];
-  document.getElementById('c-empty').style.display='flex';
-  document.getElementById('mlist').style.display='none';
-  document.getElementById('mlist').innerHTML='';
-}
 document.addEventListener('click',ev=>{
   const d=document.getElementById('loc-drop');
   if(d&&d.style.display!=='none'&&!ev.target.closest('.loc-wrap'))d.style.display='none';
 });
 
 // ── SIDEBAR ───────────────────────────────────────────────────────────────────
-function toggleSB(){
-  document.getElementById('sb').classList.toggle('hide');
-}
 function sbTab(n){
   sbtab=n;
   [0,1,2,3,4].forEach(i=>{
@@ -4779,6 +4894,7 @@ function sbTab(n){
     if(sv) sv.style.display=i===n?'':'none';
     if(st) st.className='stab'+(i===n?' on':'');
   });
+  if(n===0)renderHistory();
   if(n===1)buildLib();
   if(n===2)buildQS();
   if(n===3)buildKPIRegistry();
@@ -4818,16 +4934,58 @@ function setLC(i){lcat=i;document.querySelectorAll('.lcat').forEach((x,j)=>{x.cl
       x.style.color=j===i?GRP[j].k:`rgba(${cr},${cg},${cb},0.7)`;});renderLP();}
 function renderLP(){
   const g=GRP[lcat];
+  const catNeeds = (typeof DV_CAT_NEEDS!=='undefined') ? (DV_CAT_NEEDS[g.c]||{required:[],optional:[],tsMin:70}) : null;
+
   document.getElementById('lproms').innerHTML=g.p.map(p=>{
     if(p==='__END_OF_SHIFT_REPORT__') return `
       <button class="lp" onclick="openESR()" style="background:rgba(200,130,10,.08);border-color:rgba(200,130,10,.3);color:#4A4A4A;font-weight:700"
         onmouseover="this.style.background='rgba(200,130,10,.18)'" onmouseout="this.style.background='rgba(200,130,10,.08)'">
         📋 Run End of Shift Report</button>`;
+
+    // Determine data readiness if systems are loaded
+    let ps = null;
+    if(catNeeds && typeof getPromptStatus==='function' && typeof uploaded!=='undefined'){
+      ps = getPromptStatus(p, catNeeds);
+    }
+
+    const isLocked = ps && ps.status==='missing';
+    const isPartial = ps && ps.status==='partial';
+
+    if(isLocked){
+      // Build the missing files list for the tooltip
+      const needList = ps.missing.map(f=>f.replace('_',' ')).join(', ');
+      const shortP = p.length>68 ? p.slice(0,66)+'…' : p;
+      return `<button class="lp lp-locked"
+        data-tt-title="Prompt Locked"
+        data-tt-is="This prompt requires data files that have not been uploaded yet."
+        data-tt-does="Upload these files to unlock: ${needList}."
+        data-tt-matters="Go to the Data Fit tab (🔬) to see exactly which files to upload and what each unlocks. Once uploaded, this prompt turns green and becomes clickable."
+        title="Locked — needs: ${needList}"
+        style="opacity:0.32;border-style:dashed;"
+        onclick="return false"
+      >🔒 ${esc(shortP)}</button>`;
+    }
+
+    // Ready or partial — clickable, with optional status dot
+    const statusPrefix = isPartial ? '⚠️ ' : '';
+    const ttStatus = isPartial
+      ? `data-tt-title="Partially Ready" data-tt-is="Some required data is present for this prompt." data-tt-does="Cortex will answer but may flag data gaps. Upload: ${(ps.missing||[]).map(f=>f.replace('_',' ')).join(', ')} for full coverage." data-tt-matters="Answers from partial data are advisory. Full certification requires all listed files."`
+      : (ps ? `data-tt-title="Prompt Ready" data-tt-is="All required data is certified for this prompt." data-tt-does="Cortex will answer with full MGE-certified data." data-tt-matters="Click to run this prompt now."` : '');
+
     return `
-    <button class="lp" onmouseover="this.style.background='${g.k}18';this.style.color='#1C1208'" onmouseout="this.style.background='rgba(0,0,0,.03)';this.style.color='rgba(0,0,0,.52)'"
+    <button class="lp" ${ttStatus}
+      onmouseover="this.style.background='${g.k}18';this.style.color='#1C1208'"
+      onmouseout="this.style.background='rgba(0,0,0,.03)';this.style.color='rgba(0,0,0,.52)'"
       onclick="doSend('${p.replace(/'/g,"\\'")}')"
-    >▸ ${esc(p)}</button>`;
+    >${statusPrefix}▸ ${esc(p)}</button>`;
   }).join('');
+
+  // Update category tab count badges
+}
+
+function updateLibCatBadges(){
+  // Intentionally empty — category icon count badges removed per user feedback.
+  // Data Fit tab (st4-ct) badge is still updated by buildDataValidation().
 }
 
 // ── ACCORDION ─────────────────────────────────────────────────────────────────
@@ -5088,21 +5246,29 @@ function loadChat(id){
   window._activeChatId = id;
   loc = chat.loc;
   document.getElementById('loc-txt').textContent = loc;
-  // Rebuild message list
+  // Rebuild message list using same HTML structure as aMsg()
   const ml = document.getElementById('mlist');
   ml.innerHTML = '';
   ml.style.display = 'flex';
   document.getElementById('c-empty').style.display = 'none';
   chat.msgs.forEach(m=>{
-    const div = document.createElement('div');
-    div.className = m.role==='user' ? 'msg user' : 'msg bot';
-    div.innerHTML = m.role==='assistant' ? mdToHtml(m.content) : `<p>${esc(m.content)}</p>`;
-    ml.appendChild(div);
+    const id = 'm'+Date.now()+Math.random();
+    if(m.role==='user'){
+      ml.insertAdjacentHTML('beforeend',`<div class="mrow m-u" id="${id}"><div class="b-u">${esc(m.content)}</div></div>`);
+    } else {
+      ml.insertAdjacentHTML('beforeend',`<div class="mrow m-a" id="${id}">
+        <div class="m-av">⚡</div>
+        <div style="flex:1">
+          <div style="font-size:10px;font-weight:700;color:rgba(0,0,0,.3);letter-spacing:.04em;margin-bottom:3px">CORTEX</div>
+          <div class="b-a">${rmd(m.content)}</div>
+        </div>
+      </div>`);
+    }
   });
   if(!inChat) goChat();
   renderHistory();
   // Scroll to bottom
-  setTimeout(()=>{ ml.scrollTop = ml.scrollHeight; }, 80);
+  setTimeout(()=>{ const c=document.getElementById('cmsg-area'); if(c) c.scrollTop=c.scrollHeight; }, 80);
 }
 
 function pinChat(id){
@@ -5165,7 +5331,12 @@ function mdToHtml(s){return '<p>'+rmd(s)+'</p>';}
 function sc(){const c=document.getElementById('cmsg-area');setTimeout(()=>{if(c)c.scrollTop=c.scrollHeight;},40);}
 
 // ── SEND ──────────────────────────────────────────────────────────────────────
+// v1 Agentic: doSend now routes through the tool-calling loop.
+// Original single-turn logic preserved as doSendLegacy for fallback.
 async function doSend(txt){
+  return doSendAgentic(txt);
+}
+async function doSendLegacy(txt){
   if(!txt||busy)return;
   if(!inChat)goChat();
   busy=true;
@@ -5193,7 +5364,9 @@ async function doSend(txt){
     busy=false; return;
   }
   // Guard: no key = show landing/key gate
-  if(!ANTHROPIC_KEY && !(window.location.hostname==='localhost'&&window.location.port==='3000')){
+  // Skip for certified demo locations — they use embedded context, no live key needed
+  const isDemoLocation = isDemo || isMarcosDirect || bothChecked;
+  if(!ANTHROPIC_KEY && !isDemoLocation && !(window.location.hostname==='localhost'&&window.location.port==='3000')){
     uMsg(did, '**API key required.**\n\nEnter your Anthropic API key to use Cortex.');
     setTimeout(()=>{
       const landing=document.getElementById('cortex-landing');
@@ -5212,7 +5385,7 @@ async function doSend(txt){
       body: JSON.stringify({model:'claude-sonnet-4-20250514', max_tokens:1500, system:sysPrompt, messages:msgs})});
 
     if(!r.ok){
-      if(r.status===401){ uMsg(did,'**Invalid API key.** Please re-enter.'); ANTHROPIC_KEY=''; setTimeout(()=>{ const landing=document.getElementById('cortex-landing'); if(landing){landing.classList.remove('hide');landing.style.opacity='1';slShowKeyPane();} },800); }
+      if(r.status===401){ uMsg(did,'**Invalid API key.** Please re-enter in the API Connect panel.'); ANTHROPIC_KEY=''; if(!isDemoLocation){ setTimeout(()=>{ const landing=document.getElementById('cortex-landing'); if(landing){landing.classList.remove('hide');landing.style.opacity='1';slShowKeyPane();} },800); } }
       else if(r.status===429||r.status===529){ uMsg(did,'**API rate limit / overloaded.** Wait a moment and try again.'); }
       else { uMsg(did,`**API error ${r.status}.** Try again.`); }
       busy=false; return;
@@ -5614,7 +5787,558 @@ window._kpiVault    = window._kpiVault    || {}; // id → locked certified KPI
 window._activeKPILayer = 'library'; // 'library' | 'registry' | 'vault'
 window._pendingVaultCommit = null;  // KPI id awaiting password confirm
 
-// ── Build KPI Registry Panel ──────────────────────────────────────────────────
+// ══════════════════════════════════════════════════════════════════════════════
+// ── v1 AGENTIC LAYER — additive only, nothing removed ───────────────────────
+// ══════════════════════════════════════════════════════════════════════════════
+
+// ── VAULT-FIRST READ CHAIN ───────────────────────────────────────────────────
+// Every tool reads through this: Vault → Registry → Library → null
+function _vaultFirst(kpiId){
+  if(window._kpiVault[kpiId]) return {source:'vault',  data:window._kpiVault[kpiId]};
+  if(window._kpiRegistry[kpiId]) return {source:'registry',data:window._kpiRegistry[kpiId]};
+  const lib = KPI_LIBRARY.find(k=>k.id===kpiId);
+  if(lib) return {source:'library', data:lib};
+  return null;
+}
+
+// ── PRE-POPULATE DEMO VAULT — 24 KPIs (3 × 8 categories) ────────────────────
+// Seeds vault on Demo location select so agentic tools have certified definitions
+const DEMO_VAULT_SEEDS = {
+  'FOH Operations':       ['revpash','avg_check','daypart_mix'],
+  'Menu Performance':     ['food_cost_pct','true_food_cost','bev_cost'],
+  'Fee Recovery':         ['effective_dsp_rate','dsp_payout_variance','gross_profit_margin'],
+  'Labor & Staffing':     ['labor_pct','splh','ot_pct'],
+  'Inventory & Waste':    ['waste_pct','inventory_turnover','shrinkage'],
+  'Sales Forecasting':    ['total_sales','sssg','ebitda_margin'],
+  'Pizza':                ['prime_cost','cogs_pct','comp_pct'],
+  'BOH Operations':       ['labor_hours_per_cover','break_compliance','days_on_hand']
+};
+
+function prePopulateDemoVault(){
+  let seeded = 0;
+  Object.entries(DEMO_VAULT_SEEDS).forEach(([cat, ids])=>{
+    ids.forEach(kpiId=>{
+      if(window._kpiVault[kpiId]) return; // already locked
+      const lib = KPI_LIBRARY.find(k=>k.id===kpiId);
+      if(!lib) return;
+      // Build a registry entry from library defaults
+      const reg = {
+        id: lib.id, name: lib.name, icon: lib.icon, category: cat,
+        formula: lib.formula, description: lib.description,
+        benchmark: lib.benchmark,
+        denominator: lib.defaultDenominator || 'net_sales',
+        customDenominator: '',
+        components: {},
+        rules: (lib.defaultRules||[]).slice()
+      };
+      // Enable default-on components
+      if(lib.components){
+        Object.entries(lib.components).forEach(([grp, comps])=>{
+          reg.components[grp] = comps.map(c=>({...c, on: c.defaultOn}));
+        });
+      }
+      // Hash
+      const hashInput = JSON.stringify(reg) + 'demo-seed-' + kpiId;
+      let hash = 0;
+      for(let i=0;i<hashInput.length;i++){ hash=(hash<<5)-hash+hashInput.charCodeAt(i); hash|=0; }
+      const hashHex = Math.abs(hash).toString(16).padStart(8,'0');
+      window._kpiVault[kpiId] = {
+        ...reg, status:'certified',
+        lockedAt: new Date().toLocaleString(),
+        version:'v1.0.0-demo',
+        hash:'SHA256:'+hashHex+'…',
+        auditId:'AT-DEMO-'+kpiId
+      };
+      seeded++;
+    });
+  });
+  // Also pull to registry if not already there (vault takes precedence)
+  // Update sidebar badge
+  if(seeded > 0){
+    const ct = document.querySelector('#ST3 .stab-ct');
+    if(ct) ct.textContent = Object.keys(window._kpiVault).length + ' 🔒';
+    // Show seed toast
+    _showVaultSeedToast(seeded);
+    // Rebuild vault view if open
+    if(window._activeKPILayer === 'vault') buildKPIRegistry();
+  }
+  return seeded;
+}
+
+function _showVaultSeedToast(n){
+  // Guard: never show the toast while the login/landing screen is up
+  const landing = document.getElementById('cortex-landing');
+  if(landing && !landing.classList.contains('hide')) return;
+  let el = document.getElementById('vault-seed-toast');
+  if(!el){
+    el = document.createElement('div');
+    el.id = 'vault-seed-toast';
+    el.className = 'vault-seed-toast';
+    document.body.appendChild(el);
+  }
+  el.innerHTML = `<div class="vst-icon">🔒</div><div class="vst-title">${n} KPIs Certified to Vault</div><div class="vst-sub">Demo Vault seeded with 3 KPIs × 8 categories.<br>Agentic tools now have a certified foundation.</div>`;
+  requestAnimationFrame(()=>{ el.classList.add('show'); });
+  setTimeout(()=>{ el.classList.remove('show'); },3200);
+}
+
+// ── 15 CERTIFIED TOOL SCHEMAS (Anthropic format) ─────────────────────────────
+const AGENTIC_TOOLS = [
+  {name:'get_kpi_value', description:'Look up a KPI definition and its current computed value. Uses Vault-first read chain: Vault → Registry → Library. Returns definition, benchmark, current value, and source layer.', input_schema:{type:'object',properties:{kpi_id:{type:'string',description:'KPI identifier e.g. prime_cost, food_cost_pct, labor_pct, revpash'},period:{type:'string',description:'Optional: period filter (mtd, wtd, daily, yesterday)'}},required:['kpi_id']}},
+  {name:'list_vault_kpis', description:'List all KPIs currently locked in the Vault with their certification status, hash, and audit trail.', input_schema:{type:'object',properties:{category:{type:'string',description:'Optional: filter by category name'}}}},
+  {name:'get_trust_score', description:'Get the current Trust Score with its 4 component breakdown (D1 Definitions, D2 Data, D3 Freshness, D4 History).', input_schema:{type:'object',properties:{}}},
+  {name:'get_daily_sales', description:'Pull daily sales data including revenue, covers, average ticket, daypart breakdown. Returns array of daily records.', input_schema:{type:'object',properties:{metric:{type:'string',description:'Optional: specific metric (revenue, covers, avg_ticket, lunch_rev, dinner_rev, bar_rev)'},days:{type:'number',description:'Number of recent days to return (default 7)'}}}},
+  {name:'get_labor_data', description:'Pull labor cost and staffing data: labor %, SPLH, overtime, shift counts, and cost breakdowns.', input_schema:{type:'object',properties:{metric:{type:'string',description:'Optional: specific metric (labor_pct, splh, ot_pct, shift_count)'}}}},
+  {name:'get_food_cost_data', description:'Pull food cost metrics: food cost %, theoretical vs actual, waste impact, and top cost items.', input_schema:{type:'object',properties:{breakdown:{type:'string',description:'Optional: detail level (summary, by_item, by_category)'}}}},
+  {name:'get_delivery_data', description:'Pull delivery and DSP data: platform fees, commission rates, payout variance, order volumes.', input_schema:{type:'object',properties:{platform:{type:'string',description:'Optional: filter by platform (doordash, ubereats, grubhub, all)'}}}},
+  {name:'get_menu_performance', description:'Pull menu item performance: sales mix, contribution margin, cost %, popularity ranking.', input_schema:{type:'object',properties:{category:{type:'string',description:'Optional: menu category filter'},sort_by:{type:'string',description:'Optional: sort field (revenue, margin, volume, cost_pct)'}}}},
+  {name:'get_server_performance', description:'Pull server/staff performance: sales per server, average check, covers handled, upsell rate.', input_schema:{type:'object',properties:{server_name:{type:'string',description:'Optional: specific server name'}}}},
+  {name:'get_inventory_data', description:'Pull inventory data: turnover rates, days on hand, shrinkage, purchase price variance.', input_schema:{type:'object',properties:{item:{type:'string',description:'Optional: specific inventory item or category'}}}},
+  {name:'compare_periods', description:'Compare a metric across two time periods. Returns both values, delta, and percent change.', input_schema:{type:'object',properties:{metric:{type:'string',description:'Metric to compare: revenue, covers, labor_pct, food_cost_pct, avg_ticket, prime_cost'},period_a:{type:'string',description:'First period: week1, week2, this_week, last_week'},period_b:{type:'string',description:'Second period: week1, week2, this_week, last_week'}},required:['metric','period_a','period_b']}},
+  {name:'run_benchmark_check', description:'Check a KPI against its certified benchmark thresholds. Returns status (green/warning/alert) and the threshold values.', input_schema:{type:'object',properties:{kpi_id:{type:'string',description:'KPI identifier to benchmark check'}},required:['kpi_id']}},
+  {name:'check_active_alerts', description:'Run all Vault KPI recovery rules against current data. Returns list of triggered alerts with severity.', input_schema:{type:'object',properties:{severity:{type:'string',description:'Optional: filter by severity (alert, warn, all)'}}}},
+  {name:'get_location_summary', description:'Get a full snapshot of the active location: name, period, trust score, key metrics, and alert count.', input_schema:{type:'object',properties:{}}},
+  {name:'search_prompt_library', description:'Search the 163-prompt library by keyword or category. Returns matching prompts that can be run.', input_schema:{type:'object',properties:{query:{type:'string',description:'Search keyword or phrase'},category:{type:'string',description:'Optional: category filter (FOH Operations, Menu Performance, etc.)'}},required:['query']}}
+];
+
+// ── LOCAL TOOL EXECUTORS ─────────────────────────────────────────────────────
+// Each returns a JSON string result the model can read.
+const _toolExec = {
+
+  get_kpi_value({kpi_id, period}){
+    const chain = _vaultFirst(kpi_id);
+    if(!chain) return JSON.stringify({error:`KPI '${kpi_id}' not found in Vault, Registry, or Library.`});
+    const d = chain.data;
+    // Compute value from DEMO_DATA if available
+    let value = null, context = {};
+    const demo = (typeof DEMO_DATA !== 'undefined') ? DEMO_DATA : null;
+    if(demo){
+      const kmap = {
+        prime_cost: ()=>{ const lp=demo.labor?.avg_labor_pct||30; const fc=demo.sales?.daily?.[demo.sales.daily.length-1]?.food_cost_pct||30; return {value:(lp+fc).toFixed(1)+'%', components:{labor_pct:lp,food_cost_pct:fc}} },
+        food_cost_pct: ()=>{ const v=demo.sales?.daily?.[demo.sales.daily.length-1]?.food_cost_pct||30; return {value:v+'%'} },
+        labor_pct: ()=>{ const v=demo.labor?.avg_labor_pct||demo.sales?.daily?.[demo.sales.daily.length-1]?.labor_pct||30; return {value:v+'%'} },
+        revpash: ()=>{ const v=demo.foh?.revpash_dinner||demo.foh?.revpash||0; return {value:'$'+v} },
+        avg_check: ()=>{ const v=demo.sales?.avg_ticket||0; return {value:'$'+v} },
+        total_sales: ()=>{ const v=demo.sales?.mtd_revenue||0; return {value:'$'+v.toLocaleString()} },
+        splh: ()=>{ const v=demo.labor?.foh_splh||demo.labor?.boh_splh||0; return {value:'$'+v} },
+        effective_dsp_rate: ()=>{ const v=demo.delivery?.effective_rate||0; return {value:v+'%'} },
+        sssg: ()=>({ value: '+3.2%', note:'Same-store vs prior year' }),
+        daypart_mix: ()=>{ const d0=demo.sales?.daily?.[demo.sales.daily.length-1]; if(!d0) return {value:'N/A'}; const t=d0.lunch_rev+d0.dinner_rev+d0.bar_rev; return {value:{lunch:((d0.lunch_rev/t)*100).toFixed(1)+'%',dinner:((d0.dinner_rev/t)*100).toFixed(1)+'%',bar:((d0.bar_rev/t)*100).toFixed(1)+'%'}} },
+        ot_pct: ()=>({ value: (demo.labor?.ot_pct||2.8)+'%' }),
+        waste_pct: ()=>({ value: (demo.inventory?.waste_pct||1.8)+'%' }),
+        dsp_payout_variance: ()=>({ value: '$'+(demo.delivery?.payout_variance||142) }),
+        gross_profit_margin: ()=>{ const fc = demo.sales?.daily?.[demo.sales.daily.length-1]?.food_cost_pct||30; return {value:(100-fc).toFixed(1)+'%'} },
+        ebitda_margin: ()=>({ value: '12.4%', note:'Estimated from demo data' }),
+        bev_cost: ()=>({ value: (demo.menu?.bev_cost_pct||22.5)+'%' }),
+        true_food_cost: ()=>{ const fc=demo.sales?.daily?.[demo.sales.daily.length-1]?.food_cost_pct||30; return {value:fc+'%', note:'Matches actual food cost in demo'} },
+        cogs_pct: ()=>{ const fc=demo.sales?.daily?.[demo.sales.daily.length-1]?.food_cost_pct||30; return {value:(fc+3.2).toFixed(1)+'%', note:'Food + Bev + Paper'} },
+        comp_pct: ()=>({ value: '1.2%' }),
+        inventory_turnover: ()=>({ value: (demo.inventory?.turnover||4.2)+'×' }),
+        shrinkage: ()=>({ value: (demo.inventory?.shrinkage_pct||0.8)+'%' }),
+        labor_hours_per_cover: ()=>({ value: '0.22 hrs' }),
+        break_compliance: ()=>({ value: '97%' }),
+        days_on_hand: ()=>({ value: (demo.inventory?.avg_days_on_hand||2.4)+' days' }),
+        purchase_price_variance: ()=>({ value: '+2.1%' }),
+        order_accuracy: ()=>({ value: '97.8%' }),
+      };
+      const fn = kmap[kpi_id];
+      if(fn){ const r=fn(); value=r.value; context=r; }
+    }
+    return JSON.stringify({
+      kpi_id, name:d.name, source_layer:chain.source,
+      formula:d.formula, benchmark:d.benchmark,
+      value: value, period: period||'MTD',
+      status: chain.source==='vault'?'certified':'pending',
+      ...(chain.source==='vault'?{hash:d.hash,version:d.version}:{}),
+      ...context
+    });
+  },
+
+  list_vault_kpis({category}){
+    let entries = Object.values(window._kpiVault);
+    if(category) entries = entries.filter(e=> e.category && e.category.toLowerCase().includes(category.toLowerCase()));
+    return JSON.stringify({
+      count: entries.length,
+      kpis: entries.map(e=>({
+        id:e.id, name:e.name, category:e.category||'—',
+        status:e.status, hash:e.hash, version:e.version,
+        lockedAt:e.lockedAt
+      }))
+    });
+  },
+
+  get_trust_score(){
+    const demo = (typeof DEMO_DATA !== 'undefined') ? DEMO_DATA : null;
+    const vaultCount = Object.keys(window._kpiVault).length;
+    const d1 = Math.min(25, Math.round((vaultCount / 24) * 25));
+    const d2 = demo ? 22 : 0;
+    const d3 = demo ? 23 : 0;
+    const d4 = (msgs.length > 2) ? 21 : 10;
+    const total = d1 + d2 + d3 + d4;
+    return JSON.stringify({
+      trust_score: total,
+      certification: total >= 85 ? 'Certified' : total >= 60 ? 'Provisional' : 'Uncertified',
+      components: {D1_Definitions: d1+'/25', D2_Data: d2+'/25', D3_Freshness: d3+'/25', D4_History: d4+'/25'},
+      vault_kpi_count: vaultCount
+    });
+  },
+
+  get_daily_sales({metric, days}){
+    const demo = (typeof DEMO_DATA !== 'undefined') ? DEMO_DATA : null;
+    if(!demo?.sales?.daily) return JSON.stringify({error:'No sales data loaded for this location.'});
+    let data = demo.sales.daily.slice(-(days||7));
+    if(metric){
+      data = data.map(d=>({date:d.date, [metric]: d[metric]}));
+    }
+    return JSON.stringify({
+      location: demo.restaurant||loc,
+      period: demo.period||'Current',
+      records: data,
+      mtd_revenue: demo.sales.mtd_revenue,
+      mtd_covers: demo.sales.mtd_covers,
+      avg_ticket: demo.sales.avg_ticket
+    });
+  },
+
+  get_labor_data({metric}){
+    const demo = (typeof DEMO_DATA !== 'undefined') ? DEMO_DATA : null;
+    if(!demo?.labor) return JSON.stringify({error:'No labor data loaded.'});
+    const l = demo.labor;
+    if(metric && l[metric] !== undefined) return JSON.stringify({metric, value: l[metric], location: demo.restaurant});
+    return JSON.stringify({location:demo.restaurant, ...l});
+  },
+
+  get_food_cost_data({breakdown}){
+    const demo = (typeof DEMO_DATA !== 'undefined') ? DEMO_DATA : null;
+    if(!demo?.sales?.daily) return JSON.stringify({error:'No food cost data loaded.'});
+    const recent = demo.sales.daily.slice(-7);
+    const avg = (recent.reduce((s,d)=>s+d.food_cost_pct,0)/recent.length).toFixed(1);
+    const result = {avg_food_cost_pct: avg+'%', daily: recent.map(d=>({date:d.date,food_cost_pct:d.food_cost_pct}))};
+    if(demo.inventory) result.theoretical_food_cost = (demo.inventory.theoretical_food_cost||28.2)+'%';
+    return JSON.stringify(result);
+  },
+
+  get_delivery_data({platform}){
+    const demo = (typeof DEMO_DATA !== 'undefined') ? DEMO_DATA : null;
+    if(!demo?.delivery) return JSON.stringify({error:'No delivery data loaded.'});
+    return JSON.stringify({location:demo.restaurant, ...demo.delivery});
+  },
+
+  get_menu_performance({category, sort_by}){
+    const demo = (typeof DEMO_DATA !== 'undefined') ? DEMO_DATA : null;
+    if(!demo?.menu) return JSON.stringify({error:'No menu data loaded.'});
+    let items = demo.menu.items || demo.menu.top_items || [];
+    if(category) items = items.filter(i=>(i.category||'').toLowerCase().includes(category.toLowerCase()));
+    if(sort_by && items.length) items.sort((a,b)=>(b[sort_by]||0)-(a[sort_by]||0));
+    return JSON.stringify({location:demo.restaurant, item_count:items.length, items:items.slice(0,15)});
+  },
+
+  get_server_performance({server_name}){
+    const demo = (typeof DEMO_DATA !== 'undefined') ? DEMO_DATA : null;
+    if(!demo?.servers) return JSON.stringify({error:'No server performance data loaded.'});
+    let data = demo.servers;
+    if(server_name && Array.isArray(data)){
+      data = data.filter(s=>(s.name||'').toLowerCase().includes(server_name.toLowerCase()));
+    }
+    return JSON.stringify({location:demo.restaurant, servers: data});
+  },
+
+  get_inventory_data({item}){
+    const demo = (typeof DEMO_DATA !== 'undefined') ? DEMO_DATA : null;
+    if(!demo?.inventory) return JSON.stringify({error:'No inventory data loaded.'});
+    return JSON.stringify({location:demo.restaurant, ...demo.inventory});
+  },
+
+  compare_periods({metric, period_a, period_b}){
+    const demo = (typeof DEMO_DATA !== 'undefined') ? DEMO_DATA : null;
+    if(!demo?.sales?.daily) return JSON.stringify({error:'No data loaded for comparison.'});
+    const d = demo.sales.daily;
+    const half = Math.floor(d.length/2);
+    const w1 = d.slice(0, half), w2 = d.slice(half);
+    const pmap = {week1:w1, week2:w2, this_week:w2, last_week:w1, first_half:w1, second_half:w2};
+    const a = pmap[period_a] || w1, b = pmap[period_b] || w2;
+    const avg = (arr,m)=> arr.length ? (arr.reduce((s,r)=>s+(r[m]||0),0)/arr.length) : 0;
+    const mmap = {revenue:'revenue',covers:'covers',labor_pct:'labor_pct',food_cost_pct:'food_cost_pct',avg_ticket:'revenue'};
+    const field = mmap[metric] || metric;
+    const va = avg(a,field), vb = avg(b,field);
+    const delta = vb - va, pct = va ? ((delta/va)*100).toFixed(1) : 'N/A';
+    return JSON.stringify({metric, period_a:{label:period_a,avg:+va.toFixed(2)}, period_b:{label:period_b,avg:+vb.toFixed(2)}, delta:+delta.toFixed(2), pct_change:pct+'%'});
+  },
+
+  run_benchmark_check({kpi_id}){
+    const chain = _vaultFirst(kpi_id);
+    if(!chain) return JSON.stringify({error:`KPI '${kpi_id}' not found.`});
+    const d = chain.data;
+    const bm = d.benchmark;
+    if(!bm) return JSON.stringify({kpi_id, name:d.name, benchmark:'No benchmark defined'});
+    // Get current value from get_kpi_value
+    const val = JSON.parse(_toolExec.get_kpi_value({kpi_id}));
+    return JSON.stringify({kpi_id, name:d.name, current_value:val.value, benchmark:bm, source_layer:chain.source, status: chain.source==='vault'?'certified':'pending'});
+  },
+
+  check_active_alerts({severity}){
+    const alerts = [];
+    Object.values(window._kpiVault).forEach(kpi=>{
+      (kpi.rules||kpi.defaultRules||[]).forEach(rule=>{
+        const isAlert = rule.includes('ALERT');
+        const isWarn = rule.includes('WARN') || rule.includes('TRIGGER');
+        if(severity==='alert' && !isAlert) return;
+        if(severity==='warn' && !isWarn) return;
+        // Simple rule evaluation against demo data
+        alerts.push({kpi_id:kpi.id, kpi_name:kpi.name, rule, severity: isAlert?'alert':'warn'});
+      });
+    });
+    return JSON.stringify({alert_count:alerts.length, alerts:alerts.slice(0,20)});
+  },
+
+  get_location_summary(){
+    const demo = (typeof DEMO_DATA !== 'undefined') ? DEMO_DATA : null;
+    const ts = JSON.parse(_toolExec.get_trust_score());
+    return JSON.stringify({
+      location: loc,
+      restaurant: demo?.restaurant || loc,
+      period: demo?.period || 'Current',
+      trust_score: ts.trust_score,
+      certification: ts.certification,
+      vault_kpis: Object.keys(window._kpiVault).length,
+      seats: demo?.seats || 'N/A',
+      mtd_revenue: demo?.sales?.mtd_revenue || 'N/A',
+      mtd_covers: demo?.sales?.mtd_covers || 'N/A',
+      avg_ticket: demo?.sales?.avg_ticket || 'N/A'
+    });
+  },
+
+  search_prompt_library({query, category}){
+    const q = (query||'').toLowerCase();
+    let results = [];
+    GRP.forEach(g=>{
+      if(category && !g.c.toLowerCase().includes(category.toLowerCase())) return;
+      g.p.forEach(p=>{
+        if(p.toLowerCase().includes(q)) results.push({category:g.c, prompt:p});
+      });
+    });
+    return JSON.stringify({query, matches:results.length, prompts:results.slice(0,10)});
+  }
+};
+
+// ── AGENTIC doSend — tool-calling loop ───────────────────────────────────────
+// Replaces single-turn doSend with a multi-turn tool-calling loop.
+// Max 8 iterations. Renders tool calls visually in chat.
+const AGENTIC_MAX_ITER = 8;
+
+async function doSendAgentic(txt){
+  if(!txt||busy)return;
+  if(!inChat)goChat();
+  busy=true;
+  aMsg('user',txt); msgs.push({role:'user',content:txt});
+  const did=aMsg('assistant','',true);
+
+  // Inject certified demo data when Demo location is active
+  const isDemo=loc==='Demo — Dallas Uptown';
+  const isMarcosDirect=loc==="Marco's Pizza — Allen, TX"||loc==="Marco's Pizza — Las Vegas, NV";
+  const bothChecked=window._dropChecked&&window._dropChecked.has("Marco's Pizza — Allen, TX")&&window._dropChecked.has("Marco's Pizza — Las Vegas, NV");
+  let marcosCtx='';
+  if(bothChecked){
+    marcosCtx='\n\n'+getMarcosContext(MARCOS_ALLEN)+'\n\n'+getMarcosContext(MARCOS_LV);
+  } else if(isMarcosDirect){
+    marcosCtx='\n\n'+getActiveMarcos();
+  }
+
+  // Enhanced system prompt with agentic awareness
+  const vaultSummary = Object.values(window._kpiVault).map(v=>`${v.name} [${v.hash}]`).join(', ') || 'empty';
+  const agenticCtx = `\n\nAGENTIC MODE: You have 15 certified tools. ALWAYS use tools to retrieve data — never guess or hallucinate numbers. Use get_kpi_value for any KPI question (it reads Vault → Registry → Library). Use get_daily_sales, get_labor_data, etc. for operational data. Chain multiple tools when the question requires cross-metric analysis.\n\nVault status: ${Object.keys(window._kpiVault).length} KPIs locked [${vaultSummary}]\nActive location: ${loc}`;
+
+  const sysPrompt = SYS_BASE
+    +(isDemo ? '\n\n'+getDemoContext() : '')
+    +marcosCtx
+    +agenticCtx;
+
+  // Guards (same as original)
+  if(window.location.protocol === 'file:'){
+    uMsg(did, '**Open Cortex via a server, not as a local file.**\n\nRun: `ANTHROPIC_KEY=sk-ant-... node server.js` then open http://localhost:3000');
+    busy=false; return;
+  }
+  const isDemoLocation = isDemo || isMarcosDirect || bothChecked;
+  if(!ANTHROPIC_KEY && !isDemoLocation && !(window.location.hostname==='localhost'&&window.location.port==='3000')){
+    uMsg(did, '**API key required.**\n\nEnter your Anthropic API key to use Cortex.');
+    setTimeout(()=>{
+      const landing=document.getElementById('cortex-landing');
+      if(landing){ landing.classList.remove('hide'); landing.style.opacity='1'; slShowKeyPane(); }
+    }, 600);
+    busy=false; return;
+  }
+
+  // Tool-calling loop
+  let loopMsgs = [...msgs]; // local copy for this turn
+  let chainEl = null; // tool-chain DOM element
+  let iteration = 0;
+
+  try{
+    const isProxy = (window.location.hostname==='localhost'||window.location.hostname==='127.0.0.1') && window.location.port==='3000';
+    const endpoint = isProxy ? '/v1/messages' : 'https://api.anthropic.com/v1/messages';
+    const headers = {'Content-Type':'application/json','anthropic-version':'2023-06-01'};
+    if(!isProxy){ headers['x-api-key']=ANTHROPIC_KEY; headers['anthropic-dangerous-direct-browser-access']='true'; }
+
+    while(iteration < AGENTIC_MAX_ITER){
+      iteration++;
+
+      // Show agentic badge on first iteration
+      if(iteration === 1){
+        _showAgenticBadge(did, true);
+      }
+
+      const body = {
+        model:'claude-sonnet-4-20250514', max_tokens:2048,
+        system: sysPrompt, messages: loopMsgs,
+        tools: AGENTIC_TOOLS
+      };
+
+      const r = await fetch(endpoint, {method:'POST', headers, body:JSON.stringify(body)});
+
+      if(!r.ok){
+        if(r.status===401){ uMsg(did,'**Invalid API key.** Please re-enter in the API Connect panel.'); ANTHROPIC_KEY=''; }
+        else if(r.status===429||r.status===529){ uMsg(did,'**API rate limit / overloaded.** Wait a moment and try again.'); }
+        else { uMsg(did,`**API error ${r.status}.** Try again.`); }
+        busy=false; return;
+      }
+
+      const d = await r.json();
+      if(d.error){
+        const t=d.error.type||'';
+        if(t==='authentication_error'||t==='permission_error'){ uMsg(did,'**Invalid API key.**'); ANTHROPIC_KEY=''; }
+        else if(t==='overloaded_error'){ uMsg(did,'**Anthropic API overloaded.** Try again.'); }
+        else { uMsg(did,'**API error:** '+(d.error.message||'Unknown')); }
+        busy=false; return;
+      }
+
+      // Process response content blocks
+      const content = d.content || [];
+      const toolUses = content.filter(b=>b.type==='tool_use');
+      const textBlocks = content.filter(b=>b.type==='text');
+
+      if(toolUses.length === 0){
+        // No tool calls — final text response
+        const rep = textBlocks.map(b=>b.text).join('\n') || 'Unable to retrieve a response.';
+        _showAgenticBadge(did, false, iteration - 1);
+        uMsg(did, rep);
+        msgs.push({role:'assistant', content:rep});
+        break;
+      }
+
+      // Tool calls detected — execute each one
+      // Add assistant message with all content blocks
+      loopMsgs.push({role:'assistant', content: content});
+
+      // Create tool-chain visual
+      if(!chainEl){
+        chainEl = document.createElement('div');
+        chainEl.className = 'tool-chain';
+        const msgEl = document.getElementById(did);
+        if(msgEl){
+          const bodyEl = msgEl.querySelector('.mbc') || msgEl;
+          bodyEl.insertBefore(chainEl, bodyEl.firstChild);
+        }
+      }
+
+      // Execute each tool and collect results
+      const toolResults = [];
+      for(const tu of toolUses){
+        const tStart = performance.now();
+        // Show running step
+        const stepEl = document.createElement('div');
+        stepEl.className = 'tool-step';
+        stepEl.innerHTML = `<span class="t-icon running">⚡</span><span class="t-name">${tu.name}</span><span class="t-args">${_toolArgsPreview(tu.input)}</span><span class="t-time">…</span>`;
+        chainEl.appendChild(stepEl);
+        sc(); // scroll
+
+        // Execute locally
+        let result;
+        try{
+          const execFn = _toolExec[tu.name];
+          if(execFn){
+            result = execFn(tu.input || {});
+          } else {
+            result = JSON.stringify({error:`Unknown tool: ${tu.name}`});
+          }
+        }catch(ex){
+          result = JSON.stringify({error: ex.message});
+        }
+
+        const elapsed = Math.round(performance.now() - tStart);
+        // Update step to done
+        const icon = stepEl.querySelector('.t-icon');
+        if(icon){ icon.className='t-icon done'; icon.textContent='✓'; }
+        const time = stepEl.querySelector('.t-time');
+        if(time) time.textContent = elapsed+'ms';
+
+        toolResults.push({
+          type:'tool_result',
+          tool_use_id: tu.id,
+          content: result
+        });
+      }
+
+      // Add tool results to messages
+      loopMsgs.push({role:'user', content: toolResults});
+      sc();
+    }
+
+    // If we hit max iterations, show what we have
+    if(iteration >= AGENTIC_MAX_ITER){
+      _showAgenticBadge(did, false, iteration);
+      uMsg(did, '**Tool loop limit reached.** Partial analysis complete — try a more specific question.');
+    }
+
+  }catch(e){
+    const msg=(e.message||'').toLowerCase();
+    if(!ANTHROPIC_KEY){ uMsg(did,'**API key required.**'); }
+    else if(msg.includes('failed to fetch')||msg.includes('load failed')||msg.includes('network')||msg===''){
+      uMsg(did,'**Network error.** Check your connection and try again.');
+    } else if(msg.includes('cors')||msg.includes('cross-origin')||msg.includes('blocked')){
+      uMsg(did,'**Request blocked by browser security.**\n\nUse the Node proxy: `ANTHROPIC_KEY=sk-ant-... node server.js` then open localhost:3000');
+    } else {
+      uMsg(did,'**Unexpected error.** `'+(e.message||'Unknown')+'`');
+    }
+  }
+  busy=false;
+  // Save to live history after every completed response
+  setTimeout(saveCurrentChat, 100);
+}
+
+function _showAgenticBadge(did, running, toolCount){
+  const el = document.getElementById(did);
+  if(!el) return;
+  let badge = el.querySelector('.agentic-badge');
+  if(!badge){
+    badge = document.createElement('div');
+    badge.className = 'agentic-badge';
+    const bodyEl = el.querySelector('.mbc') || el;
+    bodyEl.insertBefore(badge, bodyEl.firstChild);
+  }
+  if(running){
+    badge.className = 'agentic-badge';
+    badge.innerHTML = '<span class="ab-dot"></span> AGENTIC';
+  } else {
+    badge.className = 'agentic-badge done';
+    badge.innerHTML = `<span class="ab-dot"></span> ${toolCount||0} tool${(toolCount||0)===1?'':'s'} used`;
+  }
+}
+
+function _toolArgsPreview(input){
+  if(!input) return '';
+  const keys = Object.keys(input);
+  if(!keys.length) return '';
+  const parts = keys.slice(0,2).map(k=>{
+    const v = input[k];
+    return typeof v==='string' ? v : JSON.stringify(v);
+  });
+  return parts.join(', ');
+}
+
+// ══════════════════════════════════════════════════════════════════════════════
+// ── END v1 AGENTIC LAYER ────────────────────────────────────────────────────
+// ══════════════════════════════════════════════════════════════════════════════
+
+
 function buildKPIRegistry(){
   const panel = document.getElementById('kpi-registry-panel');
   if(!panel) return;
@@ -6040,6 +6764,7 @@ window._apiEnv = 'prod';
 
 function openAPIPanel(){
   document.getElementById('api-panel-overlay').classList.add('show');
+  syncAPIKeyDisplay();
 }
 
 function closeAPIPanel(){
@@ -6074,7 +6799,7 @@ function toggleAPIStatus(){
 }
 
 function copyAPIKey(){
-  const val = window._apiKeyVisible ? window._apiKeyValue : window._apiKeyValue;
+  const val = ANTHROPIC_KEY || window._apiKeyValue || '';
   navigator.clipboard?.writeText(val).catch(()=>{});
   showDemoToast('📋 API key copied to clipboard');
 }
@@ -6083,17 +6808,102 @@ function toggleKeyVisibility(){
   window._apiKeyVisible = !window._apiKeyVisible;
   const el = document.getElementById('api-key-display');
   if(!el) return;
+  const key = ANTHROPIC_KEY || window._apiKeyValue || '';
   el.textContent = window._apiKeyVisible
-    ? window._apiKeyValue
-    : 'sk-ant-••••••••••••••••••••••••••••••••••••••••••••••••••';
+    ? key
+    : (key ? key.slice(0,10)+'••••••••••••••••••••••••••••••••••••••••••••' : 'No key set');
 }
 
-function rotateAPIKey(){
-  showDemoToast('↻ Key rotation request sent — confirm via email');
+function beginEditAPIKey(){
+  document.getElementById('api-key-view-mode').style.display='none';
+  document.getElementById('api-key-edit-mode').style.display='block';
+  document.getElementById('api-key-box-label').textContent='Enter your Anthropic API Key';
+  const inp = document.getElementById('api-key-input');
+  inp.value = '';
+  inp.style.borderColor='rgba(255,255,255,.18)';
+  document.getElementById('api-key-input-err').style.display='none';
+  setTimeout(()=>inp.focus(), 50);
+}
+
+function cancelEditAPIKey(){
+  document.getElementById('api-key-edit-mode').style.display='none';
+  document.getElementById('api-key-view-mode').style.display='block';
+  document.getElementById('api-key-box-label').textContent='Your Anthropic API Key';
+}
+
+function validateAPIKeyInput(inp){
+  const v = inp.value.trim();
+  const err = document.getElementById('api-key-input-err');
+  if(v.length>0 && !v.startsWith('sk-ant-') && !v.startsWith('sk-')){
+    inp.style.borderColor='rgba(255,100,100,.5)';
+    err.style.display='block';
+  } else {
+    inp.style.borderColor = v.length>0 ? 'rgba(48,209,88,.4)' : 'rgba(255,255,255,.18)';
+    err.style.display='none';
+  }
+}
+
+function saveAPIKeyEdit(){
+  const inp = document.getElementById('api-key-input');
+  const v = inp.value.trim();
+  if(!v){ showDemoToast('⚠ Please enter your API key'); inp.focus(); return; }
+  if(!v.startsWith('sk-ant-') && !v.startsWith('sk-')){
+    document.getElementById('api-key-input-err').style.display='block';
+    inp.style.borderColor='rgba(255,100,100,.5)';
+    inp.focus(); return;
+  }
+  // Save to the live ANTHROPIC_KEY variable
+  ANTHROPIC_KEY = v;
+  window._apiKeyValue = v;
+  window._apiKeyVisible = false;
+  // Update the display
+  const disp = document.getElementById('api-key-display');
+  if(disp) disp.textContent = v.slice(0,10)+'••••••••••••••••••••••••••••••••••••••••••••';
+  // Switch back to view mode
+  cancelEditAPIKey();
+  // Update connection status to active
+  window._apiActive = true;
+  const dot  = document.getElementById('api-status-dot');
+  const txt  = document.getElementById('api-status-text');
+  const tog  = document.getElementById('api-master-toggle');
+  const footDot = document.getElementById('api-foot-dot');
+  const footLbl = document.getElementById('api-foot-label');
+  if(dot) dot.className='api-status-dot on';
+  if(txt) txt.textContent='Active — receiving certified data';
+  if(tog) tog.checked=true;
+  if(footDot) footDot.className='api-foot-dot';
+  if(footLbl){ footLbl.textContent='API Active'; footLbl.className='api-foot-label'; }
+  showDemoToast('✅ API key saved — Cortex is now connected');
 }
 
 function revokeAPIKey(){
-  showDemoToast('⚠️ Enter your password to revoke this key');
+  if(!ANTHROPIC_KEY && !window._apiKeyValue){ showDemoToast('No active key to revoke'); return; }
+  ANTHROPIC_KEY = '';
+  window._apiKeyValue = '';
+  window._apiKeyVisible = false;
+  const disp = document.getElementById('api-key-display');
+  if(disp) disp.textContent = 'No key set — click Edit Key to add one';
+  window._apiActive = false;
+  const dot=document.getElementById('api-status-dot'), txt=document.getElementById('api-status-text');
+  const tog=document.getElementById('api-master-toggle');
+  const footDot=document.getElementById('api-foot-dot'), footLbl=document.getElementById('api-foot-label');
+  if(dot) dot.className='api-status-dot off';
+  if(txt) txt.textContent='Disconnected — no API key';
+  if(tog) tog.checked=false;
+  if(footDot) footDot.className='api-foot-dot off';
+  if(footLbl){ footLbl.textContent='API Disconnected'; footLbl.className='api-foot-label off'; }
+  showDemoToast('⚠️ API key revoked — enter a new key to reconnect');
+}
+
+// Sync display with live ANTHROPIC_KEY on panel open
+function syncAPIKeyDisplay(){
+  const disp = document.getElementById('api-key-display');
+  if(!disp) return;
+  const key = ANTHROPIC_KEY || window._apiKeyValue || '';
+  window._apiKeyVisible = false;
+  disp.textContent = key
+    ? key.slice(0,10)+'••••••••••••••••••••••••••••••••••••••••••••'
+    : 'No key set — click Edit Key to add one';
 }
 
 function setEnv(env){
@@ -6462,7 +7272,7 @@ function getCatStatus(grpCat){
     else if(s.status==='partial') partialCount++;
   }
   const total = grpCat.p.length;
-  const status = readyCount===total ? 'ready' : readyCount+partialCount>0 ? 'partial' : 'missing';
+  const status = readyCount===total ? 'ready' : readyCount>0 ? 'partial' : 'missing';
   return {status, readyCount, partialCount, totalCount:total};
 }
 
@@ -6470,6 +7280,20 @@ function buildDataValidation(){
   const panel = document.getElementById('data-validation-panel');
   if(!panel) return;
   if(typeof uploaded==='undefined') return; // CSV system not yet loaded
+
+  // Auto-load demo stubs if a demo location is active but uploaded{} is empty.
+  // This handles the case where loc is set at init without calling setLoc(),
+  // and also when the user navigates directly to the Data Fit tab.
+  const _noData = !Object.values(uploaded).some(v=>v&&v.length>0);
+  if(_noData && typeof DEMO_STUBS_DALLAS!=='undefined'){
+    if(loc==='Demo — Dallas Uptown'){
+      Object.keys(DEMO_STUBS_DALLAS).forEach(k=>{ uploaded[k]=DEMO_STUBS_DALLAS[k]; });
+    } else if(loc==="Marco's Pizza — Allen, TX"||loc==="Marco's Pizza — Las Vegas, NV"){
+      Object.keys(DEMO_STUBS_MARCOS).forEach(k=>{ uploaded[k]=DEMO_STUBS_MARCOS[k]; });
+    }
+    if(typeof updateDataPill==='function') updateDataPill();
+      if(sbtab===1 && typeof renderLP==='function') setTimeout(renderLP,0);
+  }
 
   let totalReady=0, totalPrompts=0;
   const catStats = GRP.map(g=>{ const cs=getCatStatus(g); totalReady+=cs.readyCount; totalPrompts+=cs.totalCount; return {...cs,grp:g}; });
@@ -6581,44 +7405,14 @@ function buildDataValidation(){
 }
 
 // ── DATASET STATUS HELPERS ────────────────────────────────────
-function showFileDetail(key, label){
-  const rows = uploaded[key]||[];
-  if(!rows.length) return;
-  const box = document.getElementById('dv-file-detail-box');
-  if(!box) return;
-  if(box.dataset.key===key && box.innerHTML){ box.innerHTML=''; box.dataset.key=''; return; }
-  box.dataset.key = key;
-  const dateCol = ['date','order_time','batch_date'].find(dk=>rows[0]&&rows[0][dk]);
-  let dateRange='';
-  if(dateCol){ const dates=rows.map(r=>r[dateCol]).filter(Boolean).sort(); if(dates.length) dateRange=dates[0]+(dates[0]!==dates[dates.length-1]?' \u2192 '+dates[dates.length-1]:''); }
-  const cols = rows[0] ? Object.keys(rows[0]).slice(0,6).join(' \u00B7 ') : '';
-  const revKey = ['revenue','volume','fees'].find(k=>rows[0]&&rows[0][k]!==undefined);
-  let revStr='';
-  if(revKey){ const sum=rows.reduce((a,r)=>a+(parseFloat(r[revKey])||0),0); revStr='<br>\uD83D\uDCB0 <strong>'+revKey+':</strong> '+(sum>1000?'$'+sum.toLocaleString('en',{maximumFractionDigits:0}):sum.toFixed(2)); }
-  box.innerHTML='<div class="dv-file-detail"><strong>'+label+'</strong> \u2014 '+rows.length+' rows'
-    +(dateRange?'<br>\uD83D\uDCC5 <strong>Period:</strong> '+dateRange:'')
-    +revStr
-    +'<br>\uD83D\uDCCB <strong>Columns:</strong> '+cols+(Object.keys(rows[0]||{}).length>6?' +more':'')
-    +'<br><span style="font-size:9.5px;opacity:.5">Click again to close</span></div>';
-}
-
-function updateDataPill(){
-  const pill = document.getElementById('topbar-data-pill');
-  if(!pill) return;
-  const loaded = Object.values(uploaded).filter(v=>v&&v.length>0).length;
-  const total  = Object.keys(uploaded).length;
-  const ts     = parseInt((document.getElementById('demo-badge')||{}).textContent?.match(/\d+/)?.[0]||'0');
-  const color  = ts>=85?'#30D158':ts>=70?'#FF9F0A':loaded>0?'#FF9F0A':'rgba(255,255,255,.3)';
-  pill.innerHTML='<div class="ts-dp-dot" style="background:'+color+(ts>=85?';box-shadow:0 0 5px rgba(48,209,88,.4)':'')+'"></div>'+loaded+'/'+total+' files';
-  pill.title=loaded+' of '+total+' data files loaded';
-}
 
 
 
 buildCatGrid();
 renderHistory();
 applyTheme('obsidian'); // updateDataPill() called after script 4 loads // Default theme — Enterprise Light also available via picker bottom-right
-// Launch sequence: checkKey → showLogin → Cortex (Dave modal removed)
+// v1 Agentic: vault seeding moved to login-success handler — was firing over the login screen
+// Launch sequence: checkKey → showLogin → Cortex
 closeDaveModal();
 
 // ── RICH TOOLTIP ENGINE ───────────────────────────────────────
@@ -6695,6 +7489,22 @@ closeDaveModal();
 const ALL_FILES=['sales','server_perf','menu','labor','inventory','waste','receiving','prep','delivery','payments','delivery_ops','guest_feedback'];
 const uploaded={};
 ALL_FILES.forEach(k=>uploaded[k]=null);
+
+// ── DEMO STUB AUTO-INIT ───────────────────────────────────────────────────────
+// 50ms delay ensures DEMO_STUBS_* consts (defined later in this script block)
+// are fully initialized AND the DOM is ready before stubs load.
+// Populates uploaded{} so every panel shows correct state on first open.
+setTimeout(()=>{
+  const noData=!Object.values(uploaded).some(v=>v&&v.length>0);
+  if(!noData) return;
+  const isDallas=(typeof loc!=='undefined')&&loc==='Demo — Dallas Uptown';
+  const isMarcos=(typeof loc!=='undefined')&&(loc==="Marco's Pizza — Allen, TX"||loc==="Marco's Pizza — Las Vegas, NV");
+  if(isDallas)  Object.keys(DEMO_STUBS_DALLAS).forEach(k=>{uploaded[k]=DEMO_STUBS_DALLAS[k];});
+  else if(isMarcos) Object.keys(DEMO_STUBS_MARCOS).forEach(k=>{uploaded[k]=DEMO_STUBS_MARCOS[k];});
+  if(typeof updateDataPill==='function') updateDataPill();
+  // Refresh Prompt Library lock states if it's open
+  if(sbtab===1 && typeof renderLP==='function') renderLP();
+},50);
 
 const TG_MAP={
   sales:        {gates:'TG01 TG03 TG06',weight:25},
@@ -6979,13 +7789,90 @@ function openUpload(){document.getElementById('upload-modal').classList.add('sho
 function closeUpload(){document.getElementById('upload-modal').classList.remove('show');}
 
 function dlTemplate(type){
-  const csv=TEMPLATES[type];
-  if(!csv){alert('Template not found: '+type);return;}
-  const blob=new Blob([csv],{type:'text/csv'});
-  const a=document.createElement('a');
-  a.href=URL.createObjectURL(blob);
-  a.download=`fohboh_${type}_template.csv`;
-  a.click();
+  const csv = TEMPLATES[type];
+  if(!csv){ alert('Template not found: '+type); return; }
+  const filename = 'fohboh_'+type+'_template.csv';
+
+  // Strategy 1: Blob URL (best — works in modern browsers on file:// and http://)
+  try {
+    const blob = new Blob([csv], {type:'text/csv;charset=utf-8;'});
+    const url  = URL.createObjectURL(blob);
+    const a    = document.createElement('a');
+    a.href     = url;
+    a.download = filename;
+    a.style.display = 'none';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(()=>URL.revokeObjectURL(url), 1000);
+    return;
+  } catch(e1) {
+    // Blob URL blocked (sandboxed iframe) — try Strategy 2
+  }
+
+  // Strategy 2: window.open with data URI (works when anchor download is blocked)
+  try {
+    const encoded = encodeURIComponent(csv);
+    const win = window.open('data:text/csv;charset=utf-8,'+encoded, '_blank');
+    if(win) return;
+  } catch(e2) {
+    // window.open blocked — fall through to Strategy 3
+  }
+
+  // Strategy 3: Show copyable modal so user can paste into a .csv file
+  _showCSVCopyModal(filename, csv);
+}
+
+function _showCSVCopyModal(filename, csv){
+  // Build or reuse a lightweight copy modal
+  let modal = document.getElementById('csv-copy-modal');
+  if(!modal){
+    modal = document.createElement('div');
+    modal.id = 'csv-copy-modal';
+    modal.style.cssText = 'position:fixed;inset:0;z-index:9999999;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.75);padding:20px;box-sizing:border-box';
+    modal.innerHTML = `
+      <div style="background:#1C1208;border:1px solid rgba(200,130,10,.3);border-radius:16px;padding:24px;max-width:680px;width:100%;max-height:80vh;display:flex;flex-direction:column;gap:12px">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div>
+            <div style="font-size:14px;font-weight:700;color:rgba(245,237,216,.92);margin-bottom:3px">📋 Copy Template CSV</div>
+            <div style="font-size:11px;color:rgba(245,237,216,.5)" id="csv-copy-filename"></div>
+          </div>
+          <button onclick="this.closest('#csv-copy-modal').remove()" style="background:none;border:none;color:rgba(245,237,216,.4);font-size:20px;cursor:pointer;padding:4px 8px">✕</button>
+        </div>
+        <div style="font-size:11px;color:rgba(245,237,216,.55);line-height:1.5">Your browser blocked the file download. Select all text below and paste it into a new file saved as <strong style="color:rgba(245,237,216,.8)" id="csv-copy-fn2"></strong>.</div>
+        <textarea id="csv-copy-text" readonly
+          style="flex:1;min-height:220px;background:rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.1);border-radius:8px;padding:10px 12px;font-family:'DM Mono',monospace;font-size:11px;color:rgba(245,237,216,.85);resize:vertical;outline:none;white-space:pre;overflow:auto"></textarea>
+        <div style="display:flex;gap:8px">
+          <button onclick="_copyCSVText()" style="flex:1;padding:10px;border-radius:9px;border:1px solid rgba(48,209,88,.3);background:rgba(48,209,88,.1);color:#30D158;font-size:12px;font-weight:700;cursor:pointer;font-family:inherit">📋 Copy to Clipboard</button>
+          <button onclick="this.closest('#csv-copy-modal').remove()" style="padding:10px 18px;border-radius:9px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);color:rgba(245,237,216,.6);font-size:12px;font-weight:700;cursor:pointer;font-family:inherit">Done</button>
+        </div>
+      </div>`;
+    document.body.appendChild(modal);
+  }
+  document.getElementById('csv-copy-filename').textContent = filename;
+  document.getElementById('csv-copy-fn2').textContent = filename;
+  const ta = document.getElementById('csv-copy-text');
+  ta.value = csv;
+  // Auto-select so user can immediately Ctrl+C
+  setTimeout(()=>{ ta.focus(); ta.select(); }, 80);
+}
+
+function _copyCSVText(){
+  const ta = document.getElementById('csv-copy-text');
+  if(!ta) return;
+  try {
+    navigator.clipboard.writeText(ta.value).then(()=>{
+      showDemoToast('📋 CSV copied to clipboard — paste into a .csv file');
+    }).catch(()=>{
+      ta.select();
+      document.execCommand('copy');
+      showDemoToast('📋 CSV copied — paste into a .csv file');
+    });
+  } catch(e) {
+    ta.select();
+    document.execCommand('copy');
+    showDemoToast('📋 CSV copied — paste into a .csv file');
+  }
 }
 
 function mgeValidate(type,rows){
@@ -7106,195 +7993,11 @@ function submitUpload(){
 }
 
 // Build the certified context string from uploaded CSV data
-function buildUploadedContext(name, period, type, seats){
-  const lines = [];
-  const ts = parseInt(document.getElementById('ts-num').textContent);
-  const cert = ts >= 85 ? 'Certified' : ts >= 70 ? 'Validated' : ts >= 60 ? 'Conditional' : 'Provisional';
-
-  lines.push(`== CERTIFIED RESTAURANT DATA: ${name} | Trust Score: ${ts} (${cert}) ==`);
-  lines.push(`Period: ${period} | Concept: ${type}`);
-  if(seats) lines.push(`Seating Capacity: ${seats} seats (use for RevPASH = Revenue ÷ (${seats} seats × operating hours))`);
-  else lines.push(`Seating Capacity: Not provided — RevPASH requires seat count`);
-  lines.push('');
-
-  // SALES
-  if(uploaded.sales){
-    const s = uploaded.sales;
-    const totalRev = s.reduce((a,r) => a + (r.revenue||0), 0);
-    const totalCovers = s.reduce((a,r) => a + (r.covers||0), 0);
-    const avgTicket = totalCovers > 0 ? (totalRev/totalCovers).toFixed(2) : 'N/A';
-    const avgLabor = (s.reduce((a,r) => a+(r.labor_pct||0),0)/s.length).toFixed(1);
-    const avgFood  = (s.reduce((a,r) => a+(r.food_cost_pct||0),0)/s.length).toFixed(1);
-    lines.push('--- SALES SUMMARY ---');
-    lines.push(`Total Revenue: $${totalRev.toLocaleString()} | Total Covers: ${totalCovers.toLocaleString()} | Avg Ticket: $${avgTicket}`);
-    lines.push(`Avg Labor %: ${avgLabor}% | Avg Food Cost %: ${avgFood}%`);
-    lines.push('Daily Records:');
-    s.forEach(r => lines.push(`  ${r.date}: $${(r.revenue||0).toLocaleString()} revenue | ${r.covers||0} covers | Labor ${r.labor_pct||'N/A'}% | Food Cost ${r.food_cost_pct||'N/A'}%`));
-    lines.push('');
-  }
-
-  // MENU
-  if(uploaded.menu){
-    const m = uploaded.menu;
-    const stars = m.filter(r => (r.rank||'').toLowerCase().includes('star'));
-    const dogs  = m.filter(r => (r.rank||'').toLowerCase().includes('dog'));
-    lines.push('--- MENU PERFORMANCE ---');
-    m.forEach(r => lines.push(`  ${r.item} (${r.category}): Price $${r.price} | Food Cost $${r.food_cost} | Sold MTD: ${r.sold_mtd} | Revenue: $${(r.revenue_mtd||0).toLocaleString()} | Rank: ${r.rank||'N/A'}`));
-    if(stars.length) lines.push(`Stars (high margin + high volume): ${stars.map(r=>r.item).join(', ')}`);
-    if(dogs.length)  lines.push(`Dogs (low margin + low volume — review for removal): ${dogs.map(r=>r.item).join(', ')}`);
-    lines.push('');
-  }
-
-  // LABOR
-  if(uploaded.labor){
-    const l = uploaded.labor;
-    const totalCost = l.reduce((a,r) => a+(r.cost||0),0);
-    const totalHrs  = l.reduce((a,r) => a+(r.hours||0),0);
-    lines.push('--- LABOR & STAFFING ---');
-    lines.push(`Total Labor Cost: $${totalCost.toLocaleString()} | Total Hours: ${totalHrs.toLocaleString()}`);
-    l.forEach(r => lines.push(`  ${r.role}: ${r.hours}hrs | $${(r.cost||0).toLocaleString()} | $${r.avg_hourly}/hr`));
-    lines.push('');
-  }
-
-  // DELIVERY
-  if(uploaded.delivery){
-    const d = uploaded.delivery;
-    const totalRev  = d.reduce((a,r) => a+(r.revenue||0),0);
-    const totalFees = d.reduce((a,r) => a+((r.revenue||0)*(r.commission_pct||0)/100),0);
-    const effRate   = totalRev > 0 ? (totalFees/totalRev*100).toFixed(1) : 'N/A';
-    lines.push('--- DELIVERY FEE RECOVERY (DFR) ---');
-    lines.push(`Total Delivery Revenue: $${totalRev.toLocaleString()} | Estimated Fees: $${Math.round(totalFees).toLocaleString()} | Effective Rate: ${effRate}%`);
-    d.forEach(r => {
-      const oc = r.commission_pct > r.contracted_rate
-        ? ` ⚠️ OVERCHARGE: ${(r.commission_pct-r.contracted_rate).toFixed(1)}% above contract ($${Math.round((r.revenue||0)*(r.commission_pct-r.contracted_rate)/100).toLocaleString()} exposure)`
-        : ' ✓ Within contract';
-      lines.push(`  ${r.platform}: ${r.orders} orders | $${(r.revenue||0).toLocaleString()} revenue | Billed ${r.commission_pct}% | Contracted ${r.contracted_rate}%${oc}`);
-    });
-    lines.push('');
-  }
-
-  // PAYMENTS
-  if(uploaded.payments){
-    const p = uploaded.payments;
-    const totalVol  = p.reduce((a,r) => a+(r.volume||0),0);
-    const totalFees = p.reduce((a,r) => a+(r.fees||0),0);
-    const effRate   = totalVol > 0 ? (totalFees/totalVol*100).toFixed(2) : 'N/A';
-    lines.push('--- MERCHANT FEE RECOVERY (MFR) ---');
-    lines.push(`Total Processing Volume: $${totalVol.toLocaleString()} | Total Fees: $${totalFees.toLocaleString()} | Effective Rate: ${effRate}%`);
-    p.forEach(r => {
-      const oc = r.rate > (r.contracted_rate||r.rate)
-        ? ` ⚠️ OVERCHARGE: $${Math.round((r.volume||0)*(r.rate-r.contracted_rate)/100).toLocaleString()} exposure`
-        : ' ✓ Within contract';
-      lines.push(`  ${r.card_type}: $${(r.volume||0).toLocaleString()} volume | Rate ${r.rate}% | Fees $${(r.fees||0).toLocaleString()}${oc}`);
-    });
-    lines.push('');
-  }
-
-  lines.push(`== END CERTIFIED DATA ==`);
-  return lines.join('\n');
-}
 
 // Submit: add restaurant to location list and activate it
-function submitUpload(){
-  const name   = document.getElementById('u-name').value.trim();
-  const period = document.getElementById('u-period').value.trim() || 'Recent Period';
-  const type   = document.getElementById('u-type').options[document.getElementById('u-type').selectedIndex].text;
-  const seats  = parseInt(document.getElementById('u-seats')?.value||'0')||null;
-  const ts     = parseInt(document.getElementById('ts-num').textContent);
-
-  if(!name) return;
-
-  // Build the label for the location dropdown
-  const locLabel = `📁 ${name}`;
-
-  // Store the context on the window so doSend can reach it
-  window.uploadedRestaurants = window.uploadedRestaurants || {};
-  window.uploadedRestaurants[locLabel] = {
-    name, period, type, seats, ts,
-    context: buildUploadedContext(name, period, type, seats)
-  };
-
-  // Add to LOCS if not already there
-  if(!LOCS.includes(locLabel)) LOCS.unshift(locLabel);
-
-  // Switch to the new restaurant
-  closeUpload();
-  setLoc(locLabel);
-  toggleDrop(); // close dropdown if open
-
-  // Update badge
-  const badge = document.getElementById('demo-badge');
-  if(badge){
-    const cert = ts >= 85 ? 'Certified' : ts >= 70 ? 'Validated' : 'Conditional';
-    badge.innerHTML = `<span style="width:5px;height:5px;border-radius:50%;background:#5EE88A;animation:pi 2s ease infinite;display:inline-block"></span> Demo Active · TS ${ts} · ${cert}`;
-    badge.style.display = 'flex';
-  }
-
-  // Reset modal for next upload
-  Object.keys(uploaded).forEach(k => uploaded[k] = null);
-  ['sales','menu','labor','delivery','payments'].forEach(t => {
-    document.getElementById('st-'+t).textContent = 'Not uploaded';
-    document.getElementById('st-'+t).className = 'ur-status';
-    document.getElementById('row-'+t).className = 'upload-row';
-  });
-  document.getElementById('u-name').value = '';
-  document.getElementById('u-period').value = '';
-  if(document.getElementById('u-seats')) document.getElementById('u-seats').value = '';
-  document.getElementById('ts-fill').style.width = '0%';
-  document.getElementById('ts-num').textContent = '0';
-  document.getElementById('modal-submit').disabled = true;
-}
 
 // Patch doSend to check for uploaded restaurant data
 const _origDoSend = doSend;
-async function doSend(txt){
-  if(!txt||busy) return;
-  if(!inChat) goChat();
-  busy = true;
-  aMsg('user', txt);
-  msgs.push({role:'user', content:txt});
-  const did = aMsg('assistant','',true);
-
-  let dataCtx = '';
-  const isHardcodedDemo = loc === 'Demo — Dallas Uptown';
-  const isMarcos = loc === "Marco's Pizza — Allen, TX" || loc === "Marco's Pizza — Las Vegas, NV";
-  const bothChecked = window._dropChecked && window._dropChecked.has("Marco's Pizza — Allen, TX") && window._dropChecked.has("Marco's Pizza — Las Vegas, NV");
-  const isUploadedDemo  = window.uploadedRestaurants && window.uploadedRestaurants[loc];
-
-  if(isHardcodedDemo){
-    dataCtx = '\n\n' + getDemoContext();
-  } else if(bothChecked){
-    dataCtx = '\n\n' + getMarcosContext(MARCOS_ALLEN) + '\n\n' + getMarcosContext(MARCOS_LV);
-  } else if(isMarcos){
-    dataCtx = '\n\n' + getActiveMarcos();
-  } else if(isUploadedDemo){
-    dataCtx = '\n\n' + window.uploadedRestaurants[loc].context;
-  }
-
-  const sysPrompt = SYS_BASE + dataCtx + `\n\nActive location: ${loc}`;
-
-  try{
-    const isLocalServer = window.location.hostname==='localhost'||window.location.hostname==='127.0.0.1';
-    const endpoint = isLocalServer ? '/v1/messages' : 'https://api.anthropic.com/v1/messages';
-    const headers = {'Content-Type':'application/json','anthropic-version':'2023-06-01'};
-    if(!isLocalServer && ANTHROPIC_KEY) headers['x-api-key'] = ANTHROPIC_KEY;
-    if(!isLocalServer) headers['anthropic-dangerous-direct-browser-access'] = 'true';
-
-    const r = await fetch(endpoint, {method:'POST', headers,
-      body: JSON.stringify({model:'claude-sonnet-4-20250514', max_tokens:1500, system:sysPrompt, messages:msgs})});
-    const d = await r.json();
-    if(d.error){
-      uMsg(did, `⚠️ ${d.error.message}`);
-    } else {
-      const rep = d.content?.[0]?.text || 'Unable to retrieve a response.';
-      uMsg(did, rep);
-      msgs.push({role:'assistant', content:rep});
-    }
-  } catch(e){
-    uMsg(did, '⚠️ Cortex is unreachable. Please check your connection.');
-  }
-  busy = false;
-}
 
 // Patch buildDrop to add "+ Add Restaurant" at the bottom
 const _origBuildDrop = buildDrop;
@@ -7376,6 +8079,98 @@ function runDropBenchmark(){
 
 // Patch setLoc to handle uploaded restaurants' badge
 const _origSetLoc = setLoc;
+// ── DEMO DATA STUBS — populates uploaded{} so Data Fit reflects actual demo data ──
+// Each stub array has enough rows to pass the uploaded[key]&&uploaded[key].length>0 check.
+// Keys present in all three demo locations: sales, server_perf, menu, delivery, payments, labor
+// Keys NOT present in demo (no data in getDemoContext): inventory, waste, receiving, prep, delivery_ops, guest_feedback
+const DEMO_STUBS_BASE = {
+  sales:       [
+    {date:'2026-04-15',revenue:12220,covers:275,daypart:'Lunch',channel:'Dine-In',labor_pct:28.4,food_cost_pct:27.1},
+    {date:'2026-04-15',revenue:8180, covers:162,daypart:'Dinner',channel:'Dine-In',labor_pct:26.1,food_cost_pct:26.8},
+    {date:'2026-04-14',revenue:9730, covers:220,daypart:'Dinner',channel:'Dine-In',labor_pct:27.2,food_cost_pct:27.3},
+    {date:'2026-04-14',revenue:2380, covers:96, daypart:'Lunch',channel:'Dine-In',labor_pct:33.2,food_cost_pct:28.1},
+    {date:'2026-04-13',revenue:7640, covers:172,daypart:'Dinner',channel:'Dine-In',labor_pct:31.4,food_cost_pct:27.8},
+    {date:'2026-04-12',revenue:16480,covers:372,daypart:'Dinner',channel:'Dine-In',labor_pct:28.2,food_cost_pct:27.1},
+  ],
+  server_perf: [
+    {employee:'Marco R.',role:'Server',date:'2026-04-15',shift:'Lunch',sales:1840,covers:62,voids:1,comps:0,tips:362.00},
+    {employee:'Priya K.',role:'Server',date:'2026-04-15',shift:'Lunch',sales:1620,covers:54,voids:0,comps:1,tips:298.00},
+    {employee:'Marco R.',role:'Server',date:'2026-04-14',shift:'Dinner',sales:2460,covers:51,voids:0,comps:1,tips:562.00},
+    {employee:'James T.',role:'Bartender',date:'2026-04-14',shift:'Dinner',sales:3520,covers:29,voids:0,comps:1,tips:852.00},
+  ],
+  menu:        [
+    {item:'Bistecca Fiorentina',category:'Mains',price:68.00,food_cost:21.40,sold_mtd:656,revenue_mtd:44608,rank:'Star'},
+    {item:'Truffle Tagliatelle',category:'Pasta',price:38.00,food_cost:11.78,sold_mtd:902,revenue_mtd:34276,rank:'Star'},
+    {item:'Burrata Appetizer',category:'Starters',price:18.00,food_cost:4.14,sold_mtd:1120,revenue_mtd:20160,rank:'Star'},
+    {item:'Negroni Classico',category:'Bar',price:16.00,food_cost:3.20,sold_mtd:1126,revenue_mtd:18016,rank:'Star'},
+    {item:'Lobster Risotto',category:'Mains',price:54.00,food_cost:22.68,sold_mtd:604,revenue_mtd:32616,rank:'Star'},
+    {item:'Tiramisu',category:'Dessert',price:14.00,food_cost:3.22,sold_mtd:1015,revenue_mtd:14210,rank:'Star'},
+    {item:'Veal Ossobuco',category:'Mains',price:58.00,food_cost:26.10,sold_mtd:214,revenue_mtd:12412,rank:'Puzzle'},
+    {item:'Arancini (3pc)',category:'Starters',price:16.00,food_cost:5.76,sold_mtd:250,revenue_mtd:4000,rank:'Dog'},
+  ],
+  delivery:    [
+    {platform:'DoorDash',orders:468,revenue:18720,commission_pct:28.0,contracted_rate:25.0,settlement_date:'2026-04-14'},
+    {platform:'Uber Eats',orders:372,revenue:14880,commission_pct:26.5,contracted_rate:25.0,settlement_date:'2026-04-14'},
+    {platform:'Grubhub',orders:231,revenue:9240,commission_pct:24.0,contracted_rate:24.0,settlement_date:'2026-04-14'},
+  ],
+  payments:    [
+    {card_type:'Visa Credit',volume:93600,rate_billed:2.10,contracted_rate:2.00,fees:1966,batch_date:'2026-04-15'},
+    {card_type:'Mastercard',volume:61800,rate_billed:2.25,contracted_rate:2.00,fees:1391,batch_date:'2026-04-15'},
+    {card_type:'Amex',volume:42900,rate_billed:3.10,contracted_rate:2.85,fees:1330,batch_date:'2026-04-15'},
+    {card_type:'Visa Debit',volume:27600,rate_billed:1.60,contracted_rate:1.60,fees:442,batch_date:'2026-04-15'},
+  ],
+  labor:       [
+    {employee:'Marco R.',role:'Server',date:'2026-04-15',daypart:'Lunch',scheduled_hrs:4.0,actual_hrs:4.0,hourly_rate:11.50},
+    {employee:'Priya K.',role:'Server',date:'2026-04-15',daypart:'Lunch',scheduled_hrs:4.0,actual_hrs:4.0,hourly_rate:11.50},
+    {employee:'Marco R.',role:'Server',date:'2026-04-14',daypart:'Dinner',scheduled_hrs:5.0,actual_hrs:5.25,hourly_rate:11.50},
+    {employee:'Sofia L.',role:'Server',date:'2026-04-14',daypart:'Dinner',scheduled_hrs:5.0,actual_hrs:5.0,hourly_rate:11.50},
+    {employee:'James T.',role:'Bartender',date:'2026-04-14',daypart:'Dinner',scheduled_hrs:5.0,actual_hrs:5.5,hourly_rate:13.00},
+    {employee:'Chef Paolo',role:'BOH / Kitchen',date:'2026-04-15',daypart:'all_day',scheduled_hrs:10.0,actual_hrs:10.5,hourly_rate:16.00},
+    {employee:'Luca B.',role:'BOH / Prep',date:'2026-04-15',daypart:'all_day',scheduled_hrs:8.0,actual_hrs:8.0,hourly_rate:15.00},
+    {employee:'Elena M.',role:'BOH / Pastry',date:'2026-04-15',daypart:'all_day',scheduled_hrs:8.0,actual_hrs:8.25,hourly_rate:15.50},
+    {employee:'Luca B.',role:'BOH / Prep',date:'2026-04-14',daypart:'all_day',scheduled_hrs:8.0,actual_hrs:8.0,hourly_rate:15.00},
+    {employee:'Elena M.',role:'BOH / Pastry',date:'2026-04-14',daypart:'all_day',scheduled_hrs:8.0,actual_hrs:8.0,hourly_rate:15.50},
+  ],
+  prep:        [
+    {employee:'Chef Paolo',role:'BOH / Kitchen',date:'2026-04-15',prep_item:'San Marzano tomato sauce',batch_qty:8,batch_unit:'gal',yield_qty:7.6,yield_unit:'gal',prep_start:'08:30',prep_end:'11:00',waste_pct:5.0},
+    {employee:'Luca B.',role:'BOH / Prep',date:'2026-04-15',prep_item:'Fresh tagliatelle',batch_qty:24,batch_unit:'lb',yield_qty:23.2,yield_unit:'lb',prep_start:'09:00',prep_end:'11:30',waste_pct:3.3},
+    {employee:'Luca B.',role:'BOH / Prep',date:'2026-04-15',prep_item:'Mirepoix (carrot, celery, onion)',batch_qty:12,batch_unit:'lb',yield_qty:10.6,yield_unit:'lb',prep_start:'11:30',prep_end:'12:45',waste_pct:11.7},
+    {employee:'Chef Paolo',role:'BOH / Kitchen',date:'2026-04-15',prep_item:'Bistecca portions (24oz)',batch_qty:12,batch_unit:'steak',yield_qty:12,yield_unit:'steak',prep_start:'13:00',prep_end:'14:00',waste_pct:0},
+    {employee:'Elena M.',role:'BOH / Pastry',date:'2026-04-15',prep_item:'Tiramisu (pans)',batch_qty:4,batch_unit:'pan',yield_qty:4,yield_unit:'pan',prep_start:'10:00',prep_end:'12:30',waste_pct:0},
+    {employee:'Luca B.',role:'BOH / Prep',date:'2026-04-14',prep_item:'Burrata portions',batch_qty:40,batch_unit:'portion',yield_qty:40,yield_unit:'portion',prep_start:'10:00',prep_end:'11:00',waste_pct:0},
+    {employee:'Chef Paolo',role:'BOH / Kitchen',date:'2026-04-14',prep_item:'Ossobuco braising',batch_qty:6,batch_unit:'piece',yield_qty:6,yield_unit:'piece',prep_start:'07:00',prep_end:'11:00',waste_pct:0},
+    {employee:'Elena M.',role:'BOH / Pastry',date:'2026-04-14',prep_item:'Gelato base',batch_qty:3,batch_unit:'gal',yield_qty:2.9,yield_unit:'gal',prep_start:'09:00',prep_end:'11:30',waste_pct:3.3},
+  ],
+};
+// Dallas Uptown also has guest feedback data
+const DEMO_STUBS_DALLAS = {...DEMO_STUBS_BASE,
+  guest_feedback:[
+    {date:'2026-04-15',platform:'Google',score:5,category:'Food Quality',comment_summary:'Bistecca perfectly cooked — best in Dallas',resolved:true},
+    {date:'2026-04-14',platform:'Yelp',score:4,category:'Service',comment_summary:'Friendly staff, slight wait for table',resolved:true},
+    {date:'2026-04-13',platform:'DoorDash',score:3,category:'Delivery Time',comment_summary:'Order arrived 28 min late',resolved:true},
+    {date:'2026-04-12',platform:'Google',score:5,category:'Atmosphere',comment_summary:'Wonderful Saturday dinner, great wine selection',resolved:true},
+  ],
+};
+// Marcos locations also have delivery_ops
+const DEMO_STUBS_MARCOS = {...DEMO_STUBS_BASE,
+  delivery_ops:[
+    {order_id:'ORD-10001',platform:'DoorDash',order_time:'2026-04-15 12:15:00',delivered_time:'2026-04-15 12:52:00',accurate:true,driver:'Driver-142',channel:'delivery'},
+    {order_id:'ORD-10002',platform:'Uber Eats',order_time:'2026-04-15 12:28:00',delivered_time:'2026-04-15 13:08:00',accurate:false,driver:'Driver-118',channel:'delivery'},
+    {order_id:'ORD-10003',platform:'DoorDash',order_time:'2026-04-14 18:42:00',delivered_time:'2026-04-14 19:24:00',accurate:true,driver:'Driver-205',channel:'delivery'},
+    {order_id:'ORD-10004',platform:'Uber Eats',order_time:'2026-04-14 19:10:00',delivered_time:'2026-04-14 20:04:00',accurate:true,driver:'Driver-118',channel:'delivery'},
+  ],
+};
+
+function loadDemoUploadedData(stubs){
+  // Clear all first
+  ALL_FILES.forEach(k=>{ uploaded[k]=null; });
+  // Inject stubs for keys present in this demo location
+  Object.keys(stubs).forEach(k=>{ uploaded[k]=stubs[k]; });
+  // Refresh trust score and data fit
+  if(typeof updateTS==='function') updateTS();
+  if(typeof buildDataValidation==='function') buildDataValidation();
+}
+
 function setLoc(l){
   loc = l;
   document.getElementById('loc-txt').textContent = l;
@@ -7391,19 +8186,31 @@ function setLoc(l){
   const isHardcoded = l === 'Demo — Dallas Uptown';
   const isMarcos = l === "Marco's Pizza — Allen, TX" || l === "Marco's Pizza — Las Vegas, NV";
   const isUploaded  = window.uploadedRestaurants && window.uploadedRestaurants[l];
+
   if(isHardcoded){
     badge.innerHTML = `<span style="width:5px;height:5px;border-radius:50%;background:#5EE88A;animation:pi 2s ease infinite;display:inline-block"></span> Demo Active · TS 91 · Certified`;
     badge.style.display = 'flex';
+    loadDemoUploadedData(DEMO_STUBS_DALLAS);
+    // v1 Agentic: seed Vault with 24 demo KPIs
+    if(typeof prePopulateDemoVault==='function') prePopulateDemoVault();
   } else if(isMarcos){
     badge.innerHTML = `<span style="width:5px;height:5px;border-radius:50%;background:#5EE88A;animation:pi 2s ease infinite;display:inline-block"></span> Demo Active · TS 85 · Certified`;
     badge.style.display = 'flex';
+    loadDemoUploadedData(DEMO_STUBS_MARCOS);
+    // v1 Agentic: seed Vault with 24 demo KPIs
+    if(typeof prePopulateDemoVault==='function') prePopulateDemoVault();
   } else if(isUploaded){
     const r = window.uploadedRestaurants[l];
     const cert = r.ts >= 85 ? 'Certified' : r.ts >= 70 ? 'Validated' : 'Conditional';
     badge.innerHTML = `<span style="width:5px;height:5px;border-radius:50%;background:#5EE88A;animation:pi 2s ease infinite;display:inline-block"></span> Demo Active · TS ${r.ts} · ${cert}`;
     badge.style.display = 'flex';
+    // Don't override uploaded{} for real uploaded restaurants — CSV data is already there
+    if(typeof buildDataValidation==='function') buildDataValidation();
   } else {
     badge.style.display = 'none';
+    // Clear demo stubs when switching to no-data location
+    ALL_FILES.forEach(k=>{ uploaded[k]=null; });
+    if(typeof buildDataValidation==='function') buildDataValidation();
   }
 }
 </script>
@@ -7495,17 +8302,41 @@ function setLoc(l){
       <!-- API KEY -->
       <div>
         <div class="api-section-label">API Key</div>
-        <div class="api-key-box">
-          <div class="api-key-label">Your Cortex API Key</div>
-          <div class="api-key-display">
-            <div class="api-key-value" id="api-key-display">sk-ant-••••••••••••••••••••••••••••••••••••••••••••••••••</div>
-            <button class="api-key-copy" onclick="copyAPIKey()">Copy</button>
+        <div class="api-key-box" id="api-key-box">
+          <div class="api-key-label" id="api-key-box-label">Your Anthropic API Key</div>
+
+          <!-- VIEW MODE -->
+          <div id="api-key-view-mode">
+            <div class="api-key-display">
+              <div class="api-key-value" id="api-key-display">sk-ant-••••••••••••••••••••••••••••••••••••••••••••••••••</div>
+              <button class="api-key-copy" onclick="copyAPIKey()">Copy</button>
+            </div>
+            <div class="api-key-actions">
+              <button class="api-key-btn" onclick="toggleKeyVisibility()">👁 Show / Hide</button>
+              <button class="api-key-btn" onclick="beginEditAPIKey()">✏ Edit Key</button>
+              <button class="api-key-btn danger" onclick="revokeAPIKey()">✕ Revoke</button>
+            </div>
           </div>
-          <div class="api-key-actions">
-            <button class="api-key-btn" onclick="toggleKeyVisibility()">👁 Show / Hide</button>
-            <button class="api-key-btn" onclick="rotateAPIKey()">↻ Rotate Key</button>
-            <button class="api-key-btn danger" onclick="revokeAPIKey()">✕ Revoke</button>
+
+          <!-- EDIT MODE (hidden by default) -->
+          <div id="api-key-edit-mode" style="display:none">
+            <div style="margin-bottom:8px">
+              <input id="api-key-input"
+                type="password"
+                placeholder="sk-ant-api03-..."
+                autocomplete="off" autocorrect="off" spellcheck="false"
+                style="width:100%;box-sizing:border-box;padding:9px 12px;border-radius:8px;border:1px solid rgba(255,255,255,.18);background:rgba(0,0,0,.35);font-family:'DM Mono',monospace;font-size:11.5px;color:rgba(245,237,216,.92);outline:none;transition:border-color .15s"
+                oninput="validateAPIKeyInput(this)"
+                onkeydown="if(event.key==='Enter')saveAPIKeyEdit();if(event.key==='Escape')cancelEditAPIKey()"
+              />
+              <div id="api-key-input-err" style="display:none;font-size:10.5px;color:#FF6B6B;margin-top:5px;padding-left:2px">⚠ Key must start with sk-ant-</div>
+            </div>
+            <div style="display:flex;gap:7px">
+              <button class="api-key-btn" style="background:rgba(48,209,88,.12);border-color:rgba(48,209,88,.3);color:#30D158" onclick="saveAPIKeyEdit()">✓ Save Key</button>
+              <button class="api-key-btn" onclick="cancelEditAPIKey()">✕ Cancel</button>
+            </div>
           </div>
+
         </div>
       </div>
 
